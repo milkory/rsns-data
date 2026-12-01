@@ -740215,59 +740215,9 @@
     "isNotChangePos": false,
     "treeRoot": [
       {
-        "buffId": 10423038,
-        "targetType": "Target"
-      },
-      {
-        "buffId": 10423072,
-        "targetType": "Target"
-      },
-      {
         "buffId": 10424716,
         "targetType": "Target"
       },
-      {},
-      {},
-      {
-        "buffId": 10425355,
-        "targetType": "Target"
-      },
-      {
-        "buffId": 10423072,
-        "targetType": "Target"
-      },
-      {
-        "buffId": 10424716,
-        "targetType": "Target"
-      },
-      {},
-      {},
-      {
-        "buffId": 10423010,
-        "targetType": "Target"
-      },
-      {
-        "buffId": 10423073,
-        "targetType": "Target"
-      },
-      {
-        "buffId": 10424716,
-        "targetType": "Target"
-      },
-      {},
-      {},
-      {
-        "buffId": 10423072,
-        "targetType": "Target"
-      },
-      {
-        "buffId": 10422994,
-        "targetType": "Target"
-      },
-      {},
-      {},
-      {},
-      {},
       {}
     ],
     "sound": -1
@@ -943496,6 +943446,9 @@
     "isContainDeck": false,
     "isContainHand": true,
     "useTimes": 1,
+    "autoUseCardMatchMode": "ExactInstance",
+    "autoUseCardTargetMode": "CardAI",
+    "autoUseCardCoordinatesByTargetSource": true,
     "sound": -1
   },
   {
@@ -944313,7 +944266,7 @@
   },
   {
     "id": 10430824,
-    "idCN": "BUFF/00我方/05五星/朵拉弥丝/B/延迟自动打出并标记",
+    "idCN": "BUFF/00我方/05五星/朵拉弥丝/B/小队延迟打出检索到的卡牌",
     "mod": "持续效果",
     "isInformalData": false,
     "battleTagIdList": [],
@@ -944345,15 +944298,7 @@
     "baseRateTag": "",
     "timeUpEffectList": [
       {
-        "buffId": 10430781,
-        "targetType": "Target"
-      },
-      {
         "buffId": 10430791,
-        "targetType": "Target"
-      },
-      {
-        "buffId": 10430783,
         "targetType": "Target"
       }
     ],
@@ -977074,35 +977019,57 @@
     "sound": -1,
     "isContainDeck": false,
     "isContainHand": true,
-    "useTimes": 1
+    "useTimes": 1,
+    "autoUseCardMatchMode": "ExactInstance",
+    "autoUseCardTargetMode": "CardAI",
+    "autoUseCardCoordinatesByTargetSource": true
   },
   {
     "id": 10432267,
-    "idCN": "快乐BUFF树/00我方/05五星/小红帽/通用/自动打出入口",
-    "mod": "BUFF树",
+    "idCN": "BUFF/00我方/05五星/小红帽/觉醒2/小队延迟打出抽到的卡牌",
+    "mod": "持续效果",
     "isInformalData": false,
     "battleTagIdList": [],
     "typeTagList": [],
     "baseEffect": "OtherEffect",
     "isNotChangePos": false,
-    "sound": -1,
-    "treeRoot": [
-      {
-        "buffId": 10430782,
-        "targetType": "Target"
-      },
+    "isBindAction": false,
+    "isDispelFightEnd": false,
+    "isNotRecordDamageAsCard": false,
+    "iconUrl": "",
+    "cantBeDispelled": false,
+    "bForever": false,
+    "durationFrame": 0,
+    "recycleDelayFrame": 0,
+    "sourceBase": "FixedValue",
+    "customDataTagBase": "",
+    "buffTypeFO": 13000028,
+    "overlayType": "UseNew",
+    "sourceList": [],
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelTag": "",
+    "levelMax": 1,
+    "levelMaxTag": "",
+    "maxLevelBuffId": -1,
+    "isSameAttribute": false,
+    "attributeChangeList": [],
+    "baseValue_SN": 10000,
+    "baseRateTag": "",
+    "timeUpEffectList": [
       {
         "buffId": 10432266,
         "targetType": "Target"
-      },
-      {
-        "buffId": 10430784,
-        "targetType": "Target"
-      },
-      {},
-      {},
-      {}
-    ]
+      }
+    ],
+    "dispelEffectList": [],
+    "appearEffectList": [],
+    "buffEffectByLevel": [],
+    "disappearEffectList": [],
+    "bDamageWithLevel": false,
+    "bShowLevel": false,
+    "showLevelInfoId": -1,
+    "sound": -1
   },
   {
     "id": 10432271,
@@ -977767,29 +977734,9 @@
     "sound": -1,
     "treeRoot": [
       {
-        "buffId": 10423010,
-        "targetType": "Target"
-      },
-      {
-        "buffId": 10432293,
-        "targetType": "Target"
-      },
-      {
         "buffId": 10432294,
         "targetType": "Target"
       },
-      {},
-      {},
-      {
-        "buffId": 10432265,
-        "targetType": "Target"
-      },
-      {
-        "buffId": 10432294,
-        "targetType": "Target"
-      },
-      {},
-      {},
       {}
     ]
   },
@@ -995444,18 +995391,1316 @@
     ]
   },
   {
-    "id": 10432897,
-    "idCN": "BUFF/04魔女活动/2期/茶歇/印卡回复全体百分之一",
+    "id": 10432842,
+    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/自身防御力加980",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "battleTagIdList": [],
+    "typeTagList": [],
+    "baseEffect": "PositiveEffect",
+    "isNotChangePos": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "buffTypeFO": -1,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1,
+    "isSameAttribute": false,
+    "attributeChangeList": [
+      {
+        "attributeType": "Def",
+        "numberType": "Number",
+        "value_SN": 9800000,
+        "level": 1
+      }
+    ],
+    "baseValue_SN": 10000
+  },
+  {
+    "id": 10432843,
+    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/敌方攻击力提高98%",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "battleTagIdList": [],
+    "typeTagList": [],
+    "baseEffect": "PositiveEffect",
+    "isNotChangePos": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "buffTypeFO": -1,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1,
+    "isSameAttribute": false,
+    "attributeChangeList": [
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 9800,
+        "level": 1
+      }
+    ],
+    "baseValue_SN": 10000
+  },
+  {
+    "id": 10432844,
+    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/检索敌方全体加攻",
+    "mod": "检索单位添加buff",
+    "isInformalData": false,
+    "battleTagIdList": [],
+    "typeTagList": [],
+    "baseEffect": "OtherEffect",
+    "isNotChangePos": false,
+    "targetType": "Enemy",
+    "targetTagList": [],
+    "attributeType": "HpMax",
+    "condition": "All",
+    "numberType": "Number",
+    "number_SN": 0,
+    "filterBuffTypeFO": -1,
+    "filterBuffFO": -1,
+    "filterBuffJudgeType": "Greater",
+    "filterBuffLevel": 0,
+    "buffSortType": "All",
+    "filterStance": "DeafaultStance",
+    "filterPosition": "DefaultPos",
+    "isAimSelf": false,
+    "targetCount": 0,
+    "radius_SN": 240000,
+    "buffId": 10432843,
+    "isForceSearch": false,
+    "isRandom": false,
+    "useTargetProperty": false
+  },
+  {
+    "id": 10432847,
+    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/牌库轮换触发",
+    "mod": "触发-洗牌",
+    "isInformalData": false,
+    "battleTagIdList": [],
+    "typeTagList": [],
+    "baseEffect": "OtherEffect",
+    "isNotChangePos": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1,
+    "cooldownFrame": 0,
+    "buffId": 10432896,
+    "isRefreshSnapshot": false
+  },
+  {
+    "id": 10432848,
+    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/逐属性减伤独立计时9.8秒",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "baseEffect": "OtherEffect",
+    "cantBeDispelled": true,
+    "bForever": false,
+    "durationFrame": 588,
+    "buffTypeFO": 13000028,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1,
+    "timeUpEffectList": [
+      {
+        "buffId": 10432895,
+        "targetType": "Target"
+      }
+    ]
+  },
+  {
+    "id": 10432849,
+    "idCN": "BUFF/04魔女活动/2期/咕卡/02期/宇宙力学原理/晦暗伤害提高",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "baseEffect": "PositiveEffect",
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "UseNew",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1,
+    "baseValue_SN": 10000,
+    "attributeChangeList": [
+      {
+        "attributeType": "MakeDamageUpUmbra",
+        "numberType": "Percent",
+        "rateTag": "A",
+        "value_SN": 0,
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 10432850,
+    "idCN": "BUFF/04魔女活动/2期/咕卡/02期/宇宙力学原理/检索未获得增益的我方全体",
+    "mod": "检索单位添加buff",
+    "isInformalData": false,
+    "baseEffect": "OtherEffect",
+    "targetType": "OnlyTeam1",
+    "targetTagList": [
+      {
+        "tagId": 12600246
+      }
+    ],
+    "radius_SN": 240000,
+    "attributeType": "HpMax",
+    "condition": "All",
+    "numberType": "Number",
+    "number_SN": 0,
+    "filterBuffFO": 10432849,
+    "filterBuffTypeFO": -1,
+    "filterBuffJudgeType": "Less",
+    "filterBuffLevel": 1,
+    "buffSortType": "All",
+    "filterStance": "DeafaultStance",
+    "filterPosition": "DefaultPos",
+    "isAimSelf": false,
+    "targetCount": 99,
+    "buffId": 10432849,
+    "isRandom": false,
+    "useTargetProperty": false
+  },
+  {
+    "id": 10432851,
+    "idCN": "BUFF/04魔女活动/2期/咕卡/02期/宇宙力学原理/周期补齐未获得效果的单位",
+    "mod": "周期效果",
+    "isInformalData": false,
+    "baseEffect": "OtherEffect",
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "UseNew",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1,
+    "baseValue_SN": 10000,
+    "firstFrame": 1,
+    "intervalFrame": 60,
+    "dotEffectList": [
+      {
+        "buffId": 10432850,
+        "targetType": "Owner"
+      }
+    ]
+  },
+  {
+    "id": 10432852,
+    "idCN": "BUFF/04魔女活动/2期/咕卡/02期/宇宙力学原理/小队挂载",
+    "mod": "小队添加buff",
+    "isInformalData": false,
+    "baseEffect": "OtherEffect",
+    "buffId": 10432851
+  },
+  {
+    "id": 10432853,
+    "idCN": "BUFF/04魔女活动/2期/咕卡/02期/老大哥之眼/攻击力降低",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "baseEffect": "NegativeEffect",
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "UseNew",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1,
+    "baseValue_SN": 10000,
+    "typeTagList": [
+      {
+        "tagId": 12601820
+      },
+      {
+        "tagId": 12601821
+      }
+    ],
+    "attributeChangeList": [
+      {
+        "attributeType": "Atk",
+        "numberType": "PercentDown",
+        "rateTag": "A",
+        "value_SN": 0,
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 10432854,
+    "idCN": "BUFF/04魔女活动/2期/咕卡/02期/老大哥之眼/检索未降低攻击的敌方全体",
+    "mod": "检索单位添加buff",
+    "isInformalData": false,
+    "baseEffect": "OtherEffect",
+    "targetType": "OnlyTeam2",
+    "targetTagList": [],
+    "radius_SN": 240000,
+    "attributeType": "HpMax",
+    "condition": "All",
+    "numberType": "Number",
+    "number_SN": 0,
+    "filterBuffFO": 10432853,
+    "filterBuffTypeFO": -1,
+    "filterBuffJudgeType": "Less",
+    "filterBuffLevel": 1,
+    "buffSortType": "All",
+    "filterStance": "DeafaultStance",
+    "filterPosition": "DefaultPos",
+    "isAimSelf": false,
+    "targetCount": 99,
+    "buffId": 10432853,
+    "isRandom": false,
+    "useTargetProperty": false
+  },
+  {
+    "id": 10432855,
+    "idCN": "BUFF/04魔女活动/2期/咕卡/02期/老大哥之眼/周期补齐未获得效果的单位",
+    "mod": "周期效果",
+    "isInformalData": false,
+    "baseEffect": "OtherEffect",
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "UseNew",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1,
+    "baseValue_SN": 10000,
+    "firstFrame": 1,
+    "intervalFrame": 60,
+    "dotEffectList": [
+      {
+        "buffId": 10432854,
+        "targetType": "Owner"
+      }
+    ]
+  },
+  {
+    "id": 10432856,
+    "idCN": "BUFF/04魔女活动/2期/咕卡/02期/老大哥之眼/小队挂载",
+    "mod": "小队添加buff",
+    "isInformalData": false,
+    "baseEffect": "OtherEffect",
+    "buffId": 10432855
+  },
+  {
+    "id": 10432857,
+    "idCN": "BUFF/04魔女活动/2期/咕卡/02期/虫之诗/额外精神伤害",
+    "mod": "伤害",
+    "isInformalData": false,
+    "baseEffect": "OtherEffect",
+    "type": "Psychic",
+    "source": "Atk",
+    "skillSelect": "Default",
+    "skillRateTag": "A",
+    "skillRateFactorSN": 100000,
+    "isNoAdditionalAttack": true,
+    "isSkillAttack": true
+  },
+  {
+    "id": 10432858,
+    "idCN": "BUFF/04魔女活动/2期/咕卡/02期/虫之诗/随机检索1名敌方",
+    "mod": "检索单位添加buff",
+    "isInformalData": false,
+    "baseEffect": "OtherEffect",
+    "targetType": "OnlyTeam2",
+    "targetTagList": [],
+    "radius_SN": 240000,
+    "attributeType": "HpMax",
+    "condition": "All",
+    "numberType": "Number",
+    "number_SN": 0,
+    "filterBuffFO": -1,
+    "filterBuffTypeFO": -1,
+    "filterBuffJudgeType": "Greater",
+    "filterBuffLevel": 0,
+    "buffSortType": "All",
+    "filterStance": "DeafaultStance",
+    "filterPosition": "DefaultPos",
+    "isAimSelf": false,
+    "targetCount": 1,
+    "buffId": 10432857,
+    "isRandom": true,
+    "useTargetProperty": false
+  },
+  {
+    "id": 10432859,
+    "idCN": "快乐BUFF树/04魔女活动/2期/咕卡/02期/虫之诗/用牌后从咕卡施加者检索",
     "mod": "BUFF树",
     "isInformalData": false,
     "baseEffect": "OtherEffect",
     "treeRoot": [
       {
-        "buffId": 10418325,
+        "buffId": 10432858,
         "targetType": "Owner"
       },
       {}
     ]
+  },
+  {
+    "id": 10432860,
+    "idCN": "BUFF/04魔女活动/2期/咕卡/02期/虫之诗/使用对应标签的牌时触发",
+    "mod": "卡牌触发-连续使用指定tag卡牌",
+    "isInformalData": false,
+    "baseEffect": "OtherEffect",
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "UseNew",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1,
+    "baseValue_SN": 10000,
+    "buffId": 10432859,
+    "count_SN": 10000,
+    "cooldownFrame": 60,
+    "tagList": [
+      {
+        "tagId": 12602270
+      }
+    ],
+    "tagType": "And",
+    "notUseCardActionData": true
+  },
+  {
+    "id": 10432861,
+    "idCN": "BUFF/04魔女活动/2期/咕卡/02期/虫之诗/小队挂载",
+    "mod": "小队添加buff",
+    "isInformalData": false,
+    "baseEffect": "OtherEffect",
+    "buffId": 10432860
+  },
+  {
+    "id": 10432862,
+    "idCN": "BUFF/04魔女活动/2期/咕卡/02期/玄君七章秘经/可叠加防御力降低",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "baseEffect": "NegativeEffect",
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "AddSource",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 999999,
+    "baseValue_SN": -10000,
+    "isSameAttribute": true,
+    "typeTagList": [
+      {
+        "tagId": 12601820
+      },
+      {
+        "tagId": 12601822
+      },
+      {
+        "tagId": 12602209
+      }
+    ],
+    "attributeChangeList": [
+      {
+        "attributeType": "Def",
+        "numberType": "Number",
+        "rateTag": "A",
+        "value_SN": 0,
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 10432863,
+    "idCN": "BUFF/04魔女活动/2期/咕卡/02期/玄君七章秘经/检索敌方全体",
+    "mod": "检索单位添加buff",
+    "isInformalData": false,
+    "baseEffect": "OtherEffect",
+    "targetType": "OnlyTeam2",
+    "targetTagList": [],
+    "radius_SN": 240000,
+    "attributeType": "HpMax",
+    "condition": "All",
+    "numberType": "Number",
+    "number_SN": 0,
+    "filterBuffFO": -1,
+    "filterBuffTypeFO": -1,
+    "filterBuffJudgeType": "Greater",
+    "filterBuffLevel": 0,
+    "buffSortType": "All",
+    "filterStance": "DeafaultStance",
+    "filterPosition": "DefaultPos",
+    "isAimSelf": false,
+    "targetCount": 99,
+    "buffId": 10432862,
+    "isRandom": false,
+    "useTargetProperty": false
+  },
+  {
+    "id": 10432864,
+    "idCN": "快乐BUFF树/04魔女活动/2期/咕卡/02期/玄君七章秘经/用牌后从咕卡施加者检索",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "baseEffect": "OtherEffect",
+    "treeRoot": [
+      {
+        "buffId": 10432863,
+        "targetType": "Owner"
+      },
+      {}
+    ]
+  },
+  {
+    "id": 10432865,
+    "idCN": "BUFF/04魔女活动/2期/咕卡/02期/玄君七章秘经/使用对应标签的牌时触发",
+    "mod": "卡牌触发-连续使用指定tag卡牌",
+    "isInformalData": false,
+    "baseEffect": "OtherEffect",
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "UseNew",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1,
+    "baseValue_SN": 10000,
+    "buffId": 10432864,
+    "count_SN": 10000,
+    "cooldownFrame": 0,
+    "tagList": [
+      {
+        "tagId": 12600073
+      }
+    ],
+    "tagType": "And",
+    "notUseCardActionData": true
+  },
+  {
+    "id": 10432866,
+    "idCN": "BUFF/04魔女活动/2期/咕卡/02期/玄君七章秘经/小队挂载",
+    "mod": "小队添加buff",
+    "isInformalData": false,
+    "baseEffect": "OtherEffect",
+    "buffId": 10432865
+  },
+  {
+    "id": 10432867,
+    "idCN": "BUFF/04魔女活动/2期/咕卡/02期/石头记/可叠加造成伤害提高",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "baseEffect": "PositiveEffect",
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "AddSource",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 999999,
+    "baseValue_SN": 10000,
+    "isSameAttribute": true,
+    "attributeChangeList": [
+      {
+        "attributeType": "MakeDamageFinalUp",
+        "numberType": "Percent",
+        "rateTag": "A",
+        "value_SN": 0,
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 10432868,
+    "idCN": "BUFF/04魔女活动/2期/咕卡/02期/石头记/检索我方全体",
+    "mod": "检索单位添加buff",
+    "isInformalData": false,
+    "baseEffect": "OtherEffect",
+    "targetType": "OnlyTeam1",
+    "targetTagList": [
+      {
+        "tagId": 12600246
+      }
+    ],
+    "radius_SN": 240000,
+    "attributeType": "HpMax",
+    "condition": "All",
+    "numberType": "Number",
+    "number_SN": 0,
+    "filterBuffFO": -1,
+    "filterBuffTypeFO": -1,
+    "filterBuffJudgeType": "Greater",
+    "filterBuffLevel": 0,
+    "buffSortType": "All",
+    "filterStance": "DeafaultStance",
+    "filterPosition": "DefaultPos",
+    "isAimSelf": false,
+    "targetCount": 99,
+    "buffId": 10432867,
+    "isRandom": false,
+    "useTargetProperty": false
+  },
+  {
+    "id": 10432869,
+    "idCN": "快乐BUFF树/04魔女活动/2期/咕卡/02期/石头记/用牌后从咕卡施加者检索",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "baseEffect": "OtherEffect",
+    "treeRoot": [
+      {
+        "buffId": 10432868,
+        "targetType": "Owner"
+      },
+      {}
+    ]
+  },
+  {
+    "id": 10432870,
+    "idCN": "BUFF/04魔女活动/2期/咕卡/02期/石头记/使用对应标签的牌时触发",
+    "mod": "卡牌触发-连续使用指定tag卡牌",
+    "isInformalData": false,
+    "baseEffect": "OtherEffect",
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "UseNew",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1,
+    "baseValue_SN": 10000,
+    "buffId": 10432869,
+    "count_SN": 10000,
+    "cooldownFrame": 0,
+    "tagList": [
+      {
+        "tagId": 12600028
+      }
+    ],
+    "tagType": "And",
+    "notUseCardActionData": true
+  },
+  {
+    "id": 10432871,
+    "idCN": "BUFF/04魔女活动/2期/咕卡/02期/石头记/小队挂载",
+    "mod": "小队添加buff",
+    "isInformalData": false,
+    "baseEffect": "OtherEffect",
+    "buffId": 10432870
+  },
+  {
+    "id": 10432872,
+    "idCN": "BUFF/00我方/05五星/伊卡菈/B/小队延迟打出检索到的卡牌",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "battleTagIdList": [],
+    "typeTagList": [],
+    "baseEffect": "OtherEffect",
+    "isNotChangePos": false,
+    "isBindAction": false,
+    "isDispelFightEnd": false,
+    "isNotRecordDamageAsCard": false,
+    "iconUrl": "",
+    "cantBeDispelled": false,
+    "bForever": false,
+    "durationFrame": 0,
+    "recycleDelayFrame": 0,
+    "sourceBase": "FixedValue",
+    "customDataTagBase": "",
+    "buffTypeFO": 13000028,
+    "overlayType": "UseNew",
+    "sourceList": [],
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelTag": "",
+    "levelMax": 1,
+    "levelMaxTag": "",
+    "maxLevelBuffId": -1,
+    "isSameAttribute": false,
+    "attributeChangeList": [],
+    "baseValue_SN": 10000,
+    "baseRateTag": "",
+    "timeUpEffectList": [
+      {
+        "buffId": 10432873,
+        "targetType": "Target"
+      }
+    ],
+    "dispelEffectList": [],
+    "appearEffectList": [],
+    "buffEffectByLevel": [],
+    "disappearEffectList": [],
+    "bDamageWithLevel": false,
+    "bShowLevel": false,
+    "showLevelInfoId": -1,
+    "sound": -1
+  },
+  {
+    "id": 10432873,
+    "idCN": "BUFF/00我方/05五星/伊卡菈/B/自动使用检索到的卡牌",
+    "mod": "自动使用卡牌",
+    "isInformalData": false,
+    "battleTagIdList": [],
+    "typeTagList": [],
+    "baseEffect": "OtherEffect",
+    "isNotChangePos": false,
+    "isContainDeck": false,
+    "isContainHand": true,
+    "useTimes": 1,
+    "sound": -1,
+    "autoUseCardMatchMode": "ExactInstance",
+    "autoUseCardTargetMode": "CardAI",
+    "autoUseCardCoordinatesByTargetSource": true
+  },
+  {
+    "id": 10432874,
+    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/受到物理伤害降低",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "baseEffect": "PositiveEffect",
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "AddSource",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 999999,
+    "isSameAttribute": true,
+    "baseValue_SN": 10000,
+    "typeTagList": [
+      {
+        "tagId": 12602271
+      }
+    ],
+    "attributeChangeList": [
+      {
+        "attributeType": "GetDamageDownPhysic",
+        "numberType": "Percent",
+        "value_SN": 980,
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 10432875,
+    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/受到冰冻伤害降低",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "baseEffect": "PositiveEffect",
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "AddSource",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 999999,
+    "isSameAttribute": true,
+    "baseValue_SN": 10000,
+    "typeTagList": [
+      {
+        "tagId": 12602271
+      }
+    ],
+    "attributeChangeList": [
+      {
+        "attributeType": "GetDamageDownFreeze",
+        "numberType": "Percent",
+        "value_SN": 980,
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 10432876,
+    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/受到火焰伤害降低",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "baseEffect": "PositiveEffect",
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "AddSource",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 999999,
+    "isSameAttribute": true,
+    "baseValue_SN": 10000,
+    "typeTagList": [
+      {
+        "tagId": 12602271
+      }
+    ],
+    "attributeChangeList": [
+      {
+        "attributeType": "GetDamageDownFire",
+        "numberType": "Percent",
+        "value_SN": 980,
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 10432877,
+    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/受到电磁伤害降低",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "baseEffect": "PositiveEffect",
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "AddSource",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 999999,
+    "isSameAttribute": true,
+    "baseValue_SN": 10000,
+    "typeTagList": [
+      {
+        "tagId": 12602271
+      }
+    ],
+    "attributeChangeList": [
+      {
+        "attributeType": "GetDamageDownElectric",
+        "numberType": "Percent",
+        "value_SN": 980,
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 10432878,
+    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/受到负能伤害降低",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "baseEffect": "PositiveEffect",
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "AddSource",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 999999,
+    "isSameAttribute": true,
+    "baseValue_SN": 10000,
+    "typeTagList": [
+      {
+        "tagId": 12602271
+      }
+    ],
+    "attributeChangeList": [
+      {
+        "attributeType": "GetDamageDownAntiEnergy",
+        "numberType": "Percent",
+        "value_SN": 980,
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 10432879,
+    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/受到虚光伤害降低",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "baseEffect": "PositiveEffect",
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "AddSource",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 999999,
+    "isSameAttribute": true,
+    "baseValue_SN": 10000,
+    "typeTagList": [
+      {
+        "tagId": 12602271
+      }
+    ],
+    "attributeChangeList": [
+      {
+        "attributeType": "GetDamageDownMirageLight",
+        "numberType": "Percent",
+        "value_SN": 980,
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 10432880,
+    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/受到精神伤害降低",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "baseEffect": "PositiveEffect",
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "AddSource",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 999999,
+    "isSameAttribute": true,
+    "baseValue_SN": 10000,
+    "typeTagList": [
+      {
+        "tagId": 12602271
+      }
+    ],
+    "attributeChangeList": [
+      {
+        "attributeType": "GetDamageDownPsychic",
+        "numberType": "Percent",
+        "value_SN": 980,
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 10432881,
+    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/受到毒素伤害降低",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "baseEffect": "PositiveEffect",
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "AddSource",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 999999,
+    "isSameAttribute": true,
+    "baseValue_SN": 10000,
+    "typeTagList": [
+      {
+        "tagId": 12602271
+      }
+    ],
+    "attributeChangeList": [
+      {
+        "attributeType": "GetDamageDownPoison",
+        "numberType": "Percent",
+        "value_SN": 980,
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 10432882,
+    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/受到酸伤害降低",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "baseEffect": "PositiveEffect",
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "AddSource",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 999999,
+    "isSameAttribute": true,
+    "baseValue_SN": 10000,
+    "typeTagList": [
+      {
+        "tagId": 12602271
+      }
+    ],
+    "attributeChangeList": [
+      {
+        "attributeType": "GetDamageDownAcid",
+        "numberType": "Percent",
+        "value_SN": 980,
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 10432883,
+    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/受到龙脉伤害降低",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "baseEffect": "PositiveEffect",
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "AddSource",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 999999,
+    "isSameAttribute": true,
+    "baseValue_SN": 10000,
+    "typeTagList": [
+      {
+        "tagId": 12602271
+      }
+    ],
+    "attributeChangeList": [
+      {
+        "attributeType": "GetDamageDownDraconic",
+        "numberType": "Percent",
+        "value_SN": 980,
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 10432884,
+    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/受到晦暗伤害降低",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "baseEffect": "PositiveEffect",
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "AddSource",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 999999,
+    "isSameAttribute": true,
+    "baseValue_SN": 10000,
+    "typeTagList": [
+      {
+        "tagId": 12602271
+      }
+    ],
+    "attributeChangeList": [
+      {
+        "attributeType": "GetDamageDownUmbra",
+        "numberType": "Percent",
+        "value_SN": 980,
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 10432885,
+    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/受到灵能伤害降低",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "baseEffect": "PositiveEffect",
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "AddSource",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 999999,
+    "isSameAttribute": true,
+    "baseValue_SN": 10000,
+    "typeTagList": [
+      {
+        "tagId": 12602271
+      }
+    ],
+    "attributeChangeList": [
+      {
+        "attributeType": "GetDamageDownPsionic",
+        "numberType": "Percent",
+        "value_SN": 980,
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 10432886,
+    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/受到神圣伤害降低",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "battleTagIdList": [],
+    "typeTagList": [
+      {
+        "tagId": 12602271
+      }
+    ],
+    "baseEffect": "PositiveEffect",
+    "isNotChangePos": false,
+    "isBindAction": false,
+    "isDispelFightEnd": false,
+    "isNotRecordDamageAsCard": false,
+    "iconUrl": "",
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "recycleDelayFrame": 0,
+    "sourceBase": "FixedValue",
+    "customDataTagBase": "",
+    "buffTypeFO": -1,
+    "overlayType": "AddSource",
+    "sourceList": [],
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelTag": "",
+    "levelMax": 999999,
+    "levelMaxTag": "",
+    "maxLevelBuffId": -1,
+    "isSameAttribute": true,
+    "attributeChangeList": [
+      {
+        "attributeType": "GetDamageDownDivine",
+        "level": 1,
+        "numberType": "Percent",
+        "value_SN": 980
+      }
+    ],
+    "baseValue_SN": 10000,
+    "baseRateTag": "",
+    "timeUpEffectList": [],
+    "dispelEffectList": [],
+    "appearEffectList": [],
+    "buffEffectByLevel": [],
+    "disappearEffectList": [],
+    "bDamageWithLevel": false,
+    "bShowLevel": false,
+    "showLevelInfoId": -1,
+    "sound": -1
+  },
+  {
+    "id": 10432887,
+    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/受到混响伤害降低",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "baseEffect": "PositiveEffect",
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "AddSource",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 999999,
+    "isSameAttribute": true,
+    "baseValue_SN": 10000,
+    "typeTagList": [
+      {
+        "tagId": 12602271
+      }
+    ],
+    "attributeChangeList": [
+      {
+        "attributeType": "GetDamageDownMagic",
+        "numberType": "Percent",
+        "value_SN": 980,
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 10432888,
+    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/受到音伤害降低",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "baseEffect": "PositiveEffect",
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "AddSource",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 999999,
+    "isSameAttribute": true,
+    "baseValue_SN": 10000,
+    "typeTagList": [
+      {
+        "tagId": 12602271
+      }
+    ],
+    "attributeChangeList": [
+      {
+        "attributeType": "GetDamageDownSonic",
+        "numberType": "Percent",
+        "value_SN": 980,
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 10432889,
+    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/受到风伤害降低",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "baseEffect": "PositiveEffect",
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "AddSource",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 999999,
+    "isSameAttribute": true,
+    "baseValue_SN": 10000,
+    "typeTagList": [
+      {
+        "tagId": 12602271
+      }
+    ],
+    "attributeChangeList": [
+      {
+        "attributeType": "GetDamageDownWind",
+        "numberType": "Percent",
+        "value_SN": 980,
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 10432890,
+    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/受到新类型1伤害降低",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "baseEffect": "PositiveEffect",
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "AddSource",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 999999,
+    "isSameAttribute": true,
+    "baseValue_SN": 10000,
+    "typeTagList": [
+      {
+        "tagId": 12602271
+      }
+    ],
+    "attributeChangeList": [
+      {
+        "attributeType": "GetDamageDownNewDamage1",
+        "numberType": "Percent",
+        "value_SN": 980,
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 10432891,
+    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/受到新类型2伤害降低",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "baseEffect": "PositiveEffect",
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "AddSource",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 999999,
+    "isSameAttribute": true,
+    "baseValue_SN": 10000,
+    "typeTagList": [
+      {
+        "tagId": 12602271
+      }
+    ],
+    "attributeChangeList": [
+      {
+        "attributeType": "GetDamageDownNewDamage2",
+        "numberType": "Percent",
+        "value_SN": 980,
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 10432892,
+    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/受到新类型3伤害降低",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "baseEffect": "PositiveEffect",
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "AddSource",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 999999,
+    "isSameAttribute": true,
+    "baseValue_SN": 10000,
+    "typeTagList": [
+      {
+        "tagId": 12602271
+      }
+    ],
+    "attributeChangeList": [
+      {
+        "attributeType": "GetDamageDownNewDamage3",
+        "numberType": "Percent",
+        "value_SN": 980,
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 10432893,
+    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/受到新类型4伤害降低",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "baseEffect": "PositiveEffect",
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "AddSource",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 999999,
+    "isSameAttribute": true,
+    "baseValue_SN": 10000,
+    "typeTagList": [
+      {
+        "tagId": 12602271
+      }
+    ],
+    "attributeChangeList": [
+      {
+        "attributeType": "GetDamageDownNewDamage4",
+        "numberType": "Percent",
+        "value_SN": 980,
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 10432894,
+    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/受到新类型5伤害降低",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "baseEffect": "PositiveEffect",
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "AddSource",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 999999,
+    "isSameAttribute": true,
+    "baseValue_SN": 10000,
+    "typeTagList": [
+      {
+        "tagId": 12602271
+      }
+    ],
+    "attributeChangeList": [
+      {
+        "attributeType": "GetDamageDownNewDamage5",
+        "numberType": "Percent",
+        "value_SN": 980,
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 10432895,
+    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/计时结束所有属性减伤各驱散1层",
+    "mod": "驱散指定标签buff",
+    "isInformalData": false,
+    "baseEffect": "OtherEffect",
+    "targetTagIds": [
+      {
+        "tagId": 12602271
+      }
+    ],
+    "judgeType": "And",
+    "isTriggerDispelEffect": false,
+    "isDispelCantDispel": true,
+    "dispelTime": 1
   },
   {
     "id": 10432896,
@@ -995577,1314 +996822,17 @@
     ]
   },
   {
-    "id": 10432895,
-    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/计时结束所有属性减伤各驱散1层",
-    "mod": "驱散指定标签buff",
-    "isInformalData": false,
-    "baseEffect": "OtherEffect",
-    "targetTagIds": [
-      {
-        "tagId": 12602271
-      }
-    ],
-    "judgeType": "And",
-    "isTriggerDispelEffect": false,
-    "isDispelCantDispel": true,
-    "dispelTime": 1
-  },
-  {
-    "id": 10432894,
-    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/受到新类型5伤害降低",
-    "mod": "持续效果",
-    "isInformalData": false,
-    "baseEffect": "PositiveEffect",
-    "cantBeDispelled": true,
-    "bForever": true,
-    "durationFrame": 1,
-    "overlayType": "AddSource",
-    "overlayTimeType": "NotChange",
-    "level": 1,
-    "levelMax": 999999,
-    "isSameAttribute": true,
-    "baseValue_SN": 10000,
-    "typeTagList": [
-      {
-        "tagId": 12602271
-      }
-    ],
-    "attributeChangeList": [
-      {
-        "attributeType": "GetDamageDownNewDamage5",
-        "numberType": "Percent",
-        "value_SN": 980,
-        "level": 1
-      }
-    ]
-  },
-  {
-    "id": 10432892,
-    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/受到新类型3伤害降低",
-    "mod": "持续效果",
-    "isInformalData": false,
-    "baseEffect": "PositiveEffect",
-    "cantBeDispelled": true,
-    "bForever": true,
-    "durationFrame": 1,
-    "overlayType": "AddSource",
-    "overlayTimeType": "NotChange",
-    "level": 1,
-    "levelMax": 999999,
-    "isSameAttribute": true,
-    "baseValue_SN": 10000,
-    "typeTagList": [
-      {
-        "tagId": 12602271
-      }
-    ],
-    "attributeChangeList": [
-      {
-        "attributeType": "GetDamageDownNewDamage3",
-        "numberType": "Percent",
-        "value_SN": 980,
-        "level": 1
-      }
-    ]
-  },
-  {
-    "id": 10432890,
-    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/受到新类型1伤害降低",
-    "mod": "持续效果",
-    "isInformalData": false,
-    "baseEffect": "PositiveEffect",
-    "cantBeDispelled": true,
-    "bForever": true,
-    "durationFrame": 1,
-    "overlayType": "AddSource",
-    "overlayTimeType": "NotChange",
-    "level": 1,
-    "levelMax": 999999,
-    "isSameAttribute": true,
-    "baseValue_SN": 10000,
-    "typeTagList": [
-      {
-        "tagId": 12602271
-      }
-    ],
-    "attributeChangeList": [
-      {
-        "attributeType": "GetDamageDownNewDamage1",
-        "numberType": "Percent",
-        "value_SN": 980,
-        "level": 1
-      }
-    ]
-  },
-  {
-    "id": 10432886,
-    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/受到神圣伤害降低",
-    "mod": "持续效果",
-    "isInformalData": false,
-    "battleTagIdList": [],
-    "typeTagList": [
-      {
-        "tagId": 12602271
-      }
-    ],
-    "baseEffect": "PositiveEffect",
-    "isNotChangePos": false,
-    "isBindAction": false,
-    "isDispelFightEnd": false,
-    "isNotRecordDamageAsCard": false,
-    "iconUrl": "",
-    "cantBeDispelled": true,
-    "bForever": true,
-    "durationFrame": 1,
-    "recycleDelayFrame": 0,
-    "sourceBase": "FixedValue",
-    "customDataTagBase": "",
-    "buffTypeFO": -1,
-    "overlayType": "AddSource",
-    "sourceList": [],
-    "overlayTimeType": "NotChange",
-    "level": 1,
-    "levelTag": "",
-    "levelMax": 999999,
-    "levelMaxTag": "",
-    "maxLevelBuffId": -1,
-    "isSameAttribute": true,
-    "attributeChangeList": [
-      {
-        "attributeType": "GetDamageDownDivine",
-        "level": 1,
-        "numberType": "Percent",
-        "value_SN": 980
-      }
-    ],
-    "baseValue_SN": 10000,
-    "baseRateTag": "",
-    "timeUpEffectList": [],
-    "dispelEffectList": [],
-    "appearEffectList": [],
-    "buffEffectByLevel": [],
-    "disappearEffectList": [],
-    "bDamageWithLevel": false,
-    "bShowLevel": false,
-    "showLevelInfoId": -1,
-    "sound": -1
-  },
-  {
-    "id": 10432884,
-    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/受到晦暗伤害降低",
-    "mod": "持续效果",
-    "isInformalData": false,
-    "baseEffect": "PositiveEffect",
-    "cantBeDispelled": true,
-    "bForever": true,
-    "durationFrame": 1,
-    "overlayType": "AddSource",
-    "overlayTimeType": "NotChange",
-    "level": 1,
-    "levelMax": 999999,
-    "isSameAttribute": true,
-    "baseValue_SN": 10000,
-    "typeTagList": [
-      {
-        "tagId": 12602271
-      }
-    ],
-    "attributeChangeList": [
-      {
-        "attributeType": "GetDamageDownUmbra",
-        "numberType": "Percent",
-        "value_SN": 980,
-        "level": 1
-      }
-    ]
-  },
-  {
-    "id": 10432893,
-    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/受到新类型4伤害降低",
-    "mod": "持续效果",
-    "isInformalData": false,
-    "baseEffect": "PositiveEffect",
-    "cantBeDispelled": true,
-    "bForever": true,
-    "durationFrame": 1,
-    "overlayType": "AddSource",
-    "overlayTimeType": "NotChange",
-    "level": 1,
-    "levelMax": 999999,
-    "isSameAttribute": true,
-    "baseValue_SN": 10000,
-    "typeTagList": [
-      {
-        "tagId": 12602271
-      }
-    ],
-    "attributeChangeList": [
-      {
-        "attributeType": "GetDamageDownNewDamage4",
-        "numberType": "Percent",
-        "value_SN": 980,
-        "level": 1
-      }
-    ]
-  },
-  {
-    "id": 10432891,
-    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/受到新类型2伤害降低",
-    "mod": "持续效果",
-    "isInformalData": false,
-    "baseEffect": "PositiveEffect",
-    "cantBeDispelled": true,
-    "bForever": true,
-    "durationFrame": 1,
-    "overlayType": "AddSource",
-    "overlayTimeType": "NotChange",
-    "level": 1,
-    "levelMax": 999999,
-    "isSameAttribute": true,
-    "baseValue_SN": 10000,
-    "typeTagList": [
-      {
-        "tagId": 12602271
-      }
-    ],
-    "attributeChangeList": [
-      {
-        "attributeType": "GetDamageDownNewDamage2",
-        "numberType": "Percent",
-        "value_SN": 980,
-        "level": 1
-      }
-    ]
-  },
-  {
-    "id": 10432889,
-    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/受到风伤害降低",
-    "mod": "持续效果",
-    "isInformalData": false,
-    "baseEffect": "PositiveEffect",
-    "cantBeDispelled": true,
-    "bForever": true,
-    "durationFrame": 1,
-    "overlayType": "AddSource",
-    "overlayTimeType": "NotChange",
-    "level": 1,
-    "levelMax": 999999,
-    "isSameAttribute": true,
-    "baseValue_SN": 10000,
-    "typeTagList": [
-      {
-        "tagId": 12602271
-      }
-    ],
-    "attributeChangeList": [
-      {
-        "attributeType": "GetDamageDownWind",
-        "numberType": "Percent",
-        "value_SN": 980,
-        "level": 1
-      }
-    ]
-  },
-  {
-    "id": 10432888,
-    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/受到音伤害降低",
-    "mod": "持续效果",
-    "isInformalData": false,
-    "baseEffect": "PositiveEffect",
-    "cantBeDispelled": true,
-    "bForever": true,
-    "durationFrame": 1,
-    "overlayType": "AddSource",
-    "overlayTimeType": "NotChange",
-    "level": 1,
-    "levelMax": 999999,
-    "isSameAttribute": true,
-    "baseValue_SN": 10000,
-    "typeTagList": [
-      {
-        "tagId": 12602271
-      }
-    ],
-    "attributeChangeList": [
-      {
-        "attributeType": "GetDamageDownSonic",
-        "numberType": "Percent",
-        "value_SN": 980,
-        "level": 1
-      }
-    ]
-  },
-  {
-    "id": 10432887,
-    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/受到混响伤害降低",
-    "mod": "持续效果",
-    "isInformalData": false,
-    "baseEffect": "PositiveEffect",
-    "cantBeDispelled": true,
-    "bForever": true,
-    "durationFrame": 1,
-    "overlayType": "AddSource",
-    "overlayTimeType": "NotChange",
-    "level": 1,
-    "levelMax": 999999,
-    "isSameAttribute": true,
-    "baseValue_SN": 10000,
-    "typeTagList": [
-      {
-        "tagId": 12602271
-      }
-    ],
-    "attributeChangeList": [
-      {
-        "attributeType": "GetDamageDownMagic",
-        "numberType": "Percent",
-        "value_SN": 980,
-        "level": 1
-      }
-    ]
-  },
-  {
-    "id": 10432885,
-    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/受到灵能伤害降低",
-    "mod": "持续效果",
-    "isInformalData": false,
-    "baseEffect": "PositiveEffect",
-    "cantBeDispelled": true,
-    "bForever": true,
-    "durationFrame": 1,
-    "overlayType": "AddSource",
-    "overlayTimeType": "NotChange",
-    "level": 1,
-    "levelMax": 999999,
-    "isSameAttribute": true,
-    "baseValue_SN": 10000,
-    "typeTagList": [
-      {
-        "tagId": 12602271
-      }
-    ],
-    "attributeChangeList": [
-      {
-        "attributeType": "GetDamageDownPsionic",
-        "numberType": "Percent",
-        "value_SN": 980,
-        "level": 1
-      }
-    ]
-  },
-  {
-    "id": 10432882,
-    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/受到酸伤害降低",
-    "mod": "持续效果",
-    "isInformalData": false,
-    "baseEffect": "PositiveEffect",
-    "cantBeDispelled": true,
-    "bForever": true,
-    "durationFrame": 1,
-    "overlayType": "AddSource",
-    "overlayTimeType": "NotChange",
-    "level": 1,
-    "levelMax": 999999,
-    "isSameAttribute": true,
-    "baseValue_SN": 10000,
-    "typeTagList": [
-      {
-        "tagId": 12602271
-      }
-    ],
-    "attributeChangeList": [
-      {
-        "attributeType": "GetDamageDownAcid",
-        "numberType": "Percent",
-        "value_SN": 980,
-        "level": 1
-      }
-    ]
-  },
-  {
-    "id": 10432881,
-    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/受到毒素伤害降低",
-    "mod": "持续效果",
-    "isInformalData": false,
-    "baseEffect": "PositiveEffect",
-    "cantBeDispelled": true,
-    "bForever": true,
-    "durationFrame": 1,
-    "overlayType": "AddSource",
-    "overlayTimeType": "NotChange",
-    "level": 1,
-    "levelMax": 999999,
-    "isSameAttribute": true,
-    "baseValue_SN": 10000,
-    "typeTagList": [
-      {
-        "tagId": 12602271
-      }
-    ],
-    "attributeChangeList": [
-      {
-        "attributeType": "GetDamageDownPoison",
-        "numberType": "Percent",
-        "value_SN": 980,
-        "level": 1
-      }
-    ]
-  },
-  {
-    "id": 10432883,
-    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/受到龙脉伤害降低",
-    "mod": "持续效果",
-    "isInformalData": false,
-    "baseEffect": "PositiveEffect",
-    "cantBeDispelled": true,
-    "bForever": true,
-    "durationFrame": 1,
-    "overlayType": "AddSource",
-    "overlayTimeType": "NotChange",
-    "level": 1,
-    "levelMax": 999999,
-    "isSameAttribute": true,
-    "baseValue_SN": 10000,
-    "typeTagList": [
-      {
-        "tagId": 12602271
-      }
-    ],
-    "attributeChangeList": [
-      {
-        "attributeType": "GetDamageDownDraconic",
-        "numberType": "Percent",
-        "value_SN": 980,
-        "level": 1
-      }
-    ]
-  },
-  {
-    "id": 10432880,
-    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/受到精神伤害降低",
-    "mod": "持续效果",
-    "isInformalData": false,
-    "baseEffect": "PositiveEffect",
-    "cantBeDispelled": true,
-    "bForever": true,
-    "durationFrame": 1,
-    "overlayType": "AddSource",
-    "overlayTimeType": "NotChange",
-    "level": 1,
-    "levelMax": 999999,
-    "isSameAttribute": true,
-    "baseValue_SN": 10000,
-    "typeTagList": [
-      {
-        "tagId": 12602271
-      }
-    ],
-    "attributeChangeList": [
-      {
-        "attributeType": "GetDamageDownPsychic",
-        "numberType": "Percent",
-        "value_SN": 980,
-        "level": 1
-      }
-    ]
-  },
-  {
-    "id": 10432879,
-    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/受到虚光伤害降低",
-    "mod": "持续效果",
-    "isInformalData": false,
-    "baseEffect": "PositiveEffect",
-    "cantBeDispelled": true,
-    "bForever": true,
-    "durationFrame": 1,
-    "overlayType": "AddSource",
-    "overlayTimeType": "NotChange",
-    "level": 1,
-    "levelMax": 999999,
-    "isSameAttribute": true,
-    "baseValue_SN": 10000,
-    "typeTagList": [
-      {
-        "tagId": 12602271
-      }
-    ],
-    "attributeChangeList": [
-      {
-        "attributeType": "GetDamageDownMirageLight",
-        "numberType": "Percent",
-        "value_SN": 980,
-        "level": 1
-      }
-    ]
-  },
-  {
-    "id": 10432878,
-    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/受到负能伤害降低",
-    "mod": "持续效果",
-    "isInformalData": false,
-    "baseEffect": "PositiveEffect",
-    "cantBeDispelled": true,
-    "bForever": true,
-    "durationFrame": 1,
-    "overlayType": "AddSource",
-    "overlayTimeType": "NotChange",
-    "level": 1,
-    "levelMax": 999999,
-    "isSameAttribute": true,
-    "baseValue_SN": 10000,
-    "typeTagList": [
-      {
-        "tagId": 12602271
-      }
-    ],
-    "attributeChangeList": [
-      {
-        "attributeType": "GetDamageDownAntiEnergy",
-        "numberType": "Percent",
-        "value_SN": 980,
-        "level": 1
-      }
-    ]
-  },
-  {
-    "id": 10432877,
-    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/受到电磁伤害降低",
-    "mod": "持续效果",
-    "isInformalData": false,
-    "baseEffect": "PositiveEffect",
-    "cantBeDispelled": true,
-    "bForever": true,
-    "durationFrame": 1,
-    "overlayType": "AddSource",
-    "overlayTimeType": "NotChange",
-    "level": 1,
-    "levelMax": 999999,
-    "isSameAttribute": true,
-    "baseValue_SN": 10000,
-    "typeTagList": [
-      {
-        "tagId": 12602271
-      }
-    ],
-    "attributeChangeList": [
-      {
-        "attributeType": "GetDamageDownElectric",
-        "numberType": "Percent",
-        "value_SN": 980,
-        "level": 1
-      }
-    ]
-  },
-  {
-    "id": 10432876,
-    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/受到火焰伤害降低",
-    "mod": "持续效果",
-    "isInformalData": false,
-    "baseEffect": "PositiveEffect",
-    "cantBeDispelled": true,
-    "bForever": true,
-    "durationFrame": 1,
-    "overlayType": "AddSource",
-    "overlayTimeType": "NotChange",
-    "level": 1,
-    "levelMax": 999999,
-    "isSameAttribute": true,
-    "baseValue_SN": 10000,
-    "typeTagList": [
-      {
-        "tagId": 12602271
-      }
-    ],
-    "attributeChangeList": [
-      {
-        "attributeType": "GetDamageDownFire",
-        "numberType": "Percent",
-        "value_SN": 980,
-        "level": 1
-      }
-    ]
-  },
-  {
-    "id": 10432875,
-    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/受到冰冻伤害降低",
-    "mod": "持续效果",
-    "isInformalData": false,
-    "baseEffect": "PositiveEffect",
-    "cantBeDispelled": true,
-    "bForever": true,
-    "durationFrame": 1,
-    "overlayType": "AddSource",
-    "overlayTimeType": "NotChange",
-    "level": 1,
-    "levelMax": 999999,
-    "isSameAttribute": true,
-    "baseValue_SN": 10000,
-    "typeTagList": [
-      {
-        "tagId": 12602271
-      }
-    ],
-    "attributeChangeList": [
-      {
-        "attributeType": "GetDamageDownFreeze",
-        "numberType": "Percent",
-        "value_SN": 980,
-        "level": 1
-      }
-    ]
-  },
-  {
-    "id": 10432874,
-    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/受到物理伤害降低",
-    "mod": "持续效果",
-    "isInformalData": false,
-    "baseEffect": "PositiveEffect",
-    "cantBeDispelled": true,
-    "bForever": true,
-    "durationFrame": 1,
-    "overlayType": "AddSource",
-    "overlayTimeType": "NotChange",
-    "level": 1,
-    "levelMax": 999999,
-    "isSameAttribute": true,
-    "baseValue_SN": 10000,
-    "typeTagList": [
-      {
-        "tagId": 12602271
-      }
-    ],
-    "attributeChangeList": [
-      {
-        "attributeType": "GetDamageDownPhysic",
-        "numberType": "Percent",
-        "value_SN": 980,
-        "level": 1
-      }
-    ]
-  },
-  {
-    "id": 10432873,
-    "idCN": "BUFF/00我方/05五星/伊卡菈/B/自动使用检索到的卡牌",
-    "mod": "自动使用卡牌",
-    "isInformalData": false,
-    "battleTagIdList": [],
-    "typeTagList": [],
-    "baseEffect": "OtherEffect",
-    "isNotChangePos": false,
-    "useTimes": 1,
-    "isContainHand": true,
-    "isContainDeck": false,
-    "autoUseCardMatchMode": "ExactInstance",
-    "autoUseCardTargetMode": "CardAI",
-    "autoUseCardCoordinatesByTargetSource": true
-  },
-  {
-    "id": 10432872,
-    "idCN": "BUFF/00我方/05五星/伊卡菈/B/小队延迟打出检索到的卡牌",
-    "mod": "持续效果",
-    "isInformalData": false,
-    "battleTagIdList": [],
-    "typeTagList": [],
-    "baseEffect": "OtherEffect",
-    "isNotChangePos": false,
-    "isBindAction": false,
-    "isDispelFightEnd": false,
-    "isNotRecordDamageAsCard": false,
-    "iconUrl": "",
-    "cantBeDispelled": false,
-    "bForever": false,
-    "durationFrame": 0,
-    "recycleDelayFrame": 0,
-    "sourceBase": "FixedValue",
-    "customDataTagBase": "",
-    "buffTypeFO": 13000028,
-    "overlayType": "UseNew",
-    "sourceList": [],
-    "overlayTimeType": "NotChange",
-    "level": 1,
-    "levelTag": "",
-    "levelMax": 1,
-    "levelMaxTag": "",
-    "maxLevelBuffId": -1,
-    "isSameAttribute": false,
-    "attributeChangeList": [],
-    "baseValue_SN": 10000,
-    "baseRateTag": "",
-    "timeUpEffectList": [
-      {
-        "buffId": 10432873,
-        "targetType": "Target"
-      }
-    ],
-    "dispelEffectList": [],
-    "appearEffectList": [],
-    "buffEffectByLevel": [],
-    "disappearEffectList": [],
-    "bDamageWithLevel": false,
-    "bShowLevel": false,
-    "showLevelInfoId": -1,
-    "sound": -1
-  },
-  {
-    "id": 10432871,
-    "idCN": "BUFF/04魔女活动/2期/咕卡/02期/石头记/小队挂载",
-    "mod": "小队添加buff",
-    "isInformalData": false,
-    "baseEffect": "OtherEffect",
-    "buffId": 10432870
-  },
-  {
-    "id": 10432870,
-    "idCN": "BUFF/04魔女活动/2期/咕卡/02期/石头记/使用对应标签的牌时触发",
-    "mod": "卡牌触发-连续使用指定tag卡牌",
-    "isInformalData": false,
-    "baseEffect": "OtherEffect",
-    "cantBeDispelled": true,
-    "bForever": true,
-    "durationFrame": 1,
-    "overlayType": "UseNew",
-    "overlayTimeType": "NotChange",
-    "level": 1,
-    "levelMax": 1,
-    "baseValue_SN": 10000,
-    "buffId": 10432869,
-    "count_SN": 10000,
-    "cooldownFrame": 0,
-    "tagList": [
-      {
-        "tagId": 12600028
-      }
-    ],
-    "tagType": "And",
-    "notUseCardActionData": true
-  },
-  {
-    "id": 10432869,
-    "idCN": "快乐BUFF树/04魔女活动/2期/咕卡/02期/石头记/用牌后从咕卡施加者检索",
+    "id": 10432897,
+    "idCN": "BUFF/04魔女活动/2期/茶歇/印卡回复全体百分之一",
     "mod": "BUFF树",
     "isInformalData": false,
     "baseEffect": "OtherEffect",
     "treeRoot": [
       {
-        "buffId": 10432868,
+        "buffId": 10418325,
         "targetType": "Owner"
       },
       {}
     ]
-  },
-  {
-    "id": 10432868,
-    "idCN": "BUFF/04魔女活动/2期/咕卡/02期/石头记/检索我方全体",
-    "mod": "检索单位添加buff",
-    "isInformalData": false,
-    "baseEffect": "OtherEffect",
-    "targetType": "OnlyTeam1",
-    "targetTagList": [
-      {
-        "tagId": 12600246
-      }
-    ],
-    "radius_SN": 240000,
-    "attributeType": "HpMax",
-    "condition": "All",
-    "numberType": "Number",
-    "number_SN": 0,
-    "filterBuffFO": -1,
-    "filterBuffTypeFO": -1,
-    "filterBuffJudgeType": "Greater",
-    "filterBuffLevel": 0,
-    "buffSortType": "All",
-    "filterStance": "DeafaultStance",
-    "filterPosition": "DefaultPos",
-    "isAimSelf": false,
-    "targetCount": 99,
-    "buffId": 10432867,
-    "isRandom": false,
-    "useTargetProperty": false
-  },
-  {
-    "id": 10432867,
-    "idCN": "BUFF/04魔女活动/2期/咕卡/02期/石头记/可叠加造成伤害提高",
-    "mod": "持续效果",
-    "isInformalData": false,
-    "baseEffect": "PositiveEffect",
-    "cantBeDispelled": true,
-    "bForever": true,
-    "durationFrame": 1,
-    "overlayType": "AddSource",
-    "overlayTimeType": "NotChange",
-    "level": 1,
-    "levelMax": 999999,
-    "baseValue_SN": 10000,
-    "isSameAttribute": true,
-    "attributeChangeList": [
-      {
-        "attributeType": "MakeDamageFinalUp",
-        "numberType": "Percent",
-        "rateTag": "A",
-        "value_SN": 0,
-        "level": 1
-      }
-    ]
-  },
-  {
-    "id": 10432866,
-    "idCN": "BUFF/04魔女活动/2期/咕卡/02期/玄君七章秘经/小队挂载",
-    "mod": "小队添加buff",
-    "isInformalData": false,
-    "baseEffect": "OtherEffect",
-    "buffId": 10432865
-  },
-  {
-    "id": 10432847,
-    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/牌库轮换触发",
-    "mod": "触发-洗牌",
-    "isInformalData": false,
-    "battleTagIdList": [],
-    "typeTagList": [],
-    "baseEffect": "OtherEffect",
-    "isNotChangePos": false,
-    "cantBeDispelled": true,
-    "bForever": true,
-    "durationFrame": 1,
-    "overlayType": "NotChange",
-    "overlayTimeType": "NotChange",
-    "level": 1,
-    "levelMax": 1,
-    "cooldownFrame": 0,
-    "buffId": 10432896,
-    "isRefreshSnapshot": false
-  },
-  {
-    "id": 10432848,
-    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/逐属性减伤独立计时9.8秒",
-    "mod": "持续效果",
-    "isInformalData": false,
-    "baseEffect": "OtherEffect",
-    "cantBeDispelled": true,
-    "bForever": false,
-    "durationFrame": 588,
-    "buffTypeFO": 13000028,
-    "overlayType": "NotChange",
-    "overlayTimeType": "NotChange",
-    "level": 1,
-    "levelMax": 1,
-    "timeUpEffectList": [
-      {
-        "buffId": 10432895,
-        "targetType": "Target"
-      }
-    ]
-  },
-  {
-    "id": 10432850,
-    "idCN": "BUFF/04魔女活动/2期/咕卡/02期/宇宙力学原理/检索未获得增益的我方全体",
-    "mod": "检索单位添加buff",
-    "isInformalData": false,
-    "baseEffect": "OtherEffect",
-    "targetType": "OnlyTeam1",
-    "targetTagList": [
-      {
-        "tagId": 12600246
-      }
-    ],
-    "radius_SN": 240000,
-    "attributeType": "HpMax",
-    "condition": "All",
-    "numberType": "Number",
-    "number_SN": 0,
-    "filterBuffFO": 10432849,
-    "filterBuffTypeFO": -1,
-    "filterBuffJudgeType": "Less",
-    "filterBuffLevel": 1,
-    "buffSortType": "All",
-    "filterStance": "DeafaultStance",
-    "filterPosition": "DefaultPos",
-    "isAimSelf": false,
-    "targetCount": 99,
-    "buffId": 10432849,
-    "isRandom": false,
-    "useTargetProperty": false
-  },
-  {
-    "id": 10432851,
-    "idCN": "BUFF/04魔女活动/2期/咕卡/02期/宇宙力学原理/周期补齐未获得效果的单位",
-    "mod": "周期效果",
-    "isInformalData": false,
-    "baseEffect": "OtherEffect",
-    "cantBeDispelled": true,
-    "bForever": true,
-    "durationFrame": 1,
-    "overlayType": "UseNew",
-    "overlayTimeType": "NotChange",
-    "level": 1,
-    "levelMax": 1,
-    "baseValue_SN": 10000,
-    "firstFrame": 1,
-    "intervalFrame": 60,
-    "dotEffectList": [
-      {
-        "buffId": 10432850,
-        "targetType": "Owner"
-      }
-    ]
-  },
-  {
-    "id": 10432852,
-    "idCN": "BUFF/04魔女活动/2期/咕卡/02期/宇宙力学原理/小队挂载",
-    "mod": "小队添加buff",
-    "isInformalData": false,
-    "baseEffect": "OtherEffect",
-    "buffId": 10432851
-  },
-  {
-    "id": 10432853,
-    "idCN": "BUFF/04魔女活动/2期/咕卡/02期/老大哥之眼/攻击力降低",
-    "mod": "持续效果",
-    "isInformalData": false,
-    "baseEffect": "NegativeEffect",
-    "cantBeDispelled": true,
-    "bForever": true,
-    "durationFrame": 1,
-    "overlayType": "UseNew",
-    "overlayTimeType": "NotChange",
-    "level": 1,
-    "levelMax": 1,
-    "baseValue_SN": 10000,
-    "typeTagList": [
-      {
-        "tagId": 12601820
-      },
-      {
-        "tagId": 12601821
-      }
-    ],
-    "attributeChangeList": [
-      {
-        "attributeType": "Atk",
-        "numberType": "PercentDown",
-        "rateTag": "A",
-        "value_SN": 0,
-        "level": 1
-      }
-    ]
-  },
-  {
-    "id": 10432855,
-    "idCN": "BUFF/04魔女活动/2期/咕卡/02期/老大哥之眼/周期补齐未获得效果的单位",
-    "mod": "周期效果",
-    "isInformalData": false,
-    "baseEffect": "OtherEffect",
-    "cantBeDispelled": true,
-    "bForever": true,
-    "durationFrame": 1,
-    "overlayType": "UseNew",
-    "overlayTimeType": "NotChange",
-    "level": 1,
-    "levelMax": 1,
-    "baseValue_SN": 10000,
-    "firstFrame": 1,
-    "intervalFrame": 60,
-    "dotEffectList": [
-      {
-        "buffId": 10432854,
-        "targetType": "Owner"
-      }
-    ]
-  },
-  {
-    "id": 10432857,
-    "idCN": "BUFF/04魔女活动/2期/咕卡/02期/虫之诗/额外精神伤害",
-    "mod": "伤害",
-    "isInformalData": false,
-    "baseEffect": "OtherEffect",
-    "type": "Psychic",
-    "source": "Atk",
-    "skillSelect": "Default",
-    "skillRateTag": "A",
-    "skillRateFactorSN": 100000,
-    "isNoAdditionalAttack": true,
-    "isSkillAttack": true
-  },
-  {
-    "id": 10432858,
-    "idCN": "BUFF/04魔女活动/2期/咕卡/02期/虫之诗/随机检索1名敌方",
-    "mod": "检索单位添加buff",
-    "isInformalData": false,
-    "baseEffect": "OtherEffect",
-    "targetType": "OnlyTeam2",
-    "targetTagList": [],
-    "radius_SN": 240000,
-    "attributeType": "HpMax",
-    "condition": "All",
-    "numberType": "Number",
-    "number_SN": 0,
-    "filterBuffFO": -1,
-    "filterBuffTypeFO": -1,
-    "filterBuffJudgeType": "Greater",
-    "filterBuffLevel": 0,
-    "buffSortType": "All",
-    "filterStance": "DeafaultStance",
-    "filterPosition": "DefaultPos",
-    "isAimSelf": false,
-    "targetCount": 1,
-    "buffId": 10432857,
-    "isRandom": true,
-    "useTargetProperty": false
-  },
-  {
-    "id": 10432859,
-    "idCN": "快乐BUFF树/04魔女活动/2期/咕卡/02期/虫之诗/用牌后从咕卡施加者检索",
-    "mod": "BUFF树",
-    "isInformalData": false,
-    "baseEffect": "OtherEffect",
-    "treeRoot": [
-      {
-        "buffId": 10432858,
-        "targetType": "Owner"
-      },
-      {}
-    ]
-  },
-  {
-    "id": 10432860,
-    "idCN": "BUFF/04魔女活动/2期/咕卡/02期/虫之诗/使用对应标签的牌时触发",
-    "mod": "卡牌触发-连续使用指定tag卡牌",
-    "isInformalData": false,
-    "baseEffect": "OtherEffect",
-    "cantBeDispelled": true,
-    "bForever": true,
-    "durationFrame": 1,
-    "overlayType": "UseNew",
-    "overlayTimeType": "NotChange",
-    "level": 1,
-    "levelMax": 1,
-    "baseValue_SN": 10000,
-    "buffId": 10432859,
-    "count_SN": 10000,
-    "cooldownFrame": 60,
-    "tagList": [
-      {
-        "tagId": 12602270
-      }
-    ],
-    "tagType": "And",
-    "notUseCardActionData": true
-  },
-  {
-    "id": 10432849,
-    "idCN": "BUFF/04魔女活动/2期/咕卡/02期/宇宙力学原理/晦暗伤害提高",
-    "mod": "持续效果",
-    "isInformalData": false,
-    "baseEffect": "PositiveEffect",
-    "cantBeDispelled": true,
-    "bForever": true,
-    "durationFrame": 1,
-    "overlayType": "UseNew",
-    "overlayTimeType": "NotChange",
-    "level": 1,
-    "levelMax": 1,
-    "baseValue_SN": 10000,
-    "attributeChangeList": [
-      {
-        "attributeType": "MakeDamageUpUmbra",
-        "numberType": "Percent",
-        "rateTag": "A",
-        "value_SN": 0,
-        "level": 1
-      }
-    ]
-  },
-  {
-    "id": 10432854,
-    "idCN": "BUFF/04魔女活动/2期/咕卡/02期/老大哥之眼/检索未降低攻击的敌方全体",
-    "mod": "检索单位添加buff",
-    "isInformalData": false,
-    "baseEffect": "OtherEffect",
-    "targetType": "OnlyTeam2",
-    "targetTagList": [],
-    "radius_SN": 240000,
-    "attributeType": "HpMax",
-    "condition": "All",
-    "numberType": "Number",
-    "number_SN": 0,
-    "filterBuffFO": 10432853,
-    "filterBuffTypeFO": -1,
-    "filterBuffJudgeType": "Less",
-    "filterBuffLevel": 1,
-    "buffSortType": "All",
-    "filterStance": "DeafaultStance",
-    "filterPosition": "DefaultPos",
-    "isAimSelf": false,
-    "targetCount": 99,
-    "buffId": 10432853,
-    "isRandom": false,
-    "useTargetProperty": false
-  },
-  {
-    "id": 10432856,
-    "idCN": "BUFF/04魔女活动/2期/咕卡/02期/老大哥之眼/小队挂载",
-    "mod": "小队添加buff",
-    "isInformalData": false,
-    "baseEffect": "OtherEffect",
-    "buffId": 10432855
-  },
-  {
-    "id": 10432862,
-    "idCN": "BUFF/04魔女活动/2期/咕卡/02期/玄君七章秘经/可叠加防御力降低",
-    "mod": "持续效果",
-    "isInformalData": false,
-    "baseEffect": "NegativeEffect",
-    "cantBeDispelled": true,
-    "bForever": true,
-    "durationFrame": 1,
-    "overlayType": "AddSource",
-    "overlayTimeType": "NotChange",
-    "level": 1,
-    "levelMax": 999999,
-    "baseValue_SN": -10000,
-    "isSameAttribute": true,
-    "typeTagList": [
-      {
-        "tagId": 12601820
-      },
-      {
-        "tagId": 12601822
-      },
-      {
-        "tagId": 12602209
-      }
-    ],
-    "attributeChangeList": [
-      {
-        "attributeType": "Def",
-        "numberType": "Number",
-        "rateTag": "A",
-        "value_SN": 0,
-        "level": 1
-      }
-    ]
-  },
-  {
-    "id": 10432863,
-    "idCN": "BUFF/04魔女活动/2期/咕卡/02期/玄君七章秘经/检索敌方全体",
-    "mod": "检索单位添加buff",
-    "isInformalData": false,
-    "baseEffect": "OtherEffect",
-    "targetType": "OnlyTeam2",
-    "targetTagList": [],
-    "radius_SN": 240000,
-    "attributeType": "HpMax",
-    "condition": "All",
-    "numberType": "Number",
-    "number_SN": 0,
-    "filterBuffFO": -1,
-    "filterBuffTypeFO": -1,
-    "filterBuffJudgeType": "Greater",
-    "filterBuffLevel": 0,
-    "buffSortType": "All",
-    "filterStance": "DeafaultStance",
-    "filterPosition": "DefaultPos",
-    "isAimSelf": false,
-    "targetCount": 99,
-    "buffId": 10432862,
-    "isRandom": false,
-    "useTargetProperty": false
-  },
-  {
-    "id": 10432861,
-    "idCN": "BUFF/04魔女活动/2期/咕卡/02期/虫之诗/小队挂载",
-    "mod": "小队添加buff",
-    "isInformalData": false,
-    "baseEffect": "OtherEffect",
-    "buffId": 10432860
-  },
-  {
-    "id": 10432844,
-    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/检索敌方全体加攻",
-    "mod": "检索单位添加buff",
-    "isInformalData": false,
-    "battleTagIdList": [],
-    "typeTagList": [],
-    "baseEffect": "OtherEffect",
-    "isNotChangePos": false,
-    "targetType": "Enemy",
-    "targetTagList": [],
-    "attributeType": "HpMax",
-    "condition": "All",
-    "numberType": "Number",
-    "number_SN": 0,
-    "filterBuffTypeFO": -1,
-    "filterBuffFO": -1,
-    "filterBuffJudgeType": "Greater",
-    "filterBuffLevel": 0,
-    "buffSortType": "All",
-    "filterStance": "DeafaultStance",
-    "filterPosition": "DefaultPos",
-    "isAimSelf": false,
-    "targetCount": 0,
-    "radius_SN": 240000,
-    "buffId": 10432843,
-    "isForceSearch": false,
-    "isRandom": false,
-    "useTargetProperty": false
-  },
-  {
-    "id": 10432842,
-    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/自身防御力加980",
-    "mod": "持续效果",
-    "isInformalData": false,
-    "battleTagIdList": [],
-    "typeTagList": [],
-    "baseEffect": "PositiveEffect",
-    "isNotChangePos": false,
-    "cantBeDispelled": true,
-    "bForever": true,
-    "durationFrame": 1,
-    "buffTypeFO": -1,
-    "overlayType": "NotChange",
-    "overlayTimeType": "NotChange",
-    "level": 1,
-    "levelMax": 1,
-    "isSameAttribute": false,
-    "attributeChangeList": [
-      {
-        "attributeType": "Def",
-        "numberType": "Number",
-        "value_SN": 9800000,
-        "level": 1
-      }
-    ],
-    "baseValue_SN": 10000
-  },
-  {
-    "id": 10432843,
-    "idCN": "BUFF/01敌方/98未知/查特兰奇/书林核心02-05/内幕/敌方攻击力提高98%",
-    "mod": "持续效果",
-    "isInformalData": false,
-    "battleTagIdList": [],
-    "typeTagList": [],
-    "baseEffect": "PositiveEffect",
-    "isNotChangePos": false,
-    "cantBeDispelled": true,
-    "bForever": true,
-    "durationFrame": 1,
-    "buffTypeFO": -1,
-    "overlayType": "NotChange",
-    "overlayTimeType": "NotChange",
-    "level": 1,
-    "levelMax": 1,
-    "isSameAttribute": false,
-    "attributeChangeList": [
-      {
-        "attributeType": "Atk",
-        "numberType": "Percent",
-        "value_SN": 9800,
-        "level": 1
-      }
-    ],
-    "baseValue_SN": 10000
-  },
-  {
-    "id": 10432864,
-    "idCN": "快乐BUFF树/04魔女活动/2期/咕卡/02期/玄君七章秘经/用牌后从咕卡施加者检索",
-    "mod": "BUFF树",
-    "isInformalData": false,
-    "baseEffect": "OtherEffect",
-    "treeRoot": [
-      {
-        "buffId": 10432863,
-        "targetType": "Owner"
-      },
-      {}
-    ]
-  },
-  {
-    "id": 10432865,
-    "idCN": "BUFF/04魔女活动/2期/咕卡/02期/玄君七章秘经/使用对应标签的牌时触发",
-    "mod": "卡牌触发-连续使用指定tag卡牌",
-    "isInformalData": false,
-    "baseEffect": "OtherEffect",
-    "cantBeDispelled": true,
-    "bForever": true,
-    "durationFrame": 1,
-    "overlayType": "UseNew",
-    "overlayTimeType": "NotChange",
-    "level": 1,
-    "levelMax": 1,
-    "baseValue_SN": 10000,
-    "buffId": 10432864,
-    "count_SN": 10000,
-    "cooldownFrame": 0,
-    "tagList": [
-      {
-        "tagId": 12600073
-      }
-    ],
-    "tagType": "And",
-    "notUseCardActionData": true
   }
 ]
