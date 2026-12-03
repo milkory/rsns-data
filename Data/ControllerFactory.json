@@ -431,54 +431,68 @@
     "energyRestorePerFrameSN": 0
   },
   {
-    "id": 10300061,
-    "idCN": "我方/03三星/铁盟/雷火",
+    "id": 10300714,
+    "idCN": "我方/05五星/科伦巴/婕丝&西蒙/婕丝&西蒙",
     "mod": "卡牌AI",
-    "actionList": [
-      {
-        "actionID": 10100473
-      },
-      {
-        "actionID": 10100372
-      }
-    ],
-    "skillList": [],
-    "showupSkillList": [],
-    "skillLoopDelayFrame": 1,
-    "shapeShiftList": []
-  },
-  {
-    "id": 10300062,
-    "idCN": "我方/09召唤物/雷火/自走雷",
-    "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
     "effectOffsetX": 0.0,
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10100488
+        "actionID": 10105263
+      },
+      {
+        "actionID": 10105264
+      },
+      {
+        "actionID": 10105249
       }
     ],
     "normalAttackCritID": -1,
     "skillList": [],
     "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [
-      {
-        "actionId": 10100486
-      }
-    ],
+    "showupSkillList": [],
     "skillLoopDelayFrame": 1,
     "shapeShiftList": [],
-    "commandList": [
-      {
-        "actionID": 10101887
-      }
-    ],
+    "commandList": [],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
-    "energyRestorePerFrameSN": 0
+    "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
+    "isSkillDelay": false,
+    "minDelay": 120,
+    "maxDelay": 360
+  },
+  {
+    "id": 10300708,
+    "idCN": "我方/05五星/神秘联动/联动1号/bot01-无垠号",
+    "mod": "基础AI",
+    "isInformalData": false,
+    "targetInvisibleEffectId": -1,
+    "effectOffsetX": 0.0,
+    "effectOffsetY": 0.0,
+    "actionList": [],
+    "normalAttackCritID": -1,
+    "skillList": [],
+    "isInvisibleBeforeShowUp": true,
+    "showupSkillList": [
+      {
+        "actionId": 10105199
+      }
+    ],
+    "skillLoopDelayFrame": 60,
+    "shapeShiftList": [],
+    "commandList": [],
+    "enemySkillList": [],
+    "isUseEnergy": false,
+    "energySkillList": [],
+    "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
+    "isSkillDelay": false,
+    "minDelay": 120,
+    "maxDelay": 360
   },
   {
     "id": 10300064,
@@ -709,29 +723,37 @@
     "energyRestorePerFrameSN": 0
   },
   {
-    "id": 10300112,
-    "idCN": "我方/05五星/铁盟/伊洛娜",
-    "mod": "卡牌AI",
+    "id": 10300688,
+    "idCN": "我方/05五星/联动机动/迪妮莎/bot02-S·E·E·D·S",
+    "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
     "effectOffsetX": 0.0,
     "effectOffsetY": 0.0,
-    "actionList": [
+    "actionList": [],
+    "normalAttackCritID": -1,
+    "skillList": [
       {
-        "actionID": 10100737
+        "actionId": 10104969,
+        "activeFrame": 1,
+        "activeTime": 1.0,
+        "rangeSN": -10000
       }
     ],
-    "normalAttackCritID": -1,
-    "skillList": [],
-    "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [],
-    "skillLoopDelayFrame": 1,
+    "isInvisibleBeforeShowUp": true,
+    "showupSkillList": [
+      {
+        "actionId": 10104971
+      }
+    ],
+    "skillLoopDelayFrame": 60,
     "shapeShiftList": [],
     "commandList": [],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
     "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
     "isSkillDelay": false,
     "minDelay": 120,
     "maxDelay": 360
@@ -976,29 +998,37 @@
     "maxDelay": 360
   },
   {
-    "id": 10300163,
-    "idCN": "我方/05五星/铁盟/多萝西",
-    "mod": "卡牌AI",
+    "id": 10300675,
+    "idCN": "我方/05五星/联动夏娜/夏娜/bot01-亚拉斯特尔",
+    "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
     "effectOffsetX": 0.0,
     "effectOffsetY": 0.0,
-    "actionList": [
+    "actionList": [],
+    "normalAttackCritID": -1,
+    "skillList": [
       {
-        "actionID": 10100320
+        "actionId": 10104931
       }
     ],
-    "normalAttackCritID": -1,
-    "skillList": [],
     "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [],
-    "skillLoopDelayFrame": 1,
+    "showupSkillList": [
+      {
+        "actionId": 10104929
+      }
+    ],
+    "skillLoopDelayFrame": 720,
     "shapeShiftList": [],
     "commandList": [],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
-    "energyRestorePerFrameSN": 0
+    "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
+    "isSkillDelay": false,
+    "minDelay": 120,
+    "maxDelay": 360
   },
   {
     "id": 10300166,
@@ -1100,8 +1130,8 @@
     "shapeShiftList": []
   },
   {
-    "id": 10300198,
-    "idCN": "我方/05五星/帝国/瑞瓦",
+    "id": 10300643,
+    "idCN": "我方/05五星/阿妮塔/时萝/时萝",
     "mod": "卡牌AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
@@ -1109,14 +1139,14 @@
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10104124
+        "actionID": 10104608
       }
     ],
     "normalAttackCritID": -1,
     "skillList": [],
     "isInvisibleBeforeShowUp": false,
     "showupSkillList": [],
-    "skillLoopDelayFrame": -1,
+    "skillLoopDelayFrame": 1,
     "shapeShiftList": [],
     "commandList": [],
     "enemySkillList": [],
@@ -1201,126 +1231,16 @@
     "energyRestorePerFrameSN": 0
   },
   {
-    "id": 10300007,
-    "idCN": "我方/09召唤物/瑞瓦/bot01",
-    "mod": "基础AI",
-    "isInformalData": false,
-    "targetInvisibleEffectId": -1,
-    "effectOffsetX": 0.0,
-    "effectOffsetY": 0.0,
-    "actionList": [
-      {
-        "actionID": 10104233
-      }
-    ],
-    "normalAttackCritID": -1,
-    "skillList": [],
-    "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [
-      {
-        "actionId": 10104252
-      }
-    ],
-    "skillLoopDelayFrame": 360,
-    "shapeShiftList": [],
-    "commandList": [
-      {
-        "actionID": 10104240
-      },
-      {
-        "actionID": 10104232
-      },
-      {
-        "actionID": 10104234
-      }
-    ],
-    "enemySkillList": [],
-    "isUseEnergy": false,
-    "energySkillList": [],
-    "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#FFB200",
-    "isSkillDelay": false,
-    "minDelay": 120,
-    "maxDelay": 360
-  },
-  {
-    "id": 10300014,
-    "idCN": "我方/09召唤物/瑞瓦/bot02",
-    "mod": "基础AI",
-    "isInformalData": false,
-    "targetInvisibleEffectId": -1,
-    "effectOffsetX": 0.0,
-    "effectOffsetY": 0.0,
-    "actionList": [
-      {
-        "actionID": 10104245
-      }
-    ],
-    "normalAttackCritID": -1,
-    "skillList": [],
-    "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [
-      {
-        "actionId": 10104251
-      }
-    ],
-    "skillLoopDelayFrame": 360,
-    "shapeShiftList": [],
-    "commandList": [
-      {
-        "actionID": 10104244
-      },
-      {
-        "actionID": 10104248
-      },
-      {
-        "actionID": 10104250
-      }
-    ],
-    "enemySkillList": [],
-    "isUseEnergy": false,
-    "energySkillList": [],
-    "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#FFB200",
-    "isSkillDelay": false,
-    "minDelay": 120,
-    "maxDelay": 360
-  },
-  {
-    "id": 10300078,
-    "idCN": "我方/09召唤物/多萝西/bot01_莱格爆爆",
-    "mod": "基础AI",
-    "isInformalData": false,
-    "targetInvisibleEffectId": -1,
-    "effectOffsetX": 0.0,
-    "effectOffsetY": 0.0,
-    "actionList": [
-      {
-        "actionID": 10100389
-      }
-    ],
-    "normalAttackCritID": -1,
-    "skillList": [],
-    "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [],
-    "skillLoopDelayFrame": 0,
-    "shapeShiftList": [],
-    "commandList": [],
-    "enemySkillList": [],
-    "isUseEnergy": false,
-    "energySkillList": [],
-    "energyRestorePerFrameSN": 0,
-    "isSkillDelay": false,
-    "minDelay": 120,
-    "maxDelay": 360
-  },
-  {
-    "id": 10300093,
-    "idCN": "我方/03三星/帝国/伽罗尔",
+    "id": 10300728,
+    "idCN": "我方/05五星/联动BS/小红帽/小红帽",
     "mod": "卡牌AI",
+    "isInformalData": false,
+    "targetInvisibleEffectId": -1,
+    "effectOffsetX": 0.0,
+    "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10100408
+        "actionID": 10105403
       }
     ],
     "normalAttackCritID": -1,
@@ -1330,9 +1250,120 @@
     "skillLoopDelayFrame": 1,
     "shapeShiftList": [],
     "commandList": [],
+    "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
-    "energyRestorePerFrameSN": 0
+    "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
+    "isSkillDelay": false,
+    "minDelay": 120,
+    "maxDelay": 360
+  },
+  {
+    "id": 10300724,
+    "idCN": "我方/05五星/联动BS/小红帽/bot01-魄罗",
+    "mod": "基础AI",
+    "isInformalData": false,
+    "targetInvisibleEffectId": -1,
+    "effectOffsetX": 0.0,
+    "effectOffsetY": 0.0,
+    "actionList": [
+      {
+        "actionID": 10105336
+      }
+    ],
+    "normalAttackCritID": -1,
+    "skillList": [],
+    "isInvisibleBeforeShowUp": true,
+    "showupSkillList": [
+      {
+        "actionId": 10105340
+      }
+    ],
+    "skillLoopDelayFrame": 0,
+    "shapeShiftList": [],
+    "commandList": [
+      {
+        "actionID": 10105337
+      },
+      {
+        "actionID": 10105454
+      },
+      {
+        "actionID": 10105453
+      }
+    ],
+    "enemySkillList": [],
+    "isUseEnergy": false,
+    "energySkillList": [],
+    "energyRestorePerFrameSN": 0,
+    "isSkillDelay": false,
+    "minDelay": 0,
+    "maxDelay": 0
+  },
+  {
+    "id": 10300702,
+    "idCN": "我方/05五星/神秘联动/联动1号/联动1号",
+    "mod": "卡牌AI",
+    "isInformalData": false,
+    "targetInvisibleEffectId": -1,
+    "effectOffsetX": 0.0,
+    "effectOffsetY": 0.0,
+    "actionList": [
+      {
+        "actionID": 10105142
+      },
+      {
+        "actionID": 10105227
+      },
+      {
+        "actionID": 10105228
+      }
+    ],
+    "normalAttackCritID": -1,
+    "skillList": [],
+    "isInvisibleBeforeShowUp": false,
+    "showupSkillList": [],
+    "skillLoopDelayFrame": -1,
+    "shapeShiftList": [],
+    "commandList": [],
+    "enemySkillList": [],
+    "isUseEnergy": false,
+    "energySkillList": [],
+    "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
+    "isSkillDelay": false,
+    "minDelay": 120,
+    "maxDelay": 360
+  },
+  {
+    "id": 10300698,
+    "idCN": "我方/05五星/铁盟/伊洛娜·暮光/伊洛娜·暮光",
+    "mod": "卡牌AI",
+    "isInformalData": false,
+    "targetInvisibleEffectId": -1,
+    "effectOffsetX": 0.0,
+    "effectOffsetY": 0.0,
+    "actionList": [
+      {
+        "actionID": 10105095
+      }
+    ],
+    "normalAttackCritID": -1,
+    "skillList": [],
+    "isInvisibleBeforeShowUp": false,
+    "showupSkillList": [],
+    "skillLoopDelayFrame": 1,
+    "shapeShiftList": [],
+    "commandList": [],
+    "enemySkillList": [],
+    "isUseEnergy": false,
+    "energySkillList": [],
+    "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
+    "isSkillDelay": false,
+    "minDelay": 120,
+    "maxDelay": 360
   },
   {
     "id": 10300125,
@@ -1360,29 +1391,47 @@
     "energyRestorePerFrameSN": 0
   },
   {
-    "id": 10300201,
-    "idCN": "我方/05五星/黑月/闻笙",
-    "mod": "卡牌AI",
+    "id": 10300642,
+    "idCN": "我方/05五星/阿妮塔/朵拉弥丝/bot03-帕姆",
+    "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
     "effectOffsetX": 0.0,
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10100914
+        "actionID": 10104599
       }
     ],
     "normalAttackCritID": -1,
     "skillList": [],
     "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [],
+    "showupSkillList": [
+      {
+        "actionId": 10104589
+      }
+    ],
     "skillLoopDelayFrame": 1,
     "shapeShiftList": [],
-    "commandList": [],
+    "commandList": [
+      {
+        "actionID": 10104597
+      },
+      {
+        "actionID": 10104587
+      },
+      {
+        "actionID": 10104601
+      }
+    ],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
-    "energyRestorePerFrameSN": 0
+    "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
+    "isSkillDelay": false,
+    "minDelay": 120,
+    "maxDelay": 360
   },
   {
     "id": 10300250,
@@ -1501,85 +1550,6 @@
     "maxDelay": 360
   },
   {
-    "id": 10300265,
-    "idCN": "我方/09召唤物/埃兹拉/旗",
-    "mod": "基础AI",
-    "actionList": [],
-    "normalAttackCritID": -1,
-    "skillList": [
-      {
-        "actionId": 10101255,
-        "activeFrame": 1440,
-        "activeTime": 24.0
-      }
-    ],
-    "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [],
-    "skillLoopDelayFrame": 1,
-    "shapeShiftList": [],
-    "commandList": [
-      {
-        "actionID": 10101255
-      },
-      {
-        "actionID": 10101255
-      }
-    ]
-  },
-  {
-    "id": 10300266,
-    "idCN": "我方/09召唤物/埃兹拉/弓",
-    "mod": "基础AI",
-    "actionList": [],
-    "normalAttackCritID": -1,
-    "skillList": [
-      {
-        "actionId": 10101253,
-        "activeFrame": 720,
-        "activeTime": 12.0
-      }
-    ],
-    "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [
-      {
-        "actionId": 10101252
-      }
-    ],
-    "skillLoopDelayFrame": 1,
-    "shapeShiftList": [],
-    "commandList": [
-      {
-        "actionID": 10101251
-      },
-      {
-        "actionID": 10101253
-      }
-    ]
-  },
-  {
-    "id": 10300267,
-    "idCN": "我方/09召唤物/埃兹拉/斧子",
-    "mod": "基础AI",
-    "actionList": [],
-    "normalAttackCritID": -1,
-    "skillList": [
-      {
-        "actionId": 10101249,
-        "activeFrame": 1440,
-        "activeTime": 24.0
-      }
-    ],
-    "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [],
-    "skillLoopDelayFrame": 1,
-    "shapeShiftList": [],
-    "commandList": [
-      {
-        "actionID": 10101244
-      }
-    ]
-  },
-  {
     "id": 10300268,
     "idCN": "我方/03三星/黑月/跳鼠",
     "mod": "卡牌AI",
@@ -1693,69 +1663,44 @@
     "energyRestorePerFrameSN": 0
   },
   {
-    "id": 10300104,
-    "idCN": "我方/09召唤物/埃兹拉/弓2",
+    "id": 10300640,
+    "idCN": "我方/05五星/阿妮塔/朵拉弥丝/bot01-帕姆",
     "mod": "基础AI",
-    "actionList": [],
-    "normalAttackCritID": -1,
-    "skillList": [
-      {
-        "actionId": 10101253,
-        "activeFrame": 1440,
-        "activeTime": 24.0
-      }
-    ],
-    "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [
-      {
-        "actionId": 10101252
-      }
-    ],
-    "skillLoopDelayFrame": 1,
-    "shapeShiftList": [],
-    "commandList": [
-      {
-        "actionID": 10101251
-      },
-      {
-        "actionID": 10101253
-      }
-    ]
-  },
-  {
-    "id": 10300231,
-    "idCN": "我方/02二星/波克士",
-    "mod": "卡牌AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
     "effectOffsetX": 0.0,
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10101373
-      },
-      {
-        "actionID": 10101377
+        "actionID": 10104562
       }
     ],
     "normalAttackCritID": -1,
     "skillList": [],
     "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [],
-    "skillLoopDelayFrame": 300,
+    "showupSkillList": [
+      {
+        "actionId": 10104589
+      }
+    ],
+    "skillLoopDelayFrame": 1,
     "shapeShiftList": [],
     "commandList": [
       {
-        "actionID": 10101643
+        "actionID": 10104595
       },
       {
-        "actionID": 10101644
+        "actionID": 10104587
+      },
+      {
+        "actionID": 10104594
       }
     ],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
     "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
     "isSkillDelay": false,
     "minDelay": 120,
     "maxDelay": 360
@@ -1932,29 +1877,67 @@
     "maxDelay": 360
   },
   {
-    "id": 10300331,
-    "idCN": "我方/05五星/帝国/薇尔岚",
-    "mod": "卡牌AI",
+    "id": 10300608,
+    "idCN": "我方/05五星/铁盟/小麦/bot01-松果钻地炸弹",
+    "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
     "effectOffsetX": 0.0,
     "effectOffsetY": 0.0,
-    "actionList": [
+    "actionList": [],
+    "normalAttackCritID": -1,
+    "skillList": [
       {
-        "actionID": 10101522
+        "actionId": 10104294,
+        "activeFrame": 60,
+        "activeTime": 1.0,
+        "rangeSN": -10000
+      },
+      {
+        "actionId": 10104294,
+        "activeFrame": 120,
+        "activeTime": 2.0,
+        "rangeSN": -10000
+      },
+      {
+        "actionId": 10104294,
+        "activeFrame": 180,
+        "activeTime": 3.0,
+        "rangeSN": -10000
+      },
+      {
+        "actionId": 10104294,
+        "activeFrame": 240,
+        "activeTime": 4.0,
+        "rangeSN": -10000
+      },
+      {
+        "actionId": 10104294,
+        "activeFrame": 299,
+        "activeTime": 4.9833,
+        "rangeSN": -10000
+      },
+      {
+        "actionId": 10104295,
+        "activeFrame": 300,
+        "activeTime": 5.0,
+        "rangeSN": -10000
       }
     ],
-    "normalAttackCritID": -1,
-    "skillList": [],
     "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [],
-    "skillLoopDelayFrame": 1,
+    "showupSkillList": [
+      {
+        "actionId": 10104291
+      }
+    ],
+    "skillLoopDelayFrame": 9999,
     "shapeShiftList": [],
     "commandList": [],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
     "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
     "isSkillDelay": false,
     "minDelay": 120,
     "maxDelay": 360
@@ -2082,24 +2065,37 @@
     "energyRestorePerFrameSN": 0
   },
   {
-    "id": 10300095,
-    "idCN": "我方/09召唤物/伽罗尔/气球",
+    "id": 10300689,
+    "idCN": "我方/05五星/联动机动/迪妮莎/bot01-浮游狙击枪",
     "mod": "基础AI",
-    "actionList": [],
-    "normalAttackCritID": -1,
-    "skillList": [],
-    "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [
+    "isInformalData": false,
+    "targetInvisibleEffectId": -1,
+    "effectOffsetX": 0.0,
+    "effectOffsetY": 0.0,
+    "actionList": [
       {
-        "actionId": 10100409
+        "actionID": 10104967
       }
     ],
-    "skillLoopDelayFrame": 0,
+    "normalAttackCritID": -1,
+    "skillList": [],
+    "isInvisibleBeforeShowUp": true,
+    "showupSkillList": [
+      {
+        "actionId": 10104964
+      }
+    ],
+    "skillLoopDelayFrame": -1,
     "shapeShiftList": [],
     "commandList": [],
+    "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
-    "energyRestorePerFrameSN": 0
+    "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
+    "isSkillDelay": false,
+    "minDelay": 120,
+    "maxDelay": 360
   },
   {
     "id": 10300101,
@@ -4406,8 +4402,8 @@
     "maxDelay": 360
   },
   {
-    "id": 10300041,
-    "idCN": "我方/09召唤物/波克士/MK2",
+    "id": 10300716,
+    "idCN": "我方/05五星/科伦巴/婕丝&西蒙/bot01-车组乘员-仅射击",
     "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
@@ -4415,34 +4411,35 @@
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10100242
+        "actionID": 10105254
       }
     ],
     "normalAttackCritID": -1,
-    "skillList": [],
-    "isInvisibleBeforeShowUp": false,
+    "skillList": [
+      {
+        "actionId": 10105271,
+        "activeFrame": 1,
+        "activeTime": 1.0,
+        "rangeSN": -10000
+      }
+    ],
+    "isInvisibleBeforeShowUp": true,
     "showupSkillList": [
       {
-        "actionId": 10100241
+        "actionId": 10105252
       }
     ],
-    "skillLoopDelayFrame": 1,
+    "skillLoopDelayFrame": 9000,
     "shapeShiftList": [],
-    "commandList": [
-      {
-        "actionID": 10102061
-      },
-      {
-        "actionID": 10102062
-      },
-      {
-        "actionID": 10102063
-      }
-    ],
+    "commandList": [],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
-    "energyRestorePerFrameSN": 0
+    "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
+    "isSkillDelay": false,
+    "minDelay": 120,
+    "maxDelay": 360
   },
   {
     "id": 10300042,
@@ -4676,32 +4673,44 @@
     "maxDelay": 360
   },
   {
-    "id": 10300052,
-    "idCN": "我方/03三星/科伦巴/遥",
-    "mod": "卡牌AI",
+    "id": 10300715,
+    "idCN": "我方/05五星/科伦巴/婕丝&西蒙/bot01-车组乘员",
+    "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
     "effectOffsetX": 0.0,
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10100261
-      },
-      {
-        "actionID": 10100836
+        "actionID": 10105254
       }
     ],
     "normalAttackCritID": -1,
-    "skillList": [],
-    "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [],
-    "skillLoopDelayFrame": 1,
+    "skillList": [
+      {
+        "actionId": 10105268,
+        "activeFrame": 1,
+        "activeTime": 1.0,
+        "rangeSN": -10000
+      }
+    ],
+    "isInvisibleBeforeShowUp": true,
+    "showupSkillList": [
+      {
+        "actionId": 10105252
+      }
+    ],
+    "skillLoopDelayFrame": 9000,
     "shapeShiftList": [],
     "commandList": [],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
-    "energyRestorePerFrameSN": 0
+    "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
+    "isSkillDelay": false,
+    "minDelay": 120,
+    "maxDelay": 360
   },
   {
     "id": 10300063,
@@ -5004,8 +5013,8 @@
     "maxDelay": 360
   },
   {
-    "id": 10300082,
-    "idCN": "我方/09召唤物/遥/挨揍宝",
+    "id": 10300700,
+    "idCN": "我方/05五星/铁盟/伊洛娜·暮光/bot01-发条列车长",
     "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
@@ -5013,28 +5022,35 @@
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10101248
+        "actionID": 10105104
       }
     ],
     "normalAttackCritID": -1,
-    "skillList": [],
-    "isInvisibleBeforeShowUp": true,
+    "skillList": [
+      {
+        "actionId": 10105162,
+        "activeFrame": 1,
+        "activeTime": 1.0,
+        "rangeSN": -10000
+      }
+    ],
+    "isInvisibleBeforeShowUp": false,
     "showupSkillList": [
       {
-        "actionId": 10101000
+        "actionId": 10105102
       }
     ],
-    "skillLoopDelayFrame": 1,
+    "skillLoopDelayFrame": 0,
     "shapeShiftList": [],
-    "commandList": [
-      {
-        "actionID": 10101780
-      }
-    ],
+    "commandList": [],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
-    "energyRestorePerFrameSN": 0
+    "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
+    "isSkillDelay": false,
+    "minDelay": 120,
+    "maxDelay": 360
   },
   {
     "id": 10300081,
@@ -5507,29 +5523,33 @@
     "maxDelay": 480
   },
   {
-    "id": 10300119,
-    "idCN": "我方/09召唤物/闻笙/冰壁",
-    "mod": "基础AI",
+    "id": 10300687,
+    "idCN": "我方/05五星/联动机动/迪妮莎/迪妮莎",
+    "mod": "卡牌AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
     "effectOffsetX": 0.0,
     "effectOffsetY": 0.0,
-    "actionList": [],
+    "actionList": [
+      {
+        "actionID": 10104963
+      }
+    ],
     "normalAttackCritID": -1,
     "skillList": [],
     "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [
-      {
-        "actionId": 10101646
-      }
-    ],
-    "skillLoopDelayFrame": 1,
+    "showupSkillList": [],
+    "skillLoopDelayFrame": 360,
     "shapeShiftList": [],
     "commandList": [],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
-    "energyRestorePerFrameSN": 0
+    "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
+    "isSkillDelay": false,
+    "minDelay": 120,
+    "maxDelay": 360
   },
   {
     "id": 10300121,
@@ -5560,29 +5580,34 @@
     "energyRestorePerFrameSN": 0
   },
   {
-    "id": 10300120,
-    "idCN": "我方/09召唤物/多萝西/bot02_链暴雷",
+    "id": 10300686,
+    "idCN": "我方/05五星/阿妮塔/露比/bot01-锐锋",
     "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
     "effectOffsetX": 0.0,
     "effectOffsetY": 0.0,
-    "actionList": [],
-    "normalAttackCritID": -1,
-    "skillList": [],
-    "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [],
-    "skillLoopDelayFrame": 0,
-    "shapeShiftList": [],
-    "commandList": [
+    "actionList": [
       {
-        "actionID": 10100496
+        "actionID": 10104945
       }
     ],
+    "normalAttackCritID": -1,
+    "skillList": [],
+    "isInvisibleBeforeShowUp": true,
+    "showupSkillList": [
+      {
+        "actionId": 10104950
+      }
+    ],
+    "skillLoopDelayFrame": -1,
+    "shapeShiftList": [],
+    "commandList": [],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
     "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
     "isSkillDelay": false,
     "minDelay": 120,
     "maxDelay": 360
@@ -5797,8 +5822,8 @@
     "energyRestorePerFrameSN": 0
   },
   {
-    "id": 10300128,
-    "idCN": "我方/04四星/阿妮塔/伊尔",
+    "id": 10300685,
+    "idCN": "我方/05五星/阿妮塔/露比/露比",
     "mod": "卡牌AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
@@ -5806,59 +5831,56 @@
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10101844
+        "actionID": 10104939
       },
       {
-        "actionID": 10101848
+        "actionID": 10104944
       }
     ],
     "normalAttackCritID": -1,
     "skillList": [],
     "isInvisibleBeforeShowUp": false,
     "showupSkillList": [],
-    "skillLoopDelayFrame": 1,
+    "skillLoopDelayFrame": 240,
     "shapeShiftList": [],
     "commandList": [],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
-    "energyRestorePerFrameSN": 0
+    "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
+    "isSkillDelay": false,
+    "minDelay": 120,
+    "maxDelay": 360
   },
   {
-    "id": 10300129,
-    "idCN": "我方/09召唤物/伊尔/404-防御版",
-    "mod": "基础AI",
+    "id": 10300684,
+    "idCN": "我方/05五星/联动夏娜/夏娜/夏娜",
+    "mod": "卡牌AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
     "effectOffsetX": 0.0,
     "effectOffsetY": 0.0,
-    "actionList": [],
+    "actionList": [
+      {
+        "actionID": 10104919
+      },
+      {
+        "actionID": 10104925
+      }
+    ],
     "normalAttackCritID": -1,
-    "skillList": [
-      {
-        "actionId": 10101982,
-        "activeFrame": 1,
-        "activeTime": 1.0,
-        "rangeSN": -10000
-      }
-    ],
+    "skillList": [],
     "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [
-      {
-        "actionId": 10101989
-      }
-    ],
-    "skillLoopDelayFrame": 0,
+    "showupSkillList": [],
+    "skillLoopDelayFrame": 720,
     "shapeShiftList": [],
-    "commandList": [
-      {
-        "actionID": 10102047
-      }
-    ],
+    "commandList": [],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
     "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
     "isSkillDelay": false,
     "minDelay": 120,
     "maxDelay": 360
@@ -5892,32 +5914,44 @@
     "maxDelay": 360
   },
   {
-    "id": 10300131,
-    "idCN": "我方/04四星/阿妮塔/卡莱雅",
-    "mod": "卡牌AI",
+    "id": 10300679,
+    "idCN": "我方/05五星/铁盟/拉妲/bot03-铁翼攻击机加速加子弹",
+    "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
     "effectOffsetX": 0.0,
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10101870
-      },
-      {
-        "actionID": 10101871
+        "actionID": 10104837
       }
     ],
     "normalAttackCritID": -1,
-    "skillList": [],
-    "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [],
-    "skillLoopDelayFrame": 1,
+    "skillList": [
+      {
+        "actionId": 10104846,
+        "activeFrame": 1,
+        "activeTime": 1.0,
+        "rangeSN": -10000
+      }
+    ],
+    "isInvisibleBeforeShowUp": true,
+    "showupSkillList": [
+      {
+        "actionId": 10104842
+      }
+    ],
+    "skillLoopDelayFrame": 99999,
     "shapeShiftList": [],
     "commandList": [],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
-    "energyRestorePerFrameSN": 0
+    "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
+    "isSkillDelay": false,
+    "minDelay": 120,
+    "maxDelay": 360
   },
   {
     "id": 10300132,
@@ -6568,8 +6602,8 @@
     "maxDelay": 360
   },
   {
-    "id": 10300150,
-    "idCN": "我方/09召唤物/伊尔/404-攻击版",
+    "id": 10300678,
+    "idCN": "我方/05五星/铁盟/拉妲/bot02-雷兽加速",
     "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
@@ -6577,67 +6611,72 @@
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10101986
+        "actionID": 10104836
       }
     ],
-    "normalAttackCritID": -1,
-    "skillList": [],
-    "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [
-      {
-        "actionId": 10101989
-      }
-    ],
-    "skillLoopDelayFrame": 0,
-    "shapeShiftList": [],
-    "commandList": [
-      {
-        "actionID": 10102047
-      }
-    ],
-    "enemySkillList": [],
-    "isUseEnergy": false,
-    "energySkillList": [],
-    "energyRestorePerFrameSN": 0,
-    "isSkillDelay": false,
-    "minDelay": 120,
-    "maxDelay": 360
-  },
-  {
-    "id": 10300151,
-    "idCN": "我方/09召唤物/伊尔/404-治疗版",
-    "mod": "基础AI",
-    "isInformalData": false,
-    "targetInvisibleEffectId": -1,
-    "effectOffsetX": 0.0,
-    "effectOffsetY": 0.0,
-    "actionList": [],
     "normalAttackCritID": -1,
     "skillList": [
       {
-        "actionId": 10101988,
+        "actionId": 10104849,
         "activeFrame": 1,
         "activeTime": 1.0,
         "rangeSN": -10000
       }
     ],
-    "isInvisibleBeforeShowUp": false,
+    "isInvisibleBeforeShowUp": true,
     "showupSkillList": [
       {
-        "actionId": 10101989
+        "actionId": 10104831
       }
     ],
-    "skillLoopDelayFrame": 0,
+    "skillLoopDelayFrame": 39,
     "shapeShiftList": [],
-    "commandList": [
-      {
-        "actionID": 10102047
-      }
-    ],
+    "commandList": [],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
     "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
+    "isSkillDelay": false,
+    "minDelay": 120,
+    "maxDelay": 360
+  },
+  {
+    "id": 10300676,
+    "idCN": "我方/05五星/铁盟/拉妲/bot01-自动机炮加速",
+    "mod": "基础AI",
+    "isInformalData": false,
+    "targetInvisibleEffectId": -1,
+    "effectOffsetX": 0.0,
+    "effectOffsetY": 0.0,
+    "actionList": [
+      {
+        "actionID": 10104829
+      }
+    ],
+    "normalAttackCritID": -1,
+    "skillList": [
+      {
+        "actionId": 10104848,
+        "activeFrame": 1,
+        "activeTime": 1.0,
+        "rangeSN": -10000
+      }
+    ],
+    "isInvisibleBeforeShowUp": true,
+    "showupSkillList": [
+      {
+        "actionId": 10104826
+      }
+    ],
+    "skillLoopDelayFrame": 39,
+    "shapeShiftList": [],
+    "commandList": [],
+    "enemySkillList": [],
+    "isUseEnergy": false,
+    "energySkillList": [],
+    "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
     "isSkillDelay": false,
     "minDelay": 120,
     "maxDelay": 360
@@ -7278,32 +7317,44 @@
     "maxDelay": 360
   },
   {
-    "id": 10300177,
-    "idCN": "我方/04四星/阿妮塔/晃",
-    "mod": "卡牌AI",
+    "id": 10300673,
+    "idCN": "我方/05五星/铁盟/拉妲/bot02-雷兽",
+    "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
     "effectOffsetX": 0.0,
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10102191
-      },
-      {
-        "actionID": 10102192
+        "actionID": 10104836
       }
     ],
     "normalAttackCritID": -1,
-    "skillList": [],
-    "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [],
-    "skillLoopDelayFrame": 1,
+    "skillList": [
+      {
+        "actionId": 10104835,
+        "activeFrame": 1,
+        "activeTime": 1.0,
+        "rangeSN": -10000
+      }
+    ],
+    "isInvisibleBeforeShowUp": true,
+    "showupSkillList": [
+      {
+        "actionId": 10104831
+      }
+    ],
+    "skillLoopDelayFrame": 59,
     "shapeShiftList": [],
     "commandList": [],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
-    "energyRestorePerFrameSN": 0
+    "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
+    "isSkillDelay": false,
+    "minDelay": 120,
+    "maxDelay": 360
   },
   {
     "id": 10300178,
@@ -7364,8 +7415,48 @@
     "maxDelay": 360
   },
   {
-    "id": 10300179,
-    "idCN": "我方/05五星/阿妮塔/卡洛琳",
+    "id": 10300672,
+    "idCN": "我方/05五星/铁盟/拉妲/bot03-铁翼攻击机",
+    "mod": "基础AI",
+    "isInformalData": false,
+    "targetInvisibleEffectId": -1,
+    "effectOffsetX": 0.0,
+    "effectOffsetY": 0.0,
+    "actionList": [
+      {
+        "actionID": 10104837
+      }
+    ],
+    "normalAttackCritID": -1,
+    "skillList": [
+      {
+        "actionId": 10104840,
+        "activeFrame": 1,
+        "activeTime": 1.0,
+        "rangeSN": -10000
+      }
+    ],
+    "isInvisibleBeforeShowUp": true,
+    "showupSkillList": [
+      {
+        "actionId": 10104842
+      }
+    ],
+    "skillLoopDelayFrame": 99999,
+    "shapeShiftList": [],
+    "commandList": [],
+    "enemySkillList": [],
+    "isUseEnergy": false,
+    "energySkillList": [],
+    "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
+    "isSkillDelay": false,
+    "minDelay": 120,
+    "maxDelay": 360
+  },
+  {
+    "id": 10300671,
+    "idCN": "我方/05五星/铁盟/拉妲/拉妲",
     "mod": "卡牌AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
@@ -7373,10 +7464,10 @@
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10102201
+        "actionID": 10104817
       },
       {
-        "actionID": 10102202
+        "actionID": 10104843
       }
     ],
     "normalAttackCritID": -1,
@@ -7389,43 +7480,15 @@
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
-    "energyRestorePerFrameSN": 0
-  },
-  {
-    "id": 10300180,
-    "idCN": "我方/09召唤物/卡莱雅/303",
-    "mod": "基础AI",
-    "isInformalData": false,
-    "targetInvisibleEffectId": -1,
-    "effectOffsetX": 0.0,
-    "effectOffsetY": 0.0,
-    "actionList": [],
-    "normalAttackCritID": -1,
-    "skillList": [],
-    "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [
-      {
-        "actionId": 10102209
-      }
-    ],
-    "skillLoopDelayFrame": 60,
-    "shapeShiftList": [],
-    "commandList": [
-      {
-        "actionID": 10102210
-      }
-    ],
-    "enemySkillList": [],
-    "isUseEnergy": false,
-    "energySkillList": [],
     "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
     "isSkillDelay": false,
     "minDelay": 120,
     "maxDelay": 360
   },
   {
-    "id": 10300181,
-    "idCN": "我方/09召唤物/薇尔岚/星期一",
+    "id": 10300666,
+    "idCN": "我方/05五星/阿妮塔/沃斯托克/bot01-Kto",
     "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
@@ -7433,7 +7496,7 @@
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10101530
+        "actionID": 10104760
       }
     ],
     "normalAttackCritID": -1,
@@ -7441,16 +7504,24 @@
     "isInvisibleBeforeShowUp": false,
     "showupSkillList": [
       {
-        "actionId": 10101527
+        "actionId": 10104761
       }
     ],
-    "skillLoopDelayFrame": 0,
+    "skillLoopDelayFrame": -1,
     "shapeShiftList": [],
-    "commandList": [],
+    "commandList": [
+      {
+        "actionID": 10104758
+      }
+    ],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
-    "energyRestorePerFrameSN": 0
+    "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
+    "isSkillDelay": false,
+    "minDelay": 120,
+    "maxDelay": 360
   },
   {
     "id": 10300182,
@@ -7469,31 +7540,30 @@
     "energyRestorePerFrameSN": 0
   },
   {
-    "id": 10300183,
-    "idCN": "我方/09召唤物/卡洛琳/505",
+    "id": 10300665,
+    "idCN": "我方/05五星/阿妮塔/沃斯托克/bot02-火箭",
     "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
     "effectOffsetX": 0.0,
     "effectOffsetY": 0.0,
-    "actionList": [
-      {
-        "actionID": 10101538
-      }
-    ],
+    "actionList": [],
     "normalAttackCritID": -1,
     "skillList": [],
-    "isInvisibleBeforeShowUp": true,
+    "isInvisibleBeforeShowUp": false,
     "showupSkillList": [
       {
-        "actionId": 10100279
+        "actionId": 10104768
       }
     ],
-    "skillLoopDelayFrame": 0,
+    "skillLoopDelayFrame": -1,
     "shapeShiftList": [],
     "commandList": [
       {
-        "actionID": 10100300
+        "actionID": 10104771
+      },
+      {
+        "actionID": 10104769
       }
     ],
     "enemySkillList": [],
@@ -7506,23 +7576,23 @@
     "maxDelay": 360
   },
   {
-    "id": 10300184,
-    "idCN": "我方/09召唤物/卡洛琳/旗",
-    "mod": "基础AI",
+    "id": 10300664,
+    "idCN": "我方/05五星/阿妮塔/沃斯托克/沃斯托克",
+    "mod": "卡牌AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
     "effectOffsetX": 0.0,
     "effectOffsetY": 0.0,
-    "actionList": [],
-    "normalAttackCritID": -1,
-    "skillList": [],
-    "isInvisibleBeforeShowUp": true,
-    "showupSkillList": [
+    "actionList": [
       {
-        "actionId": 10101539
+        "actionID": 10104752
       }
     ],
-    "skillLoopDelayFrame": 0,
+    "normalAttackCritID": -1,
+    "skillList": [],
+    "isInvisibleBeforeShowUp": false,
+    "showupSkillList": [],
+    "skillLoopDelayFrame": 1,
     "shapeShiftList": [],
     "commandList": [],
     "enemySkillList": [],
@@ -8114,8 +8184,8 @@
     "maxDelay": 360
   },
   {
-    "id": 10300193,
-    "idCN": "我方/09召唤物/晃/液氮喷洒装置12s",
+    "id": 10300644,
+    "idCN": "我方/05五星/阿妮塔/时萝/bot01-707",
     "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
@@ -8125,7 +8195,7 @@
     "normalAttackCritID": -1,
     "skillList": [
       {
-        "actionId": 10100775,
+        "actionId": 10104615,
         "activeFrame": 1,
         "activeTime": 1.0,
         "rangeSN": -10000
@@ -8134,19 +8204,24 @@
     "isInvisibleBeforeShowUp": true,
     "showupSkillList": [
       {
-        "actionId": 10100196
+        "actionId": 10104614
       }
     ],
-    "skillLoopDelayFrame": 0,
+    "skillLoopDelayFrame": 99999,
     "shapeShiftList": [],
-    "commandList": [],
+    "commandList": [
+      {
+        "actionID": 10104619
+      }
+    ],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
     "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
     "isSkillDelay": false,
-    "minDelay": 120,
-    "maxDelay": 360
+    "minDelay": 0,
+    "maxDelay": 0
   },
   {
     "id": 10300194,
@@ -8293,39 +8368,8 @@
     "maxDelay": 360
   },
   {
-    "id": 10300176,
-    "idCN": "我方/05五星/阿妮塔/妮蔻拉",
-    "mod": "卡牌AI",
-    "isInformalData": false,
-    "targetInvisibleEffectId": -1,
-    "effectOffsetX": 0.0,
-    "effectOffsetY": 0.0,
-    "actionList": [
-      {
-        "actionID": 10101288
-      },
-      {
-        "actionID": 10101306
-      }
-    ],
-    "normalAttackCritID": -1,
-    "skillList": [],
-    "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [],
-    "skillLoopDelayFrame": 1,
-    "shapeShiftList": [],
-    "commandList": [],
-    "enemySkillList": [],
-    "isUseEnergy": false,
-    "energySkillList": [],
-    "energyRestorePerFrameSN": 0,
-    "isSkillDelay": false,
-    "minDelay": 120,
-    "maxDelay": 360
-  },
-  {
-    "id": 10300203,
-    "idCN": "我方/09召唤物/妮蔻拉/606",
+    "id": 10300674,
+    "idCN": "我方/05五星/铁盟/拉妲/bot01-自动机炮",
     "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
@@ -8333,28 +8377,75 @@
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10101384
+        "actionID": 10104829
+      }
+    ],
+    "normalAttackCritID": -1,
+    "skillList": [
+      {
+        "actionId": 10104845,
+        "activeFrame": 1,
+        "activeTime": 1.0,
+        "rangeSN": -10000
+      }
+    ],
+    "isInvisibleBeforeShowUp": true,
+    "showupSkillList": [
+      {
+        "actionId": 10104826
+      }
+    ],
+    "skillLoopDelayFrame": 59,
+    "shapeShiftList": [],
+    "commandList": [],
+    "enemySkillList": [],
+    "isUseEnergy": false,
+    "energySkillList": [],
+    "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
+    "isSkillDelay": false,
+    "minDelay": 120,
+    "maxDelay": 360
+  },
+  {
+    "id": 10300641,
+    "idCN": "我方/05五星/阿妮塔/朵拉弥丝/bot02-帕姆",
+    "mod": "基础AI",
+    "isInformalData": false,
+    "targetInvisibleEffectId": -1,
+    "effectOffsetX": 0.0,
+    "effectOffsetY": 0.0,
+    "actionList": [
+      {
+        "actionID": 10104598
       }
     ],
     "normalAttackCritID": -1,
     "skillList": [],
-    "isInvisibleBeforeShowUp": true,
+    "isInvisibleBeforeShowUp": false,
     "showupSkillList": [
       {
-        "actionId": 10101386
+        "actionId": 10104589
       }
     ],
-    "skillLoopDelayFrame": 0,
+    "skillLoopDelayFrame": 1,
     "shapeShiftList": [],
     "commandList": [
       {
-        "actionID": 10101385
+        "actionID": 10104596
+      },
+      {
+        "actionID": 10104587
+      },
+      {
+        "actionID": 10104600
       }
     ],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
     "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
     "isSkillDelay": false,
     "minDelay": 120,
     "maxDelay": 360
@@ -9974,36 +10065,30 @@
     "maxDelay": 360
   },
   {
-    "id": 10300243,
-    "idCN": "我方/09召唤物/晃/液氮喷洒装置15s",
-    "mod": "基础AI",
+    "id": 10300639,
+    "idCN": "我方/05五星/阿妮塔/朵拉弥丝/朵拉弥丝",
+    "mod": "卡牌AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
     "effectOffsetX": 0.0,
     "effectOffsetY": 0.0,
-    "actionList": [],
+    "actionList": [
+      {
+        "actionID": 10104573
+      }
+    ],
     "normalAttackCritID": -1,
-    "skillList": [
-      {
-        "actionId": 10100197,
-        "activeFrame": 1,
-        "activeTime": 1.0,
-        "rangeSN": -10000
-      }
-    ],
-    "isInvisibleBeforeShowUp": true,
-    "showupSkillList": [
-      {
-        "actionId": 10100714
-      }
-    ],
-    "skillLoopDelayFrame": 0,
+    "skillList": [],
+    "isInvisibleBeforeShowUp": false,
+    "showupSkillList": [],
+    "skillLoopDelayFrame": -1,
     "shapeShiftList": [],
     "commandList": [],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
     "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
     "isSkillDelay": false,
     "minDelay": 120,
     "maxDelay": 360
@@ -12631,29 +12716,30 @@
     "maxDelay": 360
   },
   {
-    "id": 10300312,
-    "idCN": "我方/05五星/混沌海/夏尔",
-    "mod": "卡牌AI",
+    "id": 10300611,
+    "idCN": "我方/05五星/铁盟/小麦/bot02-大福号",
+    "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
     "effectOffsetX": 0.0,
     "effectOffsetY": 0.0,
-    "actionList": [
-      {
-        "actionID": 10102717
-      }
-    ],
+    "actionList": [],
     "normalAttackCritID": -1,
     "skillList": [],
     "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [],
-    "skillLoopDelayFrame": 0,
+    "showupSkillList": [
+      {
+        "actionId": 10104319
+      }
+    ],
+    "skillLoopDelayFrame": 9999,
     "shapeShiftList": [],
     "commandList": [],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
     "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
     "isSkillDelay": false,
     "minDelay": 120,
     "maxDelay": 360
@@ -16328,8 +16414,8 @@
     "maxDelay": 360
   },
   {
-    "id": 10300414,
-    "idCN": "我方/09召唤物/夏尔/朱迪",
+    "id": 10300601,
+    "idCN": "我方/05五星/黑月/真咲/bot04-厄瑞波斯",
     "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
@@ -16337,28 +16423,25 @@
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10103071
+        "actionID": 10104157
       }
     ],
     "normalAttackCritID": -1,
     "skillList": [],
-    "isInvisibleBeforeShowUp": true,
+    "isInvisibleBeforeShowUp": false,
     "showupSkillList": [
       {
-        "actionId": 10103075
+        "actionId": 10104155
       }
     ],
     "skillLoopDelayFrame": 0,
     "shapeShiftList": [],
-    "commandList": [
-      {
-        "actionID": 10103076
-      }
-    ],
+    "commandList": [],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
     "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
     "isSkillDelay": false,
     "minDelay": 120,
     "maxDelay": 360
@@ -16879,67 +16962,67 @@
     "maxDelay": 360
   },
   {
-    "id": 10300424,
-    "idCN": "我方/09召唤物/安菲娅/克鲁索",
+    "id": 10300600,
+    "idCN": "我方/05五星/黑月/真咲/bot02-科赛特斯",
     "mod": "基础AI",
-    "isInformalData": false,
-    "targetInvisibleEffectId": -1,
-    "effectOffsetX": 0.0,
-    "effectOffsetY": 0.0,
-    "actionList": [],
-    "normalAttackCritID": -1,
-    "skillList": [
-      {
-        "actionId": 10102357,
-        "activeFrame": 1,
-        "activeTime": 1.0,
-        "rangeSN": -10000
-      }
-    ],
-    "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [
-      {
-        "actionId": 10103077
-      }
-    ],
-    "skillLoopDelayFrame": 6000,
-    "shapeShiftList": [],
-    "commandList": [],
-    "enemySkillList": [],
-    "isUseEnergy": false,
-    "energySkillList": [],
-    "energyRestorePerFrameSN": 0,
-    "isSkillDelay": false,
-    "minDelay": 120,
-    "maxDelay": 360
-  },
-  {
-    "id": 10300425,
-    "idCN": "我方/05五星/阿妮塔/安菲娅",
-    "mod": "卡牌AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
     "effectOffsetX": 0.0,
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10103118
-      },
-      {
-        "actionID": 10103119
+        "actionID": 10104203
       }
     ],
     "normalAttackCritID": -1,
     "skillList": [],
-    "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [],
-    "skillLoopDelayFrame": 1,
+    "isInvisibleBeforeShowUp": true,
+    "showupSkillList": [
+      {
+        "actionId": 10104216
+      }
+    ],
+    "skillLoopDelayFrame": 0,
     "shapeShiftList": [],
     "commandList": [],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
     "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
+    "isSkillDelay": false,
+    "minDelay": 120,
+    "maxDelay": 360
+  },
+  {
+    "id": 10300592,
+    "idCN": "我方/05五星/黑月/真咲/bot05-皇家卫兵",
+    "mod": "基础AI",
+    "isInformalData": false,
+    "targetInvisibleEffectId": -1,
+    "effectOffsetX": 0.0,
+    "effectOffsetY": 0.0,
+    "actionList": [
+      {
+        "actionID": 10104193
+      }
+    ],
+    "normalAttackCritID": -1,
+    "skillList": [],
+    "isInvisibleBeforeShowUp": false,
+    "showupSkillList": [
+      {
+        "actionId": 10104185
+      }
+    ],
+    "skillLoopDelayFrame": 0,
+    "shapeShiftList": [],
+    "commandList": [],
+    "enemySkillList": [],
+    "isUseEnergy": false,
+    "energySkillList": [],
+    "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
     "isSkillDelay": false,
     "minDelay": 120,
     "maxDelay": 360
@@ -19015,32 +19098,34 @@
     "maxDelay": 360
   },
   {
-    "id": 10300468,
-    "idCN": "我方/05五星/铁盟/帕拉笛",
-    "mod": "卡牌AI",
+    "id": 10300591,
+    "idCN": "我方/05五星/黑月/真咲/bot03-倪克斯",
+    "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
     "effectOffsetX": 0.0,
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10103389
-      },
-      {
-        "actionID": 10103387
+        "actionID": 10104180
       }
     ],
     "normalAttackCritID": -1,
     "skillList": [],
     "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [],
-    "skillLoopDelayFrame": 1,
+    "showupSkillList": [
+      {
+        "actionId": 10104181
+      }
+    ],
+    "skillLoopDelayFrame": 0,
     "shapeShiftList": [],
     "commandList": [],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
     "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
     "isSkillDelay": false,
     "minDelay": 120,
     "maxDelay": 360
@@ -19100,8 +19185,8 @@
     "maxDelay": 360
   },
   {
-    "id": 10300473,
-    "idCN": "我方/09召唤物/帕拉笛/bot01_A-1SO",
+    "id": 10300590,
+    "idCN": "我方/05五星/黑月/真咲/bot01-弗莱格桑",
     "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
@@ -19109,7 +19194,7 @@
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10103440
+        "actionID": 10104175
       }
     ],
     "normalAttackCritID": -1,
@@ -19117,29 +19202,21 @@
     "isInvisibleBeforeShowUp": true,
     "showupSkillList": [
       {
-        "actionId": 10103422
+        "actionId": 10104147
       }
     ],
     "skillLoopDelayFrame": 0,
     "shapeShiftList": [],
     "commandList": [
       {
-        "actionID": 10103438
-      },
-      {
-        "actionID": 10103437
-      },
-      {
-        "actionID": 10103439
-      },
-      {
-        "actionID": 10103808
+        "actionID": 10104174
       }
     ],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
     "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
     "isSkillDelay": false,
     "minDelay": 120,
     "maxDelay": 360
@@ -19420,8 +19497,37 @@
     "maxDelay": 150
   },
   {
-    "id": 10300475,
-    "idCN": "我方/09召唤物/帕拉笛/bot02_A-2SO",
+    "id": 10300589,
+    "idCN": "我方/05五星/黑月/真咲/真咲",
+    "mod": "卡牌AI",
+    "isInformalData": false,
+    "targetInvisibleEffectId": -1,
+    "effectOffsetX": 0.0,
+    "effectOffsetY": 0.0,
+    "actionList": [
+      {
+        "actionID": 10104168
+      }
+    ],
+    "normalAttackCritID": -1,
+    "skillList": [],
+    "isInvisibleBeforeShowUp": false,
+    "showupSkillList": [],
+    "skillLoopDelayFrame": -1,
+    "shapeShiftList": [],
+    "commandList": [],
+    "enemySkillList": [],
+    "isUseEnergy": false,
+    "energySkillList": [],
+    "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
+    "isSkillDelay": false,
+    "minDelay": 120,
+    "maxDelay": 360
+  },
+  {
+    "id": 10300588,
+    "idCN": "我方/05五星/黑月/真咲/bot06-影子枪兵",
     "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
@@ -19429,47 +19535,15 @@
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10103420
+        "actionID": 10104191
       }
     ],
     "normalAttackCritID": -1,
     "skillList": [],
-    "isInvisibleBeforeShowUp": true,
+    "isInvisibleBeforeShowUp": false,
     "showupSkillList": [
       {
-        "actionId": 10103394
-      }
-    ],
-    "skillLoopDelayFrame": 0,
-    "shapeShiftList": [],
-    "commandList": [
-      {
-        "actionID": 10103421
-      }
-    ],
-    "enemySkillList": [],
-    "isUseEnergy": false,
-    "energySkillList": [],
-    "energyRestorePerFrameSN": 0,
-    "isSkillDelay": false,
-    "minDelay": 120,
-    "maxDelay": 360
-  },
-  {
-    "id": 10300477,
-    "idCN": "我方/09召唤物/帕拉笛/bot03_铁幕",
-    "mod": "基础AI",
-    "isInformalData": false,
-    "targetInvisibleEffectId": -1,
-    "effectOffsetX": 0.0,
-    "effectOffsetY": 0.0,
-    "actionList": [],
-    "normalAttackCritID": -1,
-    "skillList": [],
-    "isInvisibleBeforeShowUp": true,
-    "showupSkillList": [
-      {
-        "actionId": 10103443
+        "actionId": 10104178
       }
     ],
     "skillLoopDelayFrame": 0,
@@ -19479,6 +19553,7 @@
     "isUseEnergy": false,
     "energySkillList": [],
     "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
     "isSkillDelay": false,
     "minDelay": 120,
     "maxDelay": 360
@@ -20721,29 +20796,37 @@
     "maxDelay": 360
   },
   {
-    "id": 10300502,
-    "idCN": "我方/03三星/科伦巴/金子小姐",
-    "mod": "卡牌AI",
+    "id": 10300579,
+    "idCN": "我方/05五星/黑月/马吉拉·星仪/bot02-墨尔斯",
+    "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
     "effectOffsetX": 0.0,
     "effectOffsetY": 0.0,
-    "actionList": [
+    "actionList": [],
+    "normalAttackCritID": -1,
+    "skillList": [
       {
-        "actionID": 10103566
+        "actionId": 10103228,
+        "activeFrame": 30,
+        "activeTime": 0.5,
+        "rangeSN": -10000
       }
     ],
-    "normalAttackCritID": -1,
-    "skillList": [],
     "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [],
-    "skillLoopDelayFrame": 1,
+    "showupSkillList": [
+      {
+        "actionId": 10104071
+      }
+    ],
+    "skillLoopDelayFrame": 0,
     "shapeShiftList": [],
     "commandList": [],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
     "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
     "isSkillDelay": false,
     "minDelay": 120,
     "maxDelay": 360
@@ -20780,64 +20863,63 @@
     "maxDelay": 360
   },
   {
-    "id": 10300503,
-    "idCN": "我方/09召唤物/金子/掘金二号",
-    "mod": "基础AI",
+    "id": 10300574,
+    "idCN": "我方/05五星/铁盟/小麦/小麦",
+    "mod": "卡牌AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
     "effectOffsetX": 0.0,
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10103561
+        "actionID": 10104077
+      },
+      {
+        "actionID": 10104235
       }
     ],
     "normalAttackCritID": -1,
     "skillList": [],
     "isInvisibleBeforeShowUp": false,
     "showupSkillList": [],
-    "skillLoopDelayFrame": 456,
+    "skillLoopDelayFrame": 1,
     "shapeShiftList": [],
     "commandList": [],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
-    "energyRestorePerFrameSN": 333,
-    "isSkillDelay": true,
+    "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
+    "isSkillDelay": false,
     "minDelay": 120,
     "maxDelay": 360
   },
   {
-    "id": 10300506,
-    "idCN": "我方/09召唤物/金子/掘金二号_共振2",
-    "mod": "基础AI",
+    "id": 10300569,
+    "idCN": "我方/05五星/黑月/马吉拉·星仪/马吉拉·星仪",
+    "mod": "卡牌AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
     "effectOffsetX": 0.0,
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10103561
+        "actionID": 10104059
       }
     ],
     "normalAttackCritID": -1,
     "skillList": [],
     "isInvisibleBeforeShowUp": false,
     "showupSkillList": [],
-    "skillLoopDelayFrame": 456,
+    "skillLoopDelayFrame": 1,
     "shapeShiftList": [],
     "commandList": [],
     "enemySkillList": [],
-    "isUseEnergy": true,
-    "energySkillList": [
-      {
-        "actionId": 10103594,
-        "isClearEnergy": true,
-        "rangeSN": -10000
-      }
-    ],
-    "energyRestorePerFrameSN": 333,
-    "isSkillDelay": true,
+    "isUseEnergy": false,
+    "energySkillList": [],
+    "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
+    "isSkillDelay": false,
     "minDelay": 120,
     "maxDelay": 360
   },
@@ -20893,35 +20975,30 @@
     "maxDelay": 360
   },
   {
-    "id": 10300507,
-    "idCN": "我方/05五星/学会/罗洁尔·定格",
-    "mod": "卡牌AI",
+    "id": 10300568,
+    "idCN": "我方/05五星/黑月/马吉拉·星仪/bot01-元素尖塔",
+    "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
     "effectOffsetX": 0.0,
     "effectOffsetY": 0.0,
-    "actionList": [
-      {
-        "actionID": 10103608
-      },
-      {
-        "actionID": 10103631
-      },
-      {
-        "actionID": 10103632
-      }
-    ],
+    "actionList": [],
     "normalAttackCritID": -1,
     "skillList": [],
-    "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [],
-    "skillLoopDelayFrame": 160,
+    "isInvisibleBeforeShowUp": true,
+    "showupSkillList": [
+      {
+        "actionId": 10104009
+      }
+    ],
+    "skillLoopDelayFrame": 0,
     "shapeShiftList": [],
     "commandList": [],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
     "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
     "isSkillDelay": false,
     "minDelay": 120,
     "maxDelay": 360
@@ -21335,48 +21412,24 @@
     "maxDelay": 204
   },
   {
-    "id": 10300508,
-    "idCN": "我方/09召唤物/罗洁尔·定格/昂宿七_01",
+    "id": 10300567,
+    "idCN": "我方/05五星/黑月/涟/bot01-瞵鸦",
     "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
     "effectOffsetX": 0.0,
     "effectOffsetY": 0.0,
-    "actionList": [],
-    "normalAttackCritID": -1,
-    "skillList": [],
-    "isInvisibleBeforeShowUp": true,
-    "showupSkillList": [
+    "actionList": [
       {
-        "actionId": 10103687
+        "actionID": 10104049
       }
     ],
-    "skillLoopDelayFrame": 1,
-    "shapeShiftList": [],
-    "commandList": [],
-    "enemySkillList": [],
-    "isUseEnergy": false,
-    "energySkillList": [],
-    "energyRestorePerFrameSN": 0,
-    "isSkillDelay": false,
-    "minDelay": 120,
-    "maxDelay": 360
-  },
-  {
-    "id": 10300520,
-    "idCN": "我方/09召唤物/罗洁尔·定格/昂宿七_03",
-    "mod": "基础AI",
-    "isInformalData": false,
-    "targetInvisibleEffectId": -1,
-    "effectOffsetX": 0.0,
-    "effectOffsetY": 0.0,
-    "actionList": [],
     "normalAttackCritID": -1,
     "skillList": [],
-    "isInvisibleBeforeShowUp": true,
+    "isInvisibleBeforeShowUp": false,
     "showupSkillList": [
       {
-        "actionId": 10103693
+        "actionId": 10104063
       }
     ],
     "skillLoopDelayFrame": 1,
@@ -21392,29 +21445,72 @@
     "maxDelay": 360
   },
   {
-    "id": 10300519,
-    "idCN": "我方/09召唤物/罗洁尔·定格/昂宿七_02",
+    "id": 10300563,
+    "idCN": "我方/05五星/帝国/奥莉薇恩/bot02-茶晶龙共振5",
     "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
     "effectOffsetX": 0.0,
     "effectOffsetY": 0.0,
-    "actionList": [],
-    "normalAttackCritID": -1,
-    "skillList": [],
-    "isInvisibleBeforeShowUp": true,
-    "showupSkillList": [
+    "actionList": [
       {
-        "actionId": 10103690
+        "actionID": 10104031
       }
     ],
-    "skillLoopDelayFrame": 1,
+    "normalAttackCritID": -1,
+    "skillList": [
+      {
+        "actionId": 10104004,
+        "activeFrame": 1,
+        "activeTime": 0.0,
+        "rangeSN": -10000
+      }
+    ],
+    "isInvisibleBeforeShowUp": false,
+    "showupSkillList": [
+      {
+        "actionId": 10104001
+      }
+    ],
+    "skillLoopDelayFrame": 30,
     "shapeShiftList": [],
     "commandList": [],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
     "energyRestorePerFrameSN": 0,
+    "isSkillDelay": false,
+    "minDelay": 120,
+    "maxDelay": 360
+  },
+  {
+    "id": 10300566,
+    "idCN": "我方/05五星/黑月/涟/涟",
+    "mod": "卡牌AI",
+    "isInformalData": false,
+    "targetInvisibleEffectId": -1,
+    "effectOffsetX": 0.0,
+    "effectOffsetY": 0.0,
+    "actionList": [
+      {
+        "actionID": 10104016
+      },
+      {
+        "actionID": 10104020
+      }
+    ],
+    "normalAttackCritID": -1,
+    "skillList": [],
+    "isInvisibleBeforeShowUp": false,
+    "showupSkillList": [],
+    "skillLoopDelayFrame": -1,
+    "shapeShiftList": [],
+    "commandList": [],
+    "enemySkillList": [],
+    "isUseEnergy": false,
+    "energySkillList": [],
+    "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
     "isSkillDelay": false,
     "minDelay": 120,
     "maxDelay": 360
@@ -21996,8 +22092,8 @@
     "maxDelay": 360
   },
   {
-    "id": 10300532,
-    "idCN": "我方/09召唤物/伊洛娜/战术狗",
+    "id": 10300559,
+    "idCN": "我方/05五星/帝国/奥莉薇恩/bot01-彗尾姬",
     "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
@@ -22005,24 +22101,22 @@
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10103787
+        "actionID": 10103996
       }
     ],
     "normalAttackCritID": -1,
     "skillList": [],
-    "isInvisibleBeforeShowUp": true,
-    "showupSkillList": [],
-    "skillLoopDelayFrame": 0,
+    "isInvisibleBeforeShowUp": false,
+    "showupSkillList": [
+      {
+        "actionId": 10103997
+      }
+    ],
+    "skillLoopDelayFrame": 1,
     "shapeShiftList": [],
     "commandList": [
       {
-        "actionID": 10103763
-      },
-      {
-        "actionID": 10100493
-      },
-      {
-        "actionID": 10103786
+        "actionID": 10104005
       }
     ],
     "enemySkillList": [],
@@ -22211,122 +22305,155 @@
     "maxDelay": 360
   },
   {
-    "id": 10300537,
-    "idCN": "我方/05五星/学会天使/乌刹娜",
-    "mod": "卡牌AI",
-    "isInformalData": false,
-    "targetInvisibleEffectId": -1,
-    "effectOffsetX": 0.0,
-    "effectOffsetY": 0.0,
-    "actionList": [
-      {
-        "actionID": 10103819
-      },
-      {
-        "actionID": 10103815
-      }
-    ],
-    "normalAttackCritID": -1,
-    "skillList": [],
-    "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [],
-    "skillLoopDelayFrame": 0,
-    "shapeShiftList": [],
-    "commandList": [],
-    "enemySkillList": [],
-    "isUseEnergy": false,
-    "energySkillList": [],
-    "energyRestorePerFrameSN": 0,
-    "isSkillDelay": false,
-    "minDelay": 120,
-    "maxDelay": 360
-  },
-  {
-    "id": 10300538,
-    "idCN": "我方/05五星/学会天使/乌刹娜_怒气",
-    "mod": "卡牌AI",
-    "isInformalData": false,
-    "targetInvisibleEffectId": -1,
-    "effectOffsetX": 0.0,
-    "effectOffsetY": 0.0,
-    "actionList": [
-      {
-        "actionID": 10103819
-      },
-      {
-        "actionID": 10103815
-      }
-    ],
-    "normalAttackCritID": -1,
-    "skillList": [],
-    "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [],
-    "skillLoopDelayFrame": 0,
-    "shapeShiftList": [],
-    "commandList": [],
-    "enemySkillList": [],
-    "isUseEnergy": true,
-    "energySkillList": [],
-    "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#F88786",
-    "isSkillDelay": false,
-    "minDelay": 120,
-    "maxDelay": 360
-  },
-  {
-    "id": 10300539,
-    "idCN": "我方/05五星/学会天使/罗洁尔",
-    "mod": "卡牌AI",
-    "isInformalData": false,
-    "targetInvisibleEffectId": -1,
-    "effectOffsetX": 0.0,
-    "effectOffsetY": 0.0,
-    "actionList": [
-      {
-        "actionID": 10103868
-      },
-      {
-        "actionID": 10103870
-      },
-      {
-        "actionID": 10103695
-      }
-    ],
-    "normalAttackCritID": -1,
-    "skillList": [],
-    "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [],
-    "skillLoopDelayFrame": 0,
-    "shapeShiftList": [],
-    "commandList": [],
-    "enemySkillList": [],
-    "isUseEnergy": false,
-    "energySkillList": [],
-    "energyRestorePerFrameSN": 0,
-    "isSkillDelay": false,
-    "minDelay": 120,
-    "maxDelay": 360
-  },
-  {
-    "id": 10300540,
-    "idCN": "我方/09召唤物/罗洁尔/真理之眼",
+    "id": 10300558,
+    "idCN": "我方/05五星/帝国/奥莉薇恩/bot02-茶晶龙",
     "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
     "effectOffsetX": 0.0,
     "effectOffsetY": 0.0,
-    "actionList": [],
+    "actionList": [
+      {
+        "actionID": 10104031
+      }
+    ],
+    "normalAttackCritID": -1,
+    "skillList": [
+      {
+        "actionId": 10104008,
+        "activeFrame": 1,
+        "activeTime": 0.0,
+        "rangeSN": -10000
+      }
+    ],
+    "isInvisibleBeforeShowUp": false,
+    "showupSkillList": [
+      {
+        "actionId": 10104001
+      }
+    ],
+    "skillLoopDelayFrame": 30,
+    "shapeShiftList": [],
+    "commandList": [],
+    "enemySkillList": [],
+    "isUseEnergy": false,
+    "energySkillList": [],
+    "energyRestorePerFrameSN": 0,
+    "isSkillDelay": false,
+    "minDelay": 120,
+    "maxDelay": 360
+  },
+  {
+    "id": 10300557,
+    "idCN": "我方/05五星/帝国/奥莉薇恩/奥莉薇恩",
+    "mod": "卡牌AI",
+    "isInformalData": false,
+    "targetInvisibleEffectId": -1,
+    "effectOffsetX": 0.0,
+    "effectOffsetY": 0.0,
+    "actionList": [
+      {
+        "actionID": 10103990
+      }
+    ],
+    "normalAttackCritID": -1,
+    "skillList": [],
+    "isInvisibleBeforeShowUp": false,
+    "showupSkillList": [],
+    "skillLoopDelayFrame": 1,
+    "shapeShiftList": [],
+    "commandList": [],
+    "enemySkillList": [],
+    "isUseEnergy": false,
+    "energySkillList": [],
+    "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
+    "isSkillDelay": false,
+    "minDelay": 120,
+    "maxDelay": 360
+  },
+  {
+    "id": 10300555,
+    "idCN": "我方/05五星/铁盟/莱卡吉亚/bot01-机械狗04",
+    "mod": "基础AI",
+    "isInformalData": false,
+    "targetInvisibleEffectId": -1,
+    "effectOffsetX": 0.0,
+    "effectOffsetY": 0.0,
+    "actionList": [
+      {
+        "actionID": 10103952
+      },
+      {
+        "actionID": 10103953
+      }
+    ],
     "normalAttackCritID": -1,
     "skillList": [],
     "isInvisibleBeforeShowUp": true,
     "showupSkillList": [
       {
-        "actionId": 10103873
+        "actionId": 10103966
       }
     ],
-    "skillLoopDelayFrame": 1,
+    "skillLoopDelayFrame": 0,
     "shapeShiftList": [],
-    "commandList": [],
+    "commandList": [
+      {
+        "actionID": 10103959
+      },
+      {
+        "actionID": 10103962
+      },
+      {
+        "actionID": 10103957
+      }
+    ],
+    "enemySkillList": [],
+    "isUseEnergy": false,
+    "energySkillList": [],
+    "energyRestorePerFrameSN": 0,
+    "isSkillDelay": false,
+    "minDelay": 120,
+    "maxDelay": 360
+  },
+  {
+    "id": 10300554,
+    "idCN": "我方/05五星/铁盟/莱卡吉亚/bot01-机械狗03",
+    "mod": "基础AI",
+    "isInformalData": false,
+    "targetInvisibleEffectId": -1,
+    "effectOffsetX": 0.0,
+    "effectOffsetY": 0.0,
+    "actionList": [
+      {
+        "actionID": 10103946
+      },
+      {
+        "actionID": 10103947
+      }
+    ],
+    "normalAttackCritID": -1,
+    "skillList": [],
+    "isInvisibleBeforeShowUp": true,
+    "showupSkillList": [
+      {
+        "actionId": 10103965
+      }
+    ],
+    "skillLoopDelayFrame": 0,
+    "shapeShiftList": [],
+    "commandList": [
+      {
+        "actionID": 10103958
+      },
+      {
+        "actionID": 10103945
+      },
+      {
+        "actionID": 10103950
+      }
+    ],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
@@ -22963,84 +23090,8 @@
     "maxDelay": 210
   },
   {
-    "id": 10300551,
-    "idCN": "我方/05五星/铁盟/莱卡吉亚",
-    "mod": "卡牌AI",
-    "isInformalData": false,
-    "targetInvisibleEffectId": -1,
-    "effectOffsetX": 0.0,
-    "effectOffsetY": 0.0,
-    "actionList": [
-      {
-        "actionID": 10103924
-      },
-      {
-        "actionID": 10103919
-      }
-    ],
-    "normalAttackCritID": -1,
-    "skillList": [],
-    "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [],
-    "skillLoopDelayFrame": 1,
-    "shapeShiftList": [],
-    "commandList": [],
-    "enemySkillList": [],
-    "isUseEnergy": false,
-    "energySkillList": [],
-    "energyRestorePerFrameSN": 0,
-    "isSkillDelay": false,
-    "minDelay": 120,
-    "maxDelay": 360
-  },
-  {
-    "id": 10300552,
-    "idCN": "我方/09召唤物/莱卡吉亚/机械狗01",
-    "mod": "基础AI",
-    "isInformalData": false,
-    "targetInvisibleEffectId": -1,
-    "effectOffsetX": 0.0,
-    "effectOffsetY": 0.0,
-    "actionList": [
-      {
-        "actionID": 10103922
-      },
-      {
-        "actionID": 10103931
-      }
-    ],
-    "normalAttackCritID": -1,
-    "skillList": [],
-    "isInvisibleBeforeShowUp": true,
-    "showupSkillList": [
-      {
-        "actionId": 10103881
-      }
-    ],
-    "skillLoopDelayFrame": 0,
-    "shapeShiftList": [],
-    "commandList": [
-      {
-        "actionID": 10103938
-      },
-      {
-        "actionID": 10103960
-      },
-      {
-        "actionID": 10103934
-      }
-    ],
-    "enemySkillList": [],
-    "isUseEnergy": false,
-    "energySkillList": [],
-    "energyRestorePerFrameSN": 0,
-    "isSkillDelay": false,
-    "minDelay": 120,
-    "maxDelay": 360
-  },
-  {
     "id": 10300553,
-    "idCN": "我方/09召唤物/莱卡吉亚/机械狗02",
+    "idCN": "我方/05五星/铁盟/莱卡吉亚/bot01-机械狗02",
     "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
@@ -23084,8 +23135,8 @@
     "maxDelay": 360
   },
   {
-    "id": 10300554,
-    "idCN": "我方/09召唤物/莱卡吉亚/机械狗03",
+    "id": 10300552,
+    "idCN": "我方/05五星/铁盟/莱卡吉亚/bot01-机械狗01",
     "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
@@ -23093,10 +23144,10 @@
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10103946
+        "actionID": 10103922
       },
       {
-        "actionID": 10103947
+        "actionID": 10103931
       }
     ],
     "normalAttackCritID": -1,
@@ -23104,20 +23155,20 @@
     "isInvisibleBeforeShowUp": true,
     "showupSkillList": [
       {
-        "actionId": 10103965
+        "actionId": 10103881
       }
     ],
     "skillLoopDelayFrame": 0,
     "shapeShiftList": [],
     "commandList": [
       {
-        "actionID": 10103958
+        "actionID": 10103938
       },
       {
-        "actionID": 10103945
+        "actionID": 10103960
       },
       {
-        "actionID": 10103950
+        "actionID": 10103934
       }
     ],
     "enemySkillList": [],
@@ -23129,42 +23180,90 @@
     "maxDelay": 360
   },
   {
-    "id": 10300555,
-    "idCN": "我方/09召唤物/莱卡吉亚/机械狗04",
-    "mod": "基础AI",
+    "id": 10300551,
+    "idCN": "我方/05五星/铁盟/莱卡吉亚/莱卡吉亚",
+    "mod": "卡牌AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
     "effectOffsetX": 0.0,
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10103952
+        "actionID": 10103924
       },
       {
-        "actionID": 10103953
+        "actionID": 10103919
       }
     ],
+    "normalAttackCritID": -1,
+    "skillList": [],
+    "isInvisibleBeforeShowUp": false,
+    "showupSkillList": [],
+    "skillLoopDelayFrame": 1,
+    "shapeShiftList": [],
+    "commandList": [],
+    "enemySkillList": [],
+    "isUseEnergy": false,
+    "energySkillList": [],
+    "energyRestorePerFrameSN": 0,
+    "isSkillDelay": false,
+    "minDelay": 120,
+    "maxDelay": 360
+  },
+  {
+    "id": 10300540,
+    "idCN": "我方/05五星/学会天使/罗洁尔/bot01-真理之眼",
+    "mod": "基础AI",
+    "isInformalData": false,
+    "targetInvisibleEffectId": -1,
+    "effectOffsetX": 0.0,
+    "effectOffsetY": 0.0,
+    "actionList": [],
     "normalAttackCritID": -1,
     "skillList": [],
     "isInvisibleBeforeShowUp": true,
     "showupSkillList": [
       {
-        "actionId": 10103966
+        "actionId": 10103873
       }
     ],
+    "skillLoopDelayFrame": 1,
+    "shapeShiftList": [],
+    "commandList": [],
+    "enemySkillList": [],
+    "isUseEnergy": false,
+    "energySkillList": [],
+    "energyRestorePerFrameSN": 0,
+    "isSkillDelay": false,
+    "minDelay": 120,
+    "maxDelay": 360
+  },
+  {
+    "id": 10300539,
+    "idCN": "我方/05五星/学会天使/罗洁尔/罗洁尔",
+    "mod": "卡牌AI",
+    "isInformalData": false,
+    "targetInvisibleEffectId": -1,
+    "effectOffsetX": 0.0,
+    "effectOffsetY": 0.0,
+    "actionList": [
+      {
+        "actionID": 10103868
+      },
+      {
+        "actionID": 10103870
+      },
+      {
+        "actionID": 10103695
+      }
+    ],
+    "normalAttackCritID": -1,
+    "skillList": [],
+    "isInvisibleBeforeShowUp": false,
+    "showupSkillList": [],
     "skillLoopDelayFrame": 0,
     "shapeShiftList": [],
-    "commandList": [
-      {
-        "actionID": 10103959
-      },
-      {
-        "actionID": 10103962
-      },
-      {
-        "actionID": 10103957
-      }
-    ],
+    "commandList": [],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
@@ -23237,8 +23336,8 @@
     "maxDelay": 360
   },
   {
-    "id": 10300557,
-    "idCN": "我方/05五星/帝国/奥莉薇恩",
+    "id": 10300538,
+    "idCN": "我方/05五星/学会天使/乌刹娜/乌刹娜_怒气",
     "mod": "卡牌AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
@@ -23246,21 +23345,24 @@
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10103990
+        "actionID": 10103819
+      },
+      {
+        "actionID": 10103815
       }
     ],
     "normalAttackCritID": -1,
     "skillList": [],
     "isInvisibleBeforeShowUp": false,
     "showupSkillList": [],
-    "skillLoopDelayFrame": 1,
+    "skillLoopDelayFrame": 0,
     "shapeShiftList": [],
     "commandList": [],
     "enemySkillList": [],
-    "isUseEnergy": false,
+    "isUseEnergy": true,
     "energySkillList": [],
     "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#FFB200",
+    "energyBarColor": "#F88786",
     "isSkillDelay": false,
     "minDelay": 120,
     "maxDelay": 360
@@ -23320,8 +23422,8 @@
     "maxDelay": 360
   },
   {
-    "id": 10300559,
-    "idCN": "我方/09召唤物/奥莉薇恩/bot01彗尾姬",
+    "id": 10300532,
+    "idCN": "我方/05五星/铁盟/伊洛娜/bot01-战术狗",
     "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
@@ -23329,22 +23431,24 @@
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10103996
+        "actionID": 10103787
       }
     ],
     "normalAttackCritID": -1,
     "skillList": [],
-    "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [
-      {
-        "actionId": 10103997
-      }
-    ],
-    "skillLoopDelayFrame": 1,
+    "isInvisibleBeforeShowUp": true,
+    "showupSkillList": [],
+    "skillLoopDelayFrame": 0,
     "shapeShiftList": [],
     "commandList": [
       {
-        "actionID": 10104005
+        "actionID": 10103763
+      },
+      {
+        "actionID": 10100493
+      },
+      {
+        "actionID": 10103786
       }
     ],
     "enemySkillList": [],
@@ -23356,34 +23460,26 @@
     "maxDelay": 360
   },
   {
-    "id": 10300558,
-    "idCN": "我方/09召唤物/奥莉薇恩/bot02茶晶龙",
-    "mod": "基础AI",
+    "id": 10300537,
+    "idCN": "我方/05五星/学会天使/乌刹娜/乌刹娜",
+    "mod": "卡牌AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
     "effectOffsetX": 0.0,
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10104031
+        "actionID": 10103819
+      },
+      {
+        "actionID": 10103815
       }
     ],
     "normalAttackCritID": -1,
-    "skillList": [
-      {
-        "actionId": 10104008,
-        "activeFrame": 1,
-        "activeTime": 0.0,
-        "rangeSN": -10000
-      }
-    ],
+    "skillList": [],
     "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [
-      {
-        "actionId": 10104001
-      }
-    ],
-    "skillLoopDelayFrame": 30,
+    "showupSkillList": [],
+    "skillLoopDelayFrame": 0,
     "shapeShiftList": [],
     "commandList": [],
     "enemySkillList": [],
@@ -23531,40 +23627,30 @@
     "maxDelay": 360
   },
   {
-    "id": 10300563,
-    "idCN": "我方/09召唤物/奥莉薇恩/bot02茶晶龙共振5",
+    "id": 10300520,
+    "idCN": "我方/05五星/学会/罗洁尔·定格/bot01-昂宿七_03",
     "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
     "effectOffsetX": 0.0,
     "effectOffsetY": 0.0,
-    "actionList": [
-      {
-        "actionID": 10104031
-      }
-    ],
+    "actionList": [],
     "normalAttackCritID": -1,
-    "skillList": [
-      {
-        "actionId": 10104004,
-        "activeFrame": 1,
-        "activeTime": 0.0,
-        "rangeSN": -10000
-      }
-    ],
-    "isInvisibleBeforeShowUp": false,
+    "skillList": [],
+    "isInvisibleBeforeShowUp": true,
     "showupSkillList": [
       {
-        "actionId": 10104001
+        "actionId": 10103693
       }
     ],
-    "skillLoopDelayFrame": 30,
+    "skillLoopDelayFrame": 1,
     "shapeShiftList": [],
     "commandList": [],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
     "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
     "isSkillDelay": false,
     "minDelay": 120,
     "maxDelay": 360
@@ -23621,40 +23707,64 @@
     "maxDelay": 360
   },
   {
-    "id": 10300566,
-    "idCN": "我方/05五星/黑月/涟",
-    "mod": "卡牌AI",
+    "id": 10300519,
+    "idCN": "我方/05五星/学会/罗洁尔·定格/bot01-昂宿七_02",
+    "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
     "effectOffsetX": 0.0,
     "effectOffsetY": 0.0,
-    "actionList": [
-      {
-        "actionID": 10104016
-      },
-      {
-        "actionID": 10104020
-      }
-    ],
+    "actionList": [],
     "normalAttackCritID": -1,
     "skillList": [],
-    "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [],
-    "skillLoopDelayFrame": -1,
+    "isInvisibleBeforeShowUp": true,
+    "showupSkillList": [
+      {
+        "actionId": 10103690
+      }
+    ],
+    "skillLoopDelayFrame": 1,
     "shapeShiftList": [],
     "commandList": [],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
     "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#FFB200",
     "isSkillDelay": false,
     "minDelay": 120,
     "maxDelay": 360
   },
   {
-    "id": 10300567,
-    "idCN": "我方/09召唤物/涟/bot瞵鸦",
+    "id": 10300508,
+    "idCN": "我方/05五星/学会/罗洁尔·定格/bot01-昂宿七_01",
+    "mod": "基础AI",
+    "isInformalData": false,
+    "targetInvisibleEffectId": -1,
+    "effectOffsetX": 0.0,
+    "effectOffsetY": 0.0,
+    "actionList": [],
+    "normalAttackCritID": -1,
+    "skillList": [],
+    "isInvisibleBeforeShowUp": true,
+    "showupSkillList": [
+      {
+        "actionId": 10103687
+      }
+    ],
+    "skillLoopDelayFrame": 1,
+    "shapeShiftList": [],
+    "commandList": [],
+    "enemySkillList": [],
+    "isUseEnergy": false,
+    "energySkillList": [],
+    "energyRestorePerFrameSN": 0,
+    "isSkillDelay": false,
+    "minDelay": 120,
+    "maxDelay": 360
+  },
+  {
+    "id": 10300506,
+    "idCN": "我方/03三星/科伦巴/金子小姐/bot01-掘金二号_共振2",
     "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
@@ -23662,55 +23772,27 @@
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10104049
-      }
-    ],
-    "normalAttackCritID": -1,
-    "skillList": [],
-    "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [
-      {
-        "actionId": 10104063
-      }
-    ],
-    "skillLoopDelayFrame": 1,
-    "shapeShiftList": [],
-    "commandList": [],
-    "enemySkillList": [],
-    "isUseEnergy": false,
-    "energySkillList": [],
-    "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#FFB200",
-    "isSkillDelay": false,
-    "minDelay": 120,
-    "maxDelay": 360
-  },
-  {
-    "id": 10300569,
-    "idCN": "我方/05五星/黑月/马吉拉·星仪",
-    "mod": "卡牌AI",
-    "isInformalData": false,
-    "targetInvisibleEffectId": -1,
-    "effectOffsetX": 0.0,
-    "effectOffsetY": 0.0,
-    "actionList": [
-      {
-        "actionID": 10104059
+        "actionID": 10103561
       }
     ],
     "normalAttackCritID": -1,
     "skillList": [],
     "isInvisibleBeforeShowUp": false,
     "showupSkillList": [],
-    "skillLoopDelayFrame": 1,
+    "skillLoopDelayFrame": 456,
     "shapeShiftList": [],
     "commandList": [],
     "enemySkillList": [],
-    "isUseEnergy": false,
-    "energySkillList": [],
-    "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#FFB200",
-    "isSkillDelay": false,
+    "isUseEnergy": true,
+    "energySkillList": [
+      {
+        "actionId": 10103594,
+        "isClearEnergy": true,
+        "rangeSN": -10000
+      }
+    ],
+    "energyRestorePerFrameSN": 333,
+    "isSkillDelay": true,
     "minDelay": 120,
     "maxDelay": 360
   },
@@ -23903,34 +23985,30 @@
     "maxDelay": 360
   },
   {
-    "id": 10300574,
-    "idCN": "我方/05五星/铁盟/小麦",
-    "mod": "卡牌AI",
+    "id": 10300503,
+    "idCN": "我方/03三星/科伦巴/金子小姐/bot01-掘金二号",
+    "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
     "effectOffsetX": 0.0,
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10104077
-      },
-      {
-        "actionID": 10104235
+        "actionID": 10103561
       }
     ],
     "normalAttackCritID": -1,
     "skillList": [],
     "isInvisibleBeforeShowUp": false,
     "showupSkillList": [],
-    "skillLoopDelayFrame": 1,
+    "skillLoopDelayFrame": 456,
     "shapeShiftList": [],
     "commandList": [],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
-    "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#FFB200",
-    "isSkillDelay": false,
+    "energyRestorePerFrameSN": 333,
+    "isSkillDelay": true,
     "minDelay": 120,
     "maxDelay": 360
   },
@@ -24155,30 +24233,35 @@
     "maxDelay": 360
   },
   {
-    "id": 10300568,
-    "idCN": "我方/09召唤物/马吉拉·星仪/元素尖塔",
-    "mod": "基础AI",
+    "id": 10300507,
+    "idCN": "我方/05五星/学会/罗洁尔·定格/罗洁尔·定格",
+    "mod": "卡牌AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
     "effectOffsetX": 0.0,
     "effectOffsetY": 0.0,
-    "actionList": [],
-    "normalAttackCritID": -1,
-    "skillList": [],
-    "isInvisibleBeforeShowUp": true,
-    "showupSkillList": [
+    "actionList": [
       {
-        "actionId": 10104009
+        "actionID": 10103608
+      },
+      {
+        "actionID": 10103631
+      },
+      {
+        "actionID": 10103632
       }
     ],
-    "skillLoopDelayFrame": 0,
+    "normalAttackCritID": -1,
+    "skillList": [],
+    "isInvisibleBeforeShowUp": false,
+    "showupSkillList": [],
+    "skillLoopDelayFrame": 160,
     "shapeShiftList": [],
     "commandList": [],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
     "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#FFB200",
     "isSkillDelay": false,
     "minDelay": 120,
     "maxDelay": 360
@@ -24251,37 +24334,29 @@
     "maxDelay": 360
   },
   {
-    "id": 10300579,
-    "idCN": "我方/09召唤物/马吉拉·星仪/墨尔斯",
-    "mod": "基础AI",
+    "id": 10300502,
+    "idCN": "我方/03三星/科伦巴/金子小姐/金子小姐",
+    "mod": "卡牌AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
     "effectOffsetX": 0.0,
     "effectOffsetY": 0.0,
-    "actionList": [],
+    "actionList": [
+      {
+        "actionID": 10103566
+      }
+    ],
     "normalAttackCritID": -1,
-    "skillList": [
-      {
-        "actionId": 10103228,
-        "activeFrame": 30,
-        "activeTime": 0.5,
-        "rangeSN": -10000
-      }
-    ],
+    "skillList": [],
     "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [
-      {
-        "actionId": 10104071
-      }
-    ],
-    "skillLoopDelayFrame": 0,
+    "showupSkillList": [],
+    "skillLoopDelayFrame": 1,
     "shapeShiftList": [],
     "commandList": [],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
     "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#FFB200",
     "isSkillDelay": false,
     "minDelay": 120,
     "maxDelay": 360
@@ -24742,30 +24817,37 @@
     "maxDelay": 360
   },
   {
-    "id": 10300589,
-    "idCN": "我方/05五星/黑月/真咲",
-    "mod": "卡牌AI",
+    "id": 10300475,
+    "idCN": "我方/05五星/铁盟/帕拉笛/bot02-A-2SO",
+    "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
     "effectOffsetX": 0.0,
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10104168
+        "actionID": 10103420
       }
     ],
     "normalAttackCritID": -1,
     "skillList": [],
-    "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [],
-    "skillLoopDelayFrame": -1,
+    "isInvisibleBeforeShowUp": true,
+    "showupSkillList": [
+      {
+        "actionId": 10103394
+      }
+    ],
+    "skillLoopDelayFrame": 0,
     "shapeShiftList": [],
-    "commandList": [],
+    "commandList": [
+      {
+        "actionID": 10103421
+      }
+    ],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
     "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#FFB200",
     "isSkillDelay": false,
     "minDelay": 120,
     "maxDelay": 360
@@ -24936,8 +25018,8 @@
     "maxDelay": 360
   },
   {
-    "id": 10300590,
-    "idCN": "我方/09召唤物/真咲/bot01弗莱格桑",
+    "id": 10300473,
+    "idCN": "我方/05五星/铁盟/帕拉笛/bot01-A-1SO",
     "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
@@ -24945,7 +25027,7 @@
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10104175
+        "actionID": 10103440
       }
     ],
     "normalAttackCritID": -1,
@@ -24953,44 +25035,110 @@
     "isInvisibleBeforeShowUp": true,
     "showupSkillList": [
       {
-        "actionId": 10104147
+        "actionId": 10103422
       }
     ],
     "skillLoopDelayFrame": 0,
     "shapeShiftList": [],
     "commandList": [
       {
-        "actionID": 10104174
+        "actionID": 10103438
+      },
+      {
+        "actionID": 10103437
+      },
+      {
+        "actionID": 10103439
+      },
+      {
+        "actionID": 10103808
       }
     ],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
     "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#FFB200",
     "isSkillDelay": false,
     "minDelay": 120,
     "maxDelay": 360
   },
   {
-    "id": 10300591,
-    "idCN": "我方/09召唤物/真咲/bot03倪克斯",
-    "mod": "基础AI",
+    "id": 10300468,
+    "idCN": "我方/05五星/铁盟/帕拉笛/帕拉笛",
+    "mod": "卡牌AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
     "effectOffsetX": 0.0,
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10104180
+        "actionID": 10103389
+      },
+      {
+        "actionID": 10103387
       }
     ],
     "normalAttackCritID": -1,
     "skillList": [],
     "isInvisibleBeforeShowUp": false,
+    "showupSkillList": [],
+    "skillLoopDelayFrame": 1,
+    "shapeShiftList": [],
+    "commandList": [],
+    "enemySkillList": [],
+    "isUseEnergy": false,
+    "energySkillList": [],
+    "energyRestorePerFrameSN": 0,
+    "isSkillDelay": false,
+    "minDelay": 120,
+    "maxDelay": 360
+  },
+  {
+    "id": 10300425,
+    "idCN": "我方/05五星/阿妮塔/安菲娅/安菲娅",
+    "mod": "卡牌AI",
+    "isInformalData": false,
+    "targetInvisibleEffectId": -1,
+    "effectOffsetX": 0.0,
+    "effectOffsetY": 0.0,
+    "actionList": [
+      {
+        "actionID": 10103118
+      },
+      {
+        "actionID": 10103119
+      }
+    ],
+    "normalAttackCritID": -1,
+    "skillList": [],
+    "isInvisibleBeforeShowUp": false,
+    "showupSkillList": [],
+    "skillLoopDelayFrame": 1,
+    "shapeShiftList": [],
+    "commandList": [],
+    "enemySkillList": [],
+    "isUseEnergy": false,
+    "energySkillList": [],
+    "energyRestorePerFrameSN": 0,
+    "isSkillDelay": false,
+    "minDelay": 120,
+    "maxDelay": 360
+  },
+  {
+    "id": 10300477,
+    "idCN": "我方/05五星/铁盟/帕拉笛/bot03-铁幕",
+    "mod": "基础AI",
+    "isInformalData": false,
+    "targetInvisibleEffectId": -1,
+    "effectOffsetX": 0.0,
+    "effectOffsetY": 0.0,
+    "actionList": [],
+    "normalAttackCritID": -1,
+    "skillList": [],
+    "isInvisibleBeforeShowUp": true,
     "showupSkillList": [
       {
-        "actionId": 10104181
+        "actionId": 10103443
       }
     ],
     "skillLoopDelayFrame": 0,
@@ -25000,47 +25148,48 @@
     "isUseEnergy": false,
     "energySkillList": [],
     "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#FFB200",
     "isSkillDelay": false,
     "minDelay": 120,
     "maxDelay": 360
   },
   {
-    "id": 10300592,
-    "idCN": "我方/09召唤物/真咲/bot05皇家卫兵",
+    "id": 10300424,
+    "idCN": "我方/05五星/阿妮塔/安菲娅/bot01-克鲁索",
     "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
     "effectOffsetX": 0.0,
     "effectOffsetY": 0.0,
-    "actionList": [
+    "actionList": [],
+    "normalAttackCritID": -1,
+    "skillList": [
       {
-        "actionID": 10104193
+        "actionId": 10102357,
+        "activeFrame": 1,
+        "activeTime": 1.0,
+        "rangeSN": -10000
       }
     ],
-    "normalAttackCritID": -1,
-    "skillList": [],
     "isInvisibleBeforeShowUp": false,
     "showupSkillList": [
       {
-        "actionId": 10104185
+        "actionId": 10103077
       }
     ],
-    "skillLoopDelayFrame": 0,
+    "skillLoopDelayFrame": 6000,
     "shapeShiftList": [],
     "commandList": [],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
     "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#FFB200",
     "isSkillDelay": false,
     "minDelay": 120,
     "maxDelay": 360
   },
   {
-    "id": 10300588,
-    "idCN": "我方/09召唤物/真咲/bot06影子枪兵",
+    "id": 10300414,
+    "idCN": "我方/05五星/混沌海/夏尔/bot01-朱迪",
     "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
@@ -25048,40 +25197,7 @@
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10104191
-      }
-    ],
-    "normalAttackCritID": -1,
-    "skillList": [],
-    "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [
-      {
-        "actionId": 10104178
-      }
-    ],
-    "skillLoopDelayFrame": 0,
-    "shapeShiftList": [],
-    "commandList": [],
-    "enemySkillList": [],
-    "isUseEnergy": false,
-    "energySkillList": [],
-    "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#FFB200",
-    "isSkillDelay": false,
-    "minDelay": 120,
-    "maxDelay": 360
-  },
-  {
-    "id": 10300600,
-    "idCN": "我方/09召唤物/真咲/bot02科赛特斯",
-    "mod": "基础AI",
-    "isInformalData": false,
-    "targetInvisibleEffectId": -1,
-    "effectOffsetX": 0.0,
-    "effectOffsetY": 0.0,
-    "actionList": [
-      {
-        "actionID": 10104203
+        "actionID": 10103071
       }
     ],
     "normalAttackCritID": -1,
@@ -25089,50 +25205,20 @@
     "isInvisibleBeforeShowUp": true,
     "showupSkillList": [
       {
-        "actionId": 10104216
+        "actionId": 10103075
       }
     ],
     "skillLoopDelayFrame": 0,
     "shapeShiftList": [],
-    "commandList": [],
+    "commandList": [
+      {
+        "actionID": 10103076
+      }
+    ],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
     "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#FFB200",
-    "isSkillDelay": false,
-    "minDelay": 120,
-    "maxDelay": 360
-  },
-  {
-    "id": 10300601,
-    "idCN": "我方/09召唤物/真咲/bot04厄瑞波斯",
-    "mod": "基础AI",
-    "isInformalData": false,
-    "targetInvisibleEffectId": -1,
-    "effectOffsetX": 0.0,
-    "effectOffsetY": 0.0,
-    "actionList": [
-      {
-        "actionID": 10104157
-      }
-    ],
-    "normalAttackCritID": -1,
-    "skillList": [],
-    "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [
-      {
-        "actionId": 10104155
-      }
-    ],
-    "skillLoopDelayFrame": 0,
-    "shapeShiftList": [],
-    "commandList": [],
-    "enemySkillList": [],
-    "isUseEnergy": false,
-    "energySkillList": [],
-    "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#FFB200",
     "isSkillDelay": false,
     "minDelay": 120,
     "maxDelay": 360
@@ -25315,67 +25401,29 @@
     "maxDelay": 210
   },
   {
-    "id": 10300608,
-    "idCN": "我方/09召唤物/小麦/松果钻地炸弹",
-    "mod": "基础AI",
+    "id": 10300331,
+    "idCN": "我方/05五星/帝国/薇尔岚/薇尔岚",
+    "mod": "卡牌AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
     "effectOffsetX": 0.0,
     "effectOffsetY": 0.0,
-    "actionList": [],
+    "actionList": [
+      {
+        "actionID": 10101522
+      }
+    ],
     "normalAttackCritID": -1,
-    "skillList": [
-      {
-        "actionId": 10104294,
-        "activeFrame": 60,
-        "activeTime": 1.0,
-        "rangeSN": -10000
-      },
-      {
-        "actionId": 10104294,
-        "activeFrame": 120,
-        "activeTime": 2.0,
-        "rangeSN": -10000
-      },
-      {
-        "actionId": 10104294,
-        "activeFrame": 180,
-        "activeTime": 3.0,
-        "rangeSN": -10000
-      },
-      {
-        "actionId": 10104294,
-        "activeFrame": 240,
-        "activeTime": 4.0,
-        "rangeSN": -10000
-      },
-      {
-        "actionId": 10104294,
-        "activeFrame": 299,
-        "activeTime": 4.9833,
-        "rangeSN": -10000
-      },
-      {
-        "actionId": 10104295,
-        "activeFrame": 300,
-        "activeTime": 5.0,
-        "rangeSN": -10000
-      }
-    ],
+    "skillList": [],
     "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [
-      {
-        "actionId": 10104291
-      }
-    ],
-    "skillLoopDelayFrame": 9999,
+    "showupSkillList": [],
+    "skillLoopDelayFrame": 1,
     "shapeShiftList": [],
     "commandList": [],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
     "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#FFB200",
     "isSkillDelay": false,
     "minDelay": 120,
     "maxDelay": 360
@@ -25506,30 +25554,29 @@
     "maxDelay": 210
   },
   {
-    "id": 10300611,
-    "idCN": "我方/09召唤物/小麦/大福号",
-    "mod": "基础AI",
+    "id": 10300312,
+    "idCN": "我方/05五星/混沌海/夏尔/夏尔",
+    "mod": "卡牌AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
     "effectOffsetX": 0.0,
     "effectOffsetY": 0.0,
-    "actionList": [],
+    "actionList": [
+      {
+        "actionID": 10102717
+      }
+    ],
     "normalAttackCritID": -1,
     "skillList": [],
     "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [
-      {
-        "actionId": 10104319
-      }
-    ],
-    "skillLoopDelayFrame": 9999,
+    "showupSkillList": [],
+    "skillLoopDelayFrame": 0,
     "shapeShiftList": [],
     "commandList": [],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
     "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#FFB200",
     "isSkillDelay": false,
     "minDelay": 120,
     "maxDelay": 360
@@ -26701,8 +26748,43 @@
     "maxDelay": 360
   },
   {
-    "id": 10300639,
-    "idCN": "我方/05五星/阿妮塔/朵拉弥丝",
+    "id": 10300243,
+    "idCN": "我方/04四星/阿妮塔/晃/bot01-液氮喷洒装置15s",
+    "mod": "基础AI",
+    "isInformalData": false,
+    "targetInvisibleEffectId": -1,
+    "effectOffsetX": 0.0,
+    "effectOffsetY": 0.0,
+    "actionList": [],
+    "normalAttackCritID": -1,
+    "skillList": [
+      {
+        "actionId": 10100197,
+        "activeFrame": 1,
+        "activeTime": 1.0,
+        "rangeSN": -10000
+      }
+    ],
+    "isInvisibleBeforeShowUp": true,
+    "showupSkillList": [
+      {
+        "actionId": 10100714
+      }
+    ],
+    "skillLoopDelayFrame": 0,
+    "shapeShiftList": [],
+    "commandList": [],
+    "enemySkillList": [],
+    "isUseEnergy": false,
+    "energySkillList": [],
+    "energyRestorePerFrameSN": 0,
+    "isSkillDelay": false,
+    "minDelay": 120,
+    "maxDelay": 360
+  },
+  {
+    "id": 10300231,
+    "idCN": "我方/02二星/科伦巴/波克士/波克士",
     "mod": "卡牌AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
@@ -26710,7 +26792,106 @@
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10104573
+        "actionID": 10101373
+      },
+      {
+        "actionID": 10101377
+      }
+    ],
+    "normalAttackCritID": -1,
+    "skillList": [],
+    "isInvisibleBeforeShowUp": false,
+    "showupSkillList": [],
+    "skillLoopDelayFrame": 300,
+    "shapeShiftList": [],
+    "commandList": [
+      {
+        "actionID": 10101643
+      },
+      {
+        "actionID": 10101644
+      }
+    ],
+    "enemySkillList": [],
+    "isUseEnergy": false,
+    "energySkillList": [],
+    "energyRestorePerFrameSN": 0,
+    "isSkillDelay": false,
+    "minDelay": 120,
+    "maxDelay": 360
+  },
+  {
+    "id": 10300203,
+    "idCN": "我方/05五星/阿妮塔/妮蔻拉/bot01-606",
+    "mod": "基础AI",
+    "isInformalData": false,
+    "targetInvisibleEffectId": -1,
+    "effectOffsetX": 0.0,
+    "effectOffsetY": 0.0,
+    "actionList": [
+      {
+        "actionID": 10101384
+      }
+    ],
+    "normalAttackCritID": -1,
+    "skillList": [],
+    "isInvisibleBeforeShowUp": true,
+    "showupSkillList": [
+      {
+        "actionId": 10101386
+      }
+    ],
+    "skillLoopDelayFrame": 0,
+    "shapeShiftList": [],
+    "commandList": [
+      {
+        "actionID": 10101385
+      }
+    ],
+    "enemySkillList": [],
+    "isUseEnergy": false,
+    "energySkillList": [],
+    "energyRestorePerFrameSN": 0,
+    "isSkillDelay": false,
+    "minDelay": 120,
+    "maxDelay": 360
+  },
+  {
+    "id": 10300201,
+    "idCN": "我方/05五星/黑月/闻笙/闻笙",
+    "mod": "卡牌AI",
+    "isInformalData": false,
+    "targetInvisibleEffectId": -1,
+    "effectOffsetX": 0.0,
+    "effectOffsetY": 0.0,
+    "actionList": [
+      {
+        "actionID": 10100914
+      }
+    ],
+    "normalAttackCritID": -1,
+    "skillList": [],
+    "isInvisibleBeforeShowUp": false,
+    "showupSkillList": [],
+    "skillLoopDelayFrame": 1,
+    "shapeShiftList": [],
+    "commandList": [],
+    "enemySkillList": [],
+    "isUseEnergy": false,
+    "energySkillList": [],
+    "energyRestorePerFrameSN": 0
+  },
+  {
+    "id": 10300198,
+    "idCN": "我方/05五星/帝国/瑞瓦/瑞瓦",
+    "mod": "卡牌AI",
+    "isInformalData": false,
+    "targetInvisibleEffectId": -1,
+    "effectOffsetX": 0.0,
+    "effectOffsetY": 0.0,
+    "actionList": [
+      {
+        "actionID": 10104124
       }
     ],
     "normalAttackCritID": -1,
@@ -26730,166 +26911,8 @@
     "maxDelay": 360
   },
   {
-    "id": 10300640,
-    "idCN": "我方/09召唤物/朵拉弥丝/bot01帕姆",
-    "mod": "基础AI",
-    "isInformalData": false,
-    "targetInvisibleEffectId": -1,
-    "effectOffsetX": 0.0,
-    "effectOffsetY": 0.0,
-    "actionList": [
-      {
-        "actionID": 10104562
-      }
-    ],
-    "normalAttackCritID": -1,
-    "skillList": [],
-    "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [
-      {
-        "actionId": 10104589
-      }
-    ],
-    "skillLoopDelayFrame": 1,
-    "shapeShiftList": [],
-    "commandList": [
-      {
-        "actionID": 10104595
-      },
-      {
-        "actionID": 10104587
-      },
-      {
-        "actionID": 10104594
-      }
-    ],
-    "enemySkillList": [],
-    "isUseEnergy": false,
-    "energySkillList": [],
-    "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#FFB200",
-    "isSkillDelay": false,
-    "minDelay": 120,
-    "maxDelay": 360
-  },
-  {
-    "id": 10300641,
-    "idCN": "我方/09召唤物/朵拉弥丝/bot02帕姆",
-    "mod": "基础AI",
-    "isInformalData": false,
-    "targetInvisibleEffectId": -1,
-    "effectOffsetX": 0.0,
-    "effectOffsetY": 0.0,
-    "actionList": [
-      {
-        "actionID": 10104598
-      }
-    ],
-    "normalAttackCritID": -1,
-    "skillList": [],
-    "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [
-      {
-        "actionId": 10104589
-      }
-    ],
-    "skillLoopDelayFrame": 1,
-    "shapeShiftList": [],
-    "commandList": [
-      {
-        "actionID": 10104596
-      },
-      {
-        "actionID": 10104587
-      },
-      {
-        "actionID": 10104600
-      }
-    ],
-    "enemySkillList": [],
-    "isUseEnergy": false,
-    "energySkillList": [],
-    "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#FFB200",
-    "isSkillDelay": false,
-    "minDelay": 120,
-    "maxDelay": 360
-  },
-  {
-    "id": 10300642,
-    "idCN": "我方/09召唤物/朵拉弥丝/bot03帕姆",
-    "mod": "基础AI",
-    "isInformalData": false,
-    "targetInvisibleEffectId": -1,
-    "effectOffsetX": 0.0,
-    "effectOffsetY": 0.0,
-    "actionList": [
-      {
-        "actionID": 10104599
-      }
-    ],
-    "normalAttackCritID": -1,
-    "skillList": [],
-    "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [
-      {
-        "actionId": 10104589
-      }
-    ],
-    "skillLoopDelayFrame": 1,
-    "shapeShiftList": [],
-    "commandList": [
-      {
-        "actionID": 10104597
-      },
-      {
-        "actionID": 10104587
-      },
-      {
-        "actionID": 10104601
-      }
-    ],
-    "enemySkillList": [],
-    "isUseEnergy": false,
-    "energySkillList": [],
-    "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#FFB200",
-    "isSkillDelay": false,
-    "minDelay": 120,
-    "maxDelay": 360
-  },
-  {
-    "id": 10300643,
-    "idCN": "我方/05五星/阿妮塔/时萝",
-    "mod": "卡牌AI",
-    "isInformalData": false,
-    "targetInvisibleEffectId": -1,
-    "effectOffsetX": 0.0,
-    "effectOffsetY": 0.0,
-    "actionList": [
-      {
-        "actionID": 10104608
-      }
-    ],
-    "normalAttackCritID": -1,
-    "skillList": [],
-    "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [],
-    "skillLoopDelayFrame": 1,
-    "shapeShiftList": [],
-    "commandList": [],
-    "enemySkillList": [],
-    "isUseEnergy": false,
-    "energySkillList": [],
-    "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#FFB200",
-    "isSkillDelay": false,
-    "minDelay": 120,
-    "maxDelay": 360
-  },
-  {
-    "id": 10300644,
-    "idCN": "我方/09召唤物/时萝/707",
+    "id": 10300193,
+    "idCN": "我方/04四星/阿妮塔/晃/bot01-液氮喷洒装置12s",
     "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
@@ -26899,7 +26922,7 @@
     "normalAttackCritID": -1,
     "skillList": [
       {
-        "actionId": 10104615,
+        "actionId": 10100775,
         "activeFrame": 1,
         "activeTime": 1.0,
         "rangeSN": -10000
@@ -26908,24 +26931,19 @@
     "isInvisibleBeforeShowUp": true,
     "showupSkillList": [
       {
-        "actionId": 10104614
+        "actionId": 10100196
       }
     ],
-    "skillLoopDelayFrame": 99999,
+    "skillLoopDelayFrame": 0,
     "shapeShiftList": [],
-    "commandList": [
-      {
-        "actionID": 10104619
-      }
-    ],
+    "commandList": [],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
     "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#FFB200",
     "isSkillDelay": false,
-    "minDelay": 0,
-    "maxDelay": 0
+    "minDelay": 120,
+    "maxDelay": 360
   },
   {
     "id": 10300647,
@@ -27915,23 +27933,23 @@
     "maxDelay": 360
   },
   {
-    "id": 10300664,
-    "idCN": "我方/05五星/阿妮塔/沃斯托克",
-    "mod": "卡牌AI",
+    "id": 10300184,
+    "idCN": "我方/05五星/阿妮塔/卡洛琳/bot01-旗",
+    "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
     "effectOffsetX": 0.0,
     "effectOffsetY": 0.0,
-    "actionList": [
-      {
-        "actionID": 10104752
-      }
-    ],
+    "actionList": [],
     "normalAttackCritID": -1,
     "skillList": [],
-    "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [],
-    "skillLoopDelayFrame": 1,
+    "isInvisibleBeforeShowUp": true,
+    "showupSkillList": [
+      {
+        "actionId": 10101539
+      }
+    ],
+    "skillLoopDelayFrame": 0,
     "shapeShiftList": [],
     "commandList": [],
     "enemySkillList": [],
@@ -27944,30 +27962,31 @@
     "maxDelay": 360
   },
   {
-    "id": 10300665,
-    "idCN": "我方/09召唤物/沃斯托克/火箭",
+    "id": 10300183,
+    "idCN": "我方/05五星/阿妮塔/卡洛琳/bot02-505",
     "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
     "effectOffsetX": 0.0,
     "effectOffsetY": 0.0,
-    "actionList": [],
-    "normalAttackCritID": -1,
-    "skillList": [],
-    "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [
+    "actionList": [
       {
-        "actionId": 10104768
+        "actionID": 10101538
       }
     ],
-    "skillLoopDelayFrame": -1,
+    "normalAttackCritID": -1,
+    "skillList": [],
+    "isInvisibleBeforeShowUp": true,
+    "showupSkillList": [
+      {
+        "actionId": 10100279
+      }
+    ],
+    "skillLoopDelayFrame": 0,
     "shapeShiftList": [],
     "commandList": [
       {
-        "actionID": 10104771
-      },
-      {
-        "actionID": 10104769
+        "actionID": 10100300
       }
     ],
     "enemySkillList": [],
@@ -27980,8 +27999,8 @@
     "maxDelay": 360
   },
   {
-    "id": 10300666,
-    "idCN": "我方/09召唤物/沃斯托克/Kto",
+    "id": 10300181,
+    "idCN": "我方/05五星/帝国/薇尔岚/bot01-星期一",
     "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
@@ -27989,7 +28008,7 @@
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10104760
+        "actionID": 10101530
       }
     ],
     "normalAttackCritID": -1,
@@ -27997,24 +28016,16 @@
     "isInvisibleBeforeShowUp": false,
     "showupSkillList": [
       {
-        "actionId": 10104761
+        "actionId": 10101527
       }
     ],
-    "skillLoopDelayFrame": -1,
+    "skillLoopDelayFrame": 0,
     "shapeShiftList": [],
-    "commandList": [
-      {
-        "actionID": 10104758
-      }
-    ],
+    "commandList": [],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
-    "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#FFB200",
-    "isSkillDelay": false,
-    "minDelay": 120,
-    "maxDelay": 360
+    "energyRestorePerFrameSN": 0
   },
   {
     "id": 10300667,
@@ -28206,8 +28217,40 @@
     "maxDelay": 360
   },
   {
-    "id": 10300671,
-    "idCN": "我方/05五星/铁盟/拉妲",
+    "id": 10300180,
+    "idCN": "我方/04四星/阿妮塔/卡莱雅/bot01-303",
+    "mod": "基础AI",
+    "isInformalData": false,
+    "targetInvisibleEffectId": -1,
+    "effectOffsetX": 0.0,
+    "effectOffsetY": 0.0,
+    "actionList": [],
+    "normalAttackCritID": -1,
+    "skillList": [],
+    "isInvisibleBeforeShowUp": false,
+    "showupSkillList": [
+      {
+        "actionId": 10102209
+      }
+    ],
+    "skillLoopDelayFrame": 60,
+    "shapeShiftList": [],
+    "commandList": [
+      {
+        "actionID": 10102210
+      }
+    ],
+    "enemySkillList": [],
+    "isUseEnergy": false,
+    "energySkillList": [],
+    "energyRestorePerFrameSN": 0,
+    "isSkillDelay": false,
+    "minDelay": 120,
+    "maxDelay": 360
+  },
+  {
+    "id": 10300179,
+    "idCN": "我方/05五星/阿妮塔/卡洛琳/卡洛琳",
     "mod": "卡牌AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
@@ -28215,10 +28258,66 @@
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10104817
+        "actionID": 10102201
       },
       {
-        "actionID": 10104843
+        "actionID": 10102202
+      }
+    ],
+    "normalAttackCritID": -1,
+    "skillList": [],
+    "isInvisibleBeforeShowUp": false,
+    "showupSkillList": [],
+    "skillLoopDelayFrame": 1,
+    "shapeShiftList": [],
+    "commandList": [],
+    "enemySkillList": [],
+    "isUseEnergy": false,
+    "energySkillList": [],
+    "energyRestorePerFrameSN": 0
+  },
+  {
+    "id": 10300177,
+    "idCN": "我方/04四星/阿妮塔/晃/晃",
+    "mod": "卡牌AI",
+    "isInformalData": false,
+    "targetInvisibleEffectId": -1,
+    "effectOffsetX": 0.0,
+    "effectOffsetY": 0.0,
+    "actionList": [
+      {
+        "actionID": 10102191
+      },
+      {
+        "actionID": 10102192
+      }
+    ],
+    "normalAttackCritID": -1,
+    "skillList": [],
+    "isInvisibleBeforeShowUp": false,
+    "showupSkillList": [],
+    "skillLoopDelayFrame": 1,
+    "shapeShiftList": [],
+    "commandList": [],
+    "enemySkillList": [],
+    "isUseEnergy": false,
+    "energySkillList": [],
+    "energyRestorePerFrameSN": 0
+  },
+  {
+    "id": 10300176,
+    "idCN": "我方/05五星/阿妮塔/妮蔻拉/妮蔻拉",
+    "mod": "卡牌AI",
+    "isInformalData": false,
+    "targetInvisibleEffectId": -1,
+    "effectOffsetX": 0.0,
+    "effectOffsetY": 0.0,
+    "actionList": [
+      {
+        "actionID": 10101288
+      },
+      {
+        "actionID": 10101306
       }
     ],
     "normalAttackCritID": -1,
@@ -28232,14 +28331,52 @@
     "isUseEnergy": false,
     "energySkillList": [],
     "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#FFB200",
     "isSkillDelay": false,
     "minDelay": 120,
     "maxDelay": 360
   },
   {
-    "id": 10300672,
-    "idCN": "我方/09召唤物/拉妲/bot03铁翼攻击机",
+    "id": 10300151,
+    "idCN": "我方/04四星/阿妮塔/伊尔/bot01-404-治疗版",
+    "mod": "基础AI",
+    "isInformalData": false,
+    "targetInvisibleEffectId": -1,
+    "effectOffsetX": 0.0,
+    "effectOffsetY": 0.0,
+    "actionList": [],
+    "normalAttackCritID": -1,
+    "skillList": [
+      {
+        "actionId": 10101988,
+        "activeFrame": 1,
+        "activeTime": 1.0,
+        "rangeSN": -10000
+      }
+    ],
+    "isInvisibleBeforeShowUp": false,
+    "showupSkillList": [
+      {
+        "actionId": 10101989
+      }
+    ],
+    "skillLoopDelayFrame": 0,
+    "shapeShiftList": [],
+    "commandList": [
+      {
+        "actionID": 10102047
+      }
+    ],
+    "enemySkillList": [],
+    "isUseEnergy": false,
+    "energySkillList": [],
+    "energyRestorePerFrameSN": 0,
+    "isSkillDelay": false,
+    "minDelay": 120,
+    "maxDelay": 360
+  },
+  {
+    "id": 10300150,
+    "idCN": "我方/04四星/阿妮塔/伊尔/bot01-404-攻击版",
     "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
@@ -28247,235 +28384,59 @@
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10104837
+        "actionID": 10101986
       }
     ],
     "normalAttackCritID": -1,
-    "skillList": [
-      {
-        "actionId": 10104840,
-        "activeFrame": 1,
-        "activeTime": 1.0,
-        "rangeSN": -10000
-      }
-    ],
-    "isInvisibleBeforeShowUp": true,
+    "skillList": [],
+    "isInvisibleBeforeShowUp": false,
     "showupSkillList": [
       {
-        "actionId": 10104842
+        "actionId": 10101989
       }
     ],
-    "skillLoopDelayFrame": 99999,
+    "skillLoopDelayFrame": 0,
     "shapeShiftList": [],
-    "commandList": [],
+    "commandList": [
+      {
+        "actionID": 10102047
+      }
+    ],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
     "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#FFB200",
     "isSkillDelay": false,
     "minDelay": 120,
     "maxDelay": 360
   },
   {
-    "id": 10300673,
-    "idCN": "我方/09召唤物/拉妲/bot02雷兽",
-    "mod": "基础AI",
+    "id": 10300131,
+    "idCN": "我方/04四星/阿妮塔/卡莱雅/卡莱雅",
+    "mod": "卡牌AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
     "effectOffsetX": 0.0,
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10104836
+        "actionID": 10101870
+      },
+      {
+        "actionID": 10101871
       }
     ],
     "normalAttackCritID": -1,
-    "skillList": [
-      {
-        "actionId": 10104835,
-        "activeFrame": 1,
-        "activeTime": 1.0,
-        "rangeSN": -10000
-      }
-    ],
-    "isInvisibleBeforeShowUp": true,
-    "showupSkillList": [
-      {
-        "actionId": 10104831
-      }
-    ],
-    "skillLoopDelayFrame": 59,
+    "skillList": [],
+    "isInvisibleBeforeShowUp": false,
+    "showupSkillList": [],
+    "skillLoopDelayFrame": 1,
     "shapeShiftList": [],
     "commandList": [],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
-    "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#FFB200",
-    "isSkillDelay": false,
-    "minDelay": 120,
-    "maxDelay": 360
-  },
-  {
-    "id": 10300674,
-    "idCN": "我方/09召唤物/拉妲/bot01自动机炮",
-    "mod": "基础AI",
-    "isInformalData": false,
-    "targetInvisibleEffectId": -1,
-    "effectOffsetX": 0.0,
-    "effectOffsetY": 0.0,
-    "actionList": [
-      {
-        "actionID": 10104829
-      }
-    ],
-    "normalAttackCritID": -1,
-    "skillList": [
-      {
-        "actionId": 10104845,
-        "activeFrame": 1,
-        "activeTime": 1.0,
-        "rangeSN": -10000
-      }
-    ],
-    "isInvisibleBeforeShowUp": true,
-    "showupSkillList": [
-      {
-        "actionId": 10104826
-      }
-    ],
-    "skillLoopDelayFrame": 59,
-    "shapeShiftList": [],
-    "commandList": [],
-    "enemySkillList": [],
-    "isUseEnergy": false,
-    "energySkillList": [],
-    "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#FFB200",
-    "isSkillDelay": false,
-    "minDelay": 120,
-    "maxDelay": 360
-  },
-  {
-    "id": 10300676,
-    "idCN": "我方/09召唤物/拉妲/bot01自动机炮加速",
-    "mod": "基础AI",
-    "isInformalData": false,
-    "targetInvisibleEffectId": -1,
-    "effectOffsetX": 0.0,
-    "effectOffsetY": 0.0,
-    "actionList": [
-      {
-        "actionID": 10104829
-      }
-    ],
-    "normalAttackCritID": -1,
-    "skillList": [
-      {
-        "actionId": 10104848,
-        "activeFrame": 1,
-        "activeTime": 1.0,
-        "rangeSN": -10000
-      }
-    ],
-    "isInvisibleBeforeShowUp": true,
-    "showupSkillList": [
-      {
-        "actionId": 10104826
-      }
-    ],
-    "skillLoopDelayFrame": 39,
-    "shapeShiftList": [],
-    "commandList": [],
-    "enemySkillList": [],
-    "isUseEnergy": false,
-    "energySkillList": [],
-    "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#FFB200",
-    "isSkillDelay": false,
-    "minDelay": 120,
-    "maxDelay": 360
-  },
-  {
-    "id": 10300678,
-    "idCN": "我方/09召唤物/拉妲/bot02雷兽加速",
-    "mod": "基础AI",
-    "isInformalData": false,
-    "targetInvisibleEffectId": -1,
-    "effectOffsetX": 0.0,
-    "effectOffsetY": 0.0,
-    "actionList": [
-      {
-        "actionID": 10104836
-      }
-    ],
-    "normalAttackCritID": -1,
-    "skillList": [
-      {
-        "actionId": 10104849,
-        "activeFrame": 1,
-        "activeTime": 1.0,
-        "rangeSN": -10000
-      }
-    ],
-    "isInvisibleBeforeShowUp": true,
-    "showupSkillList": [
-      {
-        "actionId": 10104831
-      }
-    ],
-    "skillLoopDelayFrame": 39,
-    "shapeShiftList": [],
-    "commandList": [],
-    "enemySkillList": [],
-    "isUseEnergy": false,
-    "energySkillList": [],
-    "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#FFB200",
-    "isSkillDelay": false,
-    "minDelay": 120,
-    "maxDelay": 360
-  },
-  {
-    "id": 10300679,
-    "idCN": "我方/09召唤物/拉妲/bot03铁翼攻击机加速加子弹",
-    "mod": "基础AI",
-    "isInformalData": false,
-    "targetInvisibleEffectId": -1,
-    "effectOffsetX": 0.0,
-    "effectOffsetY": 0.0,
-    "actionList": [
-      {
-        "actionID": 10104837
-      }
-    ],
-    "normalAttackCritID": -1,
-    "skillList": [
-      {
-        "actionId": 10104846,
-        "activeFrame": 1,
-        "activeTime": 1.0,
-        "rangeSN": -10000
-      }
-    ],
-    "isInvisibleBeforeShowUp": true,
-    "showupSkillList": [
-      {
-        "actionId": 10104842
-      }
-    ],
-    "skillLoopDelayFrame": 99999,
-    "shapeShiftList": [],
-    "commandList": [],
-    "enemySkillList": [],
-    "isUseEnergy": false,
-    "energySkillList": [],
-    "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#FFB200",
-    "isSkillDelay": false,
-    "minDelay": 120,
-    "maxDelay": 360
+    "energyRestorePerFrameSN": 0
   },
   {
     "id": 10300680,
@@ -28657,40 +28618,8 @@
     "maxDelay": 360
   },
   {
-    "id": 10300684,
-    "idCN": "我方/05五星/联动夏娜/夏娜",
-    "mod": "卡牌AI",
-    "isInformalData": false,
-    "targetInvisibleEffectId": -1,
-    "effectOffsetX": 0.0,
-    "effectOffsetY": 0.0,
-    "actionList": [
-      {
-        "actionID": 10104919
-      },
-      {
-        "actionID": 10104925
-      }
-    ],
-    "normalAttackCritID": -1,
-    "skillList": [],
-    "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [],
-    "skillLoopDelayFrame": 720,
-    "shapeShiftList": [],
-    "commandList": [],
-    "enemySkillList": [],
-    "isUseEnergy": false,
-    "energySkillList": [],
-    "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#FFB200",
-    "isSkillDelay": false,
-    "minDelay": 120,
-    "maxDelay": 360
-  },
-  {
-    "id": 10300675,
-    "idCN": "我方/09召唤物/夏娜/亚拉斯特尔",
+    "id": 10300129,
+    "idCN": "我方/04四星/阿妮塔/伊尔/bot01-404-防御版",
     "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
@@ -28700,26 +28629,57 @@
     "normalAttackCritID": -1,
     "skillList": [
       {
-        "actionId": 10104931
+        "actionId": 10101982,
+        "activeFrame": 1,
+        "activeTime": 1.0,
+        "rangeSN": -10000
       }
     ],
     "isInvisibleBeforeShowUp": false,
     "showupSkillList": [
       {
-        "actionId": 10104929
+        "actionId": 10101989
       }
     ],
-    "skillLoopDelayFrame": 720,
+    "skillLoopDelayFrame": 0,
+    "shapeShiftList": [],
+    "commandList": [
+      {
+        "actionID": 10102047
+      }
+    ],
+    "enemySkillList": [],
+    "isUseEnergy": false,
+    "energySkillList": [],
+    "energyRestorePerFrameSN": 0,
+    "isSkillDelay": false,
+    "minDelay": 120,
+    "maxDelay": 360
+  },
+  {
+    "id": 10300163,
+    "idCN": "我方/05五星/铁盟/多萝西/多萝西",
+    "mod": "卡牌AI",
+    "isInformalData": false,
+    "targetInvisibleEffectId": -1,
+    "effectOffsetX": 0.0,
+    "effectOffsetY": 0.0,
+    "actionList": [
+      {
+        "actionID": 10100320
+      }
+    ],
+    "normalAttackCritID": -1,
+    "skillList": [],
+    "isInvisibleBeforeShowUp": false,
+    "showupSkillList": [],
+    "skillLoopDelayFrame": 1,
     "shapeShiftList": [],
     "commandList": [],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
-    "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#FFB200",
-    "isSkillDelay": false,
-    "minDelay": 120,
-    "maxDelay": 360
+    "energyRestorePerFrameSN": 0
   },
   {
     "id": 10300677,
@@ -28791,8 +28751,8 @@
     "maxDelay": 360
   },
   {
-    "id": 10300685,
-    "idCN": "我方/05五星/阿妮塔/露比",
+    "id": 10300128,
+    "idCN": "我方/04四星/阿妮塔/伊尔/伊尔",
     "mod": "卡牌AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
@@ -28800,93 +28760,27 @@
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10104939
+        "actionID": 10101844
       },
       {
-        "actionID": 10104944
+        "actionID": 10101848
       }
     ],
     "normalAttackCritID": -1,
     "skillList": [],
     "isInvisibleBeforeShowUp": false,
     "showupSkillList": [],
-    "skillLoopDelayFrame": 240,
+    "skillLoopDelayFrame": 1,
     "shapeShiftList": [],
     "commandList": [],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
-    "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#FFB200",
-    "isSkillDelay": false,
-    "minDelay": 120,
-    "maxDelay": 360
+    "energyRestorePerFrameSN": 0
   },
   {
-    "id": 10300686,
-    "idCN": "我方/09召唤物/露比/锐锋",
-    "mod": "基础AI",
-    "isInformalData": false,
-    "targetInvisibleEffectId": -1,
-    "effectOffsetX": 0.0,
-    "effectOffsetY": 0.0,
-    "actionList": [
-      {
-        "actionID": 10104945
-      }
-    ],
-    "normalAttackCritID": -1,
-    "skillList": [],
-    "isInvisibleBeforeShowUp": true,
-    "showupSkillList": [
-      {
-        "actionId": 10104950
-      }
-    ],
-    "skillLoopDelayFrame": -1,
-    "shapeShiftList": [],
-    "commandList": [],
-    "enemySkillList": [],
-    "isUseEnergy": false,
-    "energySkillList": [],
-    "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#FFB200",
-    "isSkillDelay": false,
-    "minDelay": 120,
-    "maxDelay": 360
-  },
-  {
-    "id": 10300687,
-    "idCN": "我方/05五星/联动机动/迪妮莎",
-    "mod": "卡牌AI",
-    "isInformalData": false,
-    "targetInvisibleEffectId": -1,
-    "effectOffsetX": 0.0,
-    "effectOffsetY": 0.0,
-    "actionList": [
-      {
-        "actionID": 10104963
-      }
-    ],
-    "normalAttackCritID": -1,
-    "skillList": [],
-    "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [],
-    "skillLoopDelayFrame": 360,
-    "shapeShiftList": [],
-    "commandList": [],
-    "enemySkillList": [],
-    "isUseEnergy": false,
-    "energySkillList": [],
-    "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#FFB200",
-    "isSkillDelay": false,
-    "minDelay": 120,
-    "maxDelay": 360
-  },
-  {
-    "id": 10300688,
-    "idCN": "我方/09召唤物/迪妮莎/S·E·E·D·S",
+    "id": 10300120,
+    "idCN": "我方/05五星/铁盟/多萝西/bot02-链暴雷",
     "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
@@ -28894,64 +28788,96 @@
     "effectOffsetY": 0.0,
     "actionList": [],
     "normalAttackCritID": -1,
-    "skillList": [
-      {
-        "actionId": 10104969,
-        "activeFrame": 1,
-        "activeTime": 1.0,
-        "rangeSN": -10000
-      }
-    ],
-    "isInvisibleBeforeShowUp": true,
-    "showupSkillList": [
-      {
-        "actionId": 10104971
-      }
-    ],
-    "skillLoopDelayFrame": 60,
+    "skillList": [],
+    "isInvisibleBeforeShowUp": false,
+    "showupSkillList": [],
+    "skillLoopDelayFrame": 0,
     "shapeShiftList": [],
-    "commandList": [],
+    "commandList": [
+      {
+        "actionID": 10100496
+      }
+    ],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
     "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#FFB200",
     "isSkillDelay": false,
     "minDelay": 120,
     "maxDelay": 360
   },
   {
-    "id": 10300689,
-    "idCN": "我方/09召唤物/迪妮莎/浮游狙击枪",
+    "id": 10300119,
+    "idCN": "我方/05五星/黑月/闻笙/bot01-冰壁",
     "mod": "基础AI",
+    "isInformalData": false,
+    "targetInvisibleEffectId": -1,
+    "effectOffsetX": 0.0,
+    "effectOffsetY": 0.0,
+    "actionList": [],
+    "normalAttackCritID": -1,
+    "skillList": [],
+    "isInvisibleBeforeShowUp": false,
+    "showupSkillList": [
+      {
+        "actionId": 10101646
+      }
+    ],
+    "skillLoopDelayFrame": 1,
+    "shapeShiftList": [],
+    "commandList": [],
+    "enemySkillList": [],
+    "isUseEnergy": false,
+    "energySkillList": [],
+    "energyRestorePerFrameSN": 0
+  },
+  {
+    "id": 10300112,
+    "idCN": "我方/05五星/铁盟/伊洛娜/伊洛娜",
+    "mod": "卡牌AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
     "effectOffsetX": 0.0,
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10104967
+        "actionID": 10100737
       }
     ],
     "normalAttackCritID": -1,
     "skillList": [],
-    "isInvisibleBeforeShowUp": true,
-    "showupSkillList": [
-      {
-        "actionId": 10104964
-      }
-    ],
-    "skillLoopDelayFrame": -1,
+    "isInvisibleBeforeShowUp": false,
+    "showupSkillList": [],
+    "skillLoopDelayFrame": 1,
     "shapeShiftList": [],
     "commandList": [],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
     "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#FFB200",
     "isSkillDelay": false,
     "minDelay": 120,
     "maxDelay": 360
+  },
+  {
+    "id": 10300095,
+    "idCN": "我方/03三星/帝国/伽罗尔/bot01-气球",
+    "mod": "基础AI",
+    "actionList": [],
+    "normalAttackCritID": -1,
+    "skillList": [],
+    "isInvisibleBeforeShowUp": false,
+    "showupSkillList": [
+      {
+        "actionId": 10100409
+      }
+    ],
+    "skillLoopDelayFrame": 0,
+    "shapeShiftList": [],
+    "commandList": [],
+    "isUseEnergy": false,
+    "energySkillList": [],
+    "energyRestorePerFrameSN": 0
   },
   {
     "id": 10300690,
@@ -29324,16 +29250,12 @@
     "maxDelay": 360
   },
   {
-    "id": 10300698,
-    "idCN": "我方/05五星/铁盟/伊洛娜·暮光",
+    "id": 10300093,
+    "idCN": "我方/03三星/帝国/伽罗尔/伽罗尔",
     "mod": "卡牌AI",
-    "isInformalData": false,
-    "targetInvisibleEffectId": -1,
-    "effectOffsetX": 0.0,
-    "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10105095
+        "actionID": 10100408
       }
     ],
     "normalAttackCritID": -1,
@@ -29343,14 +29265,9 @@
     "skillLoopDelayFrame": 1,
     "shapeShiftList": [],
     "commandList": [],
-    "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
-    "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#FFB200",
-    "isSkillDelay": false,
-    "minDelay": 120,
-    "maxDelay": 360
+    "energyRestorePerFrameSN": 0
   },
   {
     "id": 10300699,
@@ -29385,8 +29302,8 @@
     "maxDelay": 360
   },
   {
-    "id": 10300700,
-    "idCN": "我方/09召唤物/伊洛娜·暮光/发条列车长",
+    "id": 10300082,
+    "idCN": "我方/03三星/科伦巴/遥/bot01-挨揍宝",
     "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
@@ -29394,35 +29311,28 @@
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10105104
+        "actionID": 10101248
       }
     ],
     "normalAttackCritID": -1,
-    "skillList": [
-      {
-        "actionId": 10105162,
-        "activeFrame": 1,
-        "activeTime": 1.0,
-        "rangeSN": -10000
-      }
-    ],
-    "isInvisibleBeforeShowUp": false,
+    "skillList": [],
+    "isInvisibleBeforeShowUp": true,
     "showupSkillList": [
       {
-        "actionId": 10105102
+        "actionId": 10101000
       }
     ],
-    "skillLoopDelayFrame": 0,
+    "skillLoopDelayFrame": 1,
     "shapeShiftList": [],
-    "commandList": [],
+    "commandList": [
+      {
+        "actionID": 10101780
+      }
+    ],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
-    "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#FFB200",
-    "isSkillDelay": false,
-    "minDelay": 120,
-    "maxDelay": 360
+    "energyRestorePerFrameSN": 0
   },
   {
     "id": 10300701,
@@ -29457,36 +29367,29 @@
     "maxDelay": 360
   },
   {
-    "id": 10300702,
-    "idCN": "我方/05五星/神秘联动/联动1号",
-    "mod": "卡牌AI",
+    "id": 10300078,
+    "idCN": "我方/05五星/铁盟/多萝西/bot01-莱格爆爆",
+    "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
     "effectOffsetX": 0.0,
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10105142
-      },
-      {
-        "actionID": 10105227
-      },
-      {
-        "actionID": 10105228
+        "actionID": 10100389
       }
     ],
     "normalAttackCritID": -1,
     "skillList": [],
     "isInvisibleBeforeShowUp": false,
     "showupSkillList": [],
-    "skillLoopDelayFrame": -1,
+    "skillLoopDelayFrame": 0,
     "shapeShiftList": [],
     "commandList": [],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
     "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#FFB200",
     "isSkillDelay": false,
     "minDelay": 120,
     "maxDelay": 360
@@ -29709,33 +29612,37 @@
     "maxDelay": 360
   },
   {
-    "id": 10300708,
-    "idCN": "我方/09召唤物/联动1号/无垠号",
+    "id": 10300062,
+    "idCN": "我方/03三星/铁盟/雷火/bot01-自走雷",
     "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
     "effectOffsetX": 0.0,
     "effectOffsetY": 0.0,
-    "actionList": [],
-    "normalAttackCritID": -1,
-    "skillList": [],
-    "isInvisibleBeforeShowUp": true,
-    "showupSkillList": [
+    "actionList": [
       {
-        "actionId": 10105199
+        "actionID": 10100488
       }
     ],
-    "skillLoopDelayFrame": 60,
+    "normalAttackCritID": -1,
+    "skillList": [],
+    "isInvisibleBeforeShowUp": false,
+    "showupSkillList": [
+      {
+        "actionId": 10100486
+      }
+    ],
+    "skillLoopDelayFrame": 1,
     "shapeShiftList": [],
-    "commandList": [],
+    "commandList": [
+      {
+        "actionID": 10101887
+      }
+    ],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
-    "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#FFB200",
-    "isSkillDelay": false,
-    "minDelay": 120,
-    "maxDelay": 360
+    "energyRestorePerFrameSN": 0
   },
   {
     "id": 10300709,
@@ -30016,8 +29923,25 @@
     "maxDelay": 360
   },
   {
-    "id": 10300714,
-    "idCN": "我方/05五星/科伦巴/婕丝&西蒙",
+    "id": 10300061,
+    "idCN": "我方/03三星/铁盟/雷火/雷火",
+    "mod": "卡牌AI",
+    "actionList": [
+      {
+        "actionID": 10100473
+      },
+      {
+        "actionID": 10100372
+      }
+    ],
+    "skillList": [],
+    "showupSkillList": [],
+    "skillLoopDelayFrame": 1,
+    "shapeShiftList": []
+  },
+  {
+    "id": 10300052,
+    "idCN": "我方/03三星/科伦巴/遥/遥",
     "mod": "卡牌AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
@@ -30025,13 +29949,10 @@
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10105263
+        "actionID": 10100261
       },
       {
-        "actionID": 10105264
-      },
-      {
-        "actionID": 10105249
+        "actionID": 10100836
       }
     ],
     "normalAttackCritID": -1,
@@ -30044,15 +29965,11 @@
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
-    "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#FFB200",
-    "isSkillDelay": false,
-    "minDelay": 120,
-    "maxDelay": 360
+    "energyRestorePerFrameSN": 0
   },
   {
-    "id": 10300715,
-    "idCN": "我方/09召唤物/西蒙姐弟/车组乘员",
+    "id": 10300041,
+    "idCN": "我方/02二星/科伦巴/波克士/bot01-MK2",
     "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
@@ -30060,75 +29977,34 @@
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10105254
+        "actionID": 10100242
       }
     ],
     "normalAttackCritID": -1,
-    "skillList": [
-      {
-        "actionId": 10105268,
-        "activeFrame": 1,
-        "activeTime": 1.0,
-        "rangeSN": -10000
-      }
-    ],
-    "isInvisibleBeforeShowUp": true,
+    "skillList": [],
+    "isInvisibleBeforeShowUp": false,
     "showupSkillList": [
       {
-        "actionId": 10105252
+        "actionId": 10100241
       }
     ],
-    "skillLoopDelayFrame": 9000,
+    "skillLoopDelayFrame": 1,
     "shapeShiftList": [],
-    "commandList": [],
+    "commandList": [
+      {
+        "actionID": 10102061
+      },
+      {
+        "actionID": 10102062
+      },
+      {
+        "actionID": 10102063
+      }
+    ],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
-    "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#FFB200",
-    "isSkillDelay": false,
-    "minDelay": 120,
-    "maxDelay": 360
-  },
-  {
-    "id": 10300716,
-    "idCN": "我方/09召唤物/西蒙姐弟/车组乘员-仅射击",
-    "mod": "基础AI",
-    "isInformalData": false,
-    "targetInvisibleEffectId": -1,
-    "effectOffsetX": 0.0,
-    "effectOffsetY": 0.0,
-    "actionList": [
-      {
-        "actionID": 10105254
-      }
-    ],
-    "normalAttackCritID": -1,
-    "skillList": [
-      {
-        "actionId": 10105271,
-        "activeFrame": 1,
-        "activeTime": 1.0,
-        "rangeSN": -10000
-      }
-    ],
-    "isInvisibleBeforeShowUp": true,
-    "showupSkillList": [
-      {
-        "actionId": 10105252
-      }
-    ],
-    "skillLoopDelayFrame": 9000,
-    "shapeShiftList": [],
-    "commandList": [],
-    "enemySkillList": [],
-    "isUseEnergy": false,
-    "energySkillList": [],
-    "energyRestorePerFrameSN": 0,
-    "energyBarColor": "#FFB200",
-    "isSkillDelay": false,
-    "minDelay": 120,
-    "maxDelay": 360
+    "energyRestorePerFrameSN": 0
   },
   {
     "id": 10300717,
@@ -30573,25 +30449,39 @@
     "maxDelay": 360
   },
   {
-    "id": 10300728,
-    "idCN": "我方/05五星/联动BS/小红帽",
-    "mod": "卡牌AI",
+    "id": 10300007,
+    "idCN": "我方/05五星/帝国/瑞瓦/bot01-塔隆",
+    "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
     "effectOffsetX": 0.0,
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10105403
+        "actionID": 10104233
       }
     ],
     "normalAttackCritID": -1,
     "skillList": [],
     "isInvisibleBeforeShowUp": false,
-    "showupSkillList": [],
-    "skillLoopDelayFrame": 1,
+    "showupSkillList": [
+      {
+        "actionId": 10104252
+      }
+    ],
+    "skillLoopDelayFrame": 360,
     "shapeShiftList": [],
-    "commandList": [],
+    "commandList": [
+      {
+        "actionID": 10104240
+      },
+      {
+        "actionID": 10104232
+      },
+      {
+        "actionID": 10104234
+      }
+    ],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
@@ -30677,8 +30567,8 @@
     "maxDelay": 360
   },
   {
-    "id": 10300724,
-    "idCN": "我方/09召唤物/小红帽/bot01-魄罗",
+    "id": 10300014,
+    "idCN": "我方/05五星/帝国/瑞瓦/bot02-科劳",
     "mod": "基础AI",
     "isInformalData": false,
     "targetInvisibleEffectId": -1,
@@ -30686,37 +30576,38 @@
     "effectOffsetY": 0.0,
     "actionList": [
       {
-        "actionID": 10105336
+        "actionID": 10104245
       }
     ],
     "normalAttackCritID": -1,
     "skillList": [],
-    "isInvisibleBeforeShowUp": true,
+    "isInvisibleBeforeShowUp": false,
     "showupSkillList": [
       {
-        "actionId": 10105340
+        "actionId": 10104251
       }
     ],
-    "skillLoopDelayFrame": 0,
+    "skillLoopDelayFrame": 360,
     "shapeShiftList": [],
     "commandList": [
       {
-        "actionID": 10105337
+        "actionID": 10104244
       },
       {
-        "actionID": 10105454
+        "actionID": 10104248
       },
       {
-        "actionID": 10105453
+        "actionID": 10104250
       }
     ],
     "enemySkillList": [],
     "isUseEnergy": false,
     "energySkillList": [],
     "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
     "isSkillDelay": false,
-    "minDelay": 0,
-    "maxDelay": 0
+    "minDelay": 120,
+    "maxDelay": 360
   },
   {
     "id": 10300732,
@@ -30953,5 +30844,201 @@
     "isSkillDelay": false,
     "minDelay": 120,
     "maxDelay": 360
+  },
+  {
+    "id": 10300736,
+    "idCN": "我方/05五星/联动BS/梅贝尔",
+    "mod": "卡牌AI",
+    "isInformalData": false,
+    "targetInvisibleEffectId": -1,
+    "effectOffsetX": 0.0,
+    "effectOffsetY": 0.0,
+    "actionList": [
+      {
+        "actionID": 10105470
+      }
+    ],
+    "normalAttackCritID": -1,
+    "skillList": [],
+    "isInvisibleBeforeShowUp": false,
+    "showupSkillList": [],
+    "skillLoopDelayFrame": -1,
+    "shapeShiftList": [],
+    "commandList": [],
+    "enemySkillList": [],
+    "isUseEnergy": false,
+    "energySkillList": [],
+    "energyRestorePerFrameSN": 0,
+    "energyBarColor": "#FFB200",
+    "isSkillDelay": false,
+    "minDelay": 120,
+    "maxDelay": 360
+  },
+  {
+    "id": 10300266,
+    "idCN": "我方/05五星/联动BS/梅贝尔/bot01-睡眠之神",
+    "mod": "基础AI",
+    "isInformalData": false,
+    "targetInvisibleEffectId": -1,
+    "effectOffsetX": 0.0,
+    "effectOffsetY": 0.0,
+    "actionList": [
+      {
+        "actionID": 10105511
+      }
+    ],
+    "normalAttackCritID": -1,
+    "skillList": [],
+    "isInvisibleBeforeShowUp": true,
+    "showupSkillList": [
+      {
+        "actionId": 10105482
+      }
+    ],
+    "skillLoopDelayFrame": 0,
+    "shapeShiftList": [],
+    "commandList": [
+      {
+        "actionID": 10105480
+      },
+      {
+        "actionID": 10105481
+      }
+    ],
+    "enemySkillList": [],
+    "isUseEnergy": false,
+    "energySkillList": [],
+    "energyRestorePerFrameSN": 0,
+    "isSkillDelay": false,
+    "minDelay": 0,
+    "maxDelay": 0
+  },
+  {
+    "id": 10300265,
+    "idCN": "我方/05五星/联动BS/梅贝尔/bot02-湖栖神",
+    "mod": "基础AI",
+    "isInformalData": false,
+    "targetInvisibleEffectId": -1,
+    "effectOffsetX": 0.0,
+    "effectOffsetY": 0.0,
+    "actionList": [
+      {
+        "actionID": 10105530
+      }
+    ],
+    "normalAttackCritID": -1,
+    "skillList": [],
+    "isInvisibleBeforeShowUp": true,
+    "showupSkillList": [
+      {
+        "actionId": 10105494
+      }
+    ],
+    "skillLoopDelayFrame": 0,
+    "shapeShiftList": [],
+    "commandList": [
+      {
+        "actionID": 10105492
+      },
+      {
+        "actionID": 10105493
+      }
+    ],
+    "enemySkillList": [],
+    "isUseEnergy": false,
+    "energySkillList": [],
+    "energyRestorePerFrameSN": 0,
+    "isSkillDelay": false,
+    "minDelay": 0,
+    "maxDelay": 0
+  },
+  {
+    "id": 10300104,
+    "idCN": "我方/05五星/联动BS/梅贝尔/bot03-黑山羊",
+    "mod": "基础AI",
+    "isInformalData": false,
+    "targetInvisibleEffectId": -1,
+    "effectOffsetX": 0.0,
+    "effectOffsetY": 0.0,
+    "actionList": [
+      {
+        "actionID": 10105531
+      }
+    ],
+    "normalAttackCritID": -1,
+    "skillList": [],
+    "isInvisibleBeforeShowUp": true,
+    "showupSkillList": [
+      {
+        "actionId": 10105488
+      }
+    ],
+    "skillLoopDelayFrame": 0,
+    "shapeShiftList": [],
+    "commandList": [
+      {
+        "actionID": 10105486
+      },
+      {
+        "actionID": 10105487
+      }
+    ],
+    "enemySkillList": [],
+    "isUseEnergy": false,
+    "energySkillList": [],
+    "energyRestorePerFrameSN": 0,
+    "isSkillDelay": false,
+    "minDelay": 0,
+    "maxDelay": 0
+  },
+  {
+    "id": 10300267,
+    "idCN": "敌方/23联动BS/地狱王子",
+    "mod": "基础AI",
+    "isInformalData": false,
+    "targetInvisibleEffectId": 11102488,
+    "effectOffsetX": 0.0,
+    "effectOffsetY": 0.0,
+    "actionList": [
+      {
+        "actionID": 10105504
+      }
+    ],
+    "normalAttackCritID": -1,
+    "skillList": [
+      {
+        "actionId": 10105519,
+        "activeFrame": 361,
+        "activeTime": 6.0,
+        "rangeSN": -10000
+      },
+      {
+        "actionId": 10105520,
+        "activeFrame": 721,
+        "activeTime": 12.0,
+        "rangeSN": -10000
+      }
+    ],
+    "isInvisibleBeforeShowUp": true,
+    "showupSkillList": [
+      {
+        "actionId": 10105521
+      }
+    ],
+    "skillLoopDelayFrame": 120,
+    "shapeShiftList": [],
+    "commandList": [],
+    "enemySkillList": [],
+    "isUseEnergy": true,
+    "energySkillList": [
+      {
+        "actionId": 10105522
+      }
+    ],
+    "energyRestorePerFrameSN": 420,
+    "energyBarColor": "#FFB200",
+    "isSkillDelay": true,
+    "minDelay": 0,
+    "maxDelay": 90
   }
 ]

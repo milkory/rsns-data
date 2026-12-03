@@ -750692,7 +750692,7 @@
   },
   {
     "id": 10425053,
-    "idCN": "快乐BUFF树/00我方/05五星/时萝/S/卡牌持有者添加",
+    "idCN": "快乐BUFF树/00我方/05五星/时萝/S/自动打出选中的无人机",
     "mod": "BUFF树",
     "isInformalData": false,
     "battleTagIdList": [],
@@ -750701,61 +750701,21 @@
     "isNotChangePos": false,
     "treeRoot": [
       {
+        "buffId": 10433188,
+        "targetType": "Target"
+      },
+      {
         "buffId": 10425060,
         "targetType": "Target"
       },
       {
-        "buffId": 10423038,
-        "targetType": "Target"
-      },
-      {
-        "buffId": 10423072,
-        "targetType": "Target"
+        "buffId": 10430792,
+        "targetType": "Owner"
       },
       {
         "buffId": 10425058,
-        "targetType": "Target"
+        "targetType": "Owner"
       },
-      {},
-      {},
-      {
-        "buffId": 10425355,
-        "targetType": "Target"
-      },
-      {
-        "buffId": 10423072,
-        "targetType": "Target"
-      },
-      {
-        "buffId": 10425058,
-        "targetType": "Target"
-      },
-      {},
-      {},
-      {
-        "buffId": 10423010,
-        "targetType": "Target"
-      },
-      {
-        "buffId": 10403328,
-        "targetType": "Target"
-      },
-      {
-        "buffId": 10425058,
-        "targetType": "Target"
-      },
-      {},
-      {},
-      {
-        "buffId": 10423072,
-        "targetType": "Target"
-      },
-      {
-        "buffId": 10425058,
-        "targetType": "Target"
-      },
-      {},
-      {},
       {},
       {},
       {},
@@ -750789,9 +750749,9 @@
     "isRandomDeck": false,
     "isRandomGrave": false,
     "isCardNumFillHand": false,
-    "buffId": 10425053,
+    "buffId": -1,
     "targetBuffId": -1,
-    "isJudge": false,
+    "isJudge": true,
     "isRandom": true,
     "isReturnInHand": true,
     "isOverHandNum": true,
@@ -750829,15 +750789,20 @@
     "baseValue_SN": 10000,
     "baseRateTag": "",
     "timeUpEffectList": [],
-    "dispelEffectList": [],
+    "dispelEffectList": [
+      {
+        "buffId": 10433190,
+        "targetType": "Target"
+      }
+    ],
     "appearEffectList": [],
     "buffEffectByLevel": [],
     "disappearEffectList": [],
     "bDamageWithLevel": false,
     "bShowLevel": false,
     "showLevelInfoId": -1,
-    "cooldownFrame": 1,
-    "buffId": 10425051,
+    "cooldownFrame": 0,
+    "buffId": 10433187,
     "isRefreshSnapshot": false,
     "isNotUseCardActionData": false,
     "isIgnoreDeadCard": false,
@@ -750889,6 +750854,11 @@
         "buffId": 10425057,
         "targetType": "Target"
       },
+      {
+        "buffId": 10433185,
+        "targetType": "Target"
+      },
+      {},
       {},
       {}
     ],
@@ -772257,7 +772227,7 @@
     "isRandomDeck": false,
     "isRandomGrave": false,
     "isCardNumFillHand": false,
-    "buffId": 10425764,
+    "buffId": 10432898,
     "targetBuffId": -1,
     "isJudge": true,
     "isRandom": false,
@@ -808485,99 +808455,9 @@
     "isNotChangePos": false,
     "treeRoot": [
       {
-        "buffId": 10423038,
-        "targetType": "Target"
-      },
-      {
-        "buffId": 10423072,
-        "targetType": "Target"
-      },
-      {
-        "buffId": 10430782,
-        "targetType": "Target"
-      },
-      {
         "buffId": 10430793,
         "targetType": "Target"
       },
-      {
-        "buffId": 10430784,
-        "targetType": "Target"
-      },
-      {},
-      {},
-      {},
-      {},
-      {
-        "buffId": 10425355,
-        "targetType": "Target"
-      },
-      {
-        "buffId": 10423072,
-        "targetType": "Target"
-      },
-      {
-        "buffId": 10430782,
-        "targetType": "Target"
-      },
-      {
-        "buffId": 10430793,
-        "targetType": "Target"
-      },
-      {
-        "buffId": 10430784,
-        "targetType": "Target"
-      },
-      {},
-      {},
-      {},
-      {},
-      {
-        "buffId": 10423010,
-        "targetType": "Target"
-      },
-      {
-        "buffId": 10423073,
-        "targetType": "Target"
-      },
-      {
-        "buffId": 10430782,
-        "targetType": "Target"
-      },
-      {
-        "buffId": 10430793,
-        "targetType": "Target"
-      },
-      {
-        "buffId": 10430784,
-        "targetType": "Target"
-      },
-      {},
-      {},
-      {},
-      {},
-      {
-        "buffId": 10423072,
-        "targetType": "Target"
-      },
-      {
-        "buffId": 10430782,
-        "targetType": "Target"
-      },
-      {
-        "buffId": 10430793,
-        "targetType": "Target"
-      },
-      {
-        "buffId": 10430784,
-        "targetType": "Target"
-      },
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
       {}
     ],
     "sound": -1
@@ -841020,96 +840900,7 @@
   },
   {
     "id": 10427946,
-    "idCN": "BUFF/00我方/05五星/露比/共振5/判断解锁",
-    "mod": "判断层级",
-    "isInformalData": false,
-    "battleTagIdList": [],
-    "typeTagList": [],
-    "baseEffect": "OtherEffect",
-    "isNotChangePos": false,
-    "judgeBuffId": 10427947,
-    "judgeLevel": 0,
-    "judgeType": "Greater",
-    "sound": -1
-  },
-  {
-    "id": 10427947,
-    "idCN": "BUFF/00我方/05五星/露比/共振5/解锁标记",
-    "mod": "持续效果",
-    "isInformalData": false,
-    "battleTagIdList": [],
-    "typeTagList": [],
-    "baseEffect": "OtherEffect",
-    "isNotChangePos": false,
-    "isBindAction": false,
-    "isDispelFightEnd": false,
-    "isNotRecordDamageAsCard": false,
-    "iconUrl": "",
-    "cantBeDispelled": true,
-    "bForever": true,
-    "durationFrame": 1,
-    "recycleDelayFrame": 0,
-    "sourceBase": "FixedValue",
-    "customDataTagBase": "",
-    "buffTypeFO": -1,
-    "overlayType": "UseNew",
-    "sourceList": [],
-    "overlayTimeType": "NotChange",
-    "level": 1,
-    "levelTag": "",
-    "levelMax": 1,
-    "levelMaxTag": "",
-    "maxLevelBuffId": -1,
-    "isSameAttribute": false,
-    "attributeChangeList": [],
-    "baseValue_SN": 10000,
-    "baseRateTag": "",
-    "timeUpEffectList": [],
-    "dispelEffectList": [],
-    "appearEffectList": [],
-    "buffEffectByLevel": [],
-    "disappearEffectList": [],
-    "bDamageWithLevel": false,
-    "bShowLevel": false,
-    "showLevelInfoId": -1,
-    "sound": -1
-  },
-  {
-    "id": 10427950,
-    "idCN": "快乐BUFF树/00我方/05五星/露比/共振5/触发",
-    "mod": "BUFF树",
-    "isInformalData": false,
-    "battleTagIdList": [],
-    "typeTagList": [],
-    "baseEffect": "OtherEffect",
-    "isNotChangePos": false,
-    "treeRoot": [
-      {
-        "buffId": 10427952,
-        "targetType": "Target"
-      },
-      {
-        "buffId": 10428046,
-        "targetType": "Owner"
-      },
-      {
-        "buffId": 10427954,
-        "targetType": "Target"
-      },
-      {
-        "buffId": 10427953,
-        "targetType": "Target"
-      },
-      {},
-      {},
-      {},
-      {}
-    ],
-    "sound": -1
-  },
-  {
-    "id": 10427951,
-    "idCN": "BUFF/00我方/05五星/露比/共振5/入手触发",
+    "idCN": "BUFF/00我方/05五星/露比/共振5/转子飞拳入手监听",
     "mod": "卡牌触发-进入手牌",
     "isInformalData": false,
     "battleTagIdList": [],
@@ -841154,6 +840945,99 @@
     "sound": -1
   },
   {
+    "id": 10427947,
+    "idCN": "BUFF/00我方/05五星/露比/共振5/实际用牌监听",
+    "mod": "卡牌触发-使用卡牌",
+    "isInformalData": false,
+    "battleTagIdList": [],
+    "typeTagList": [],
+    "baseEffect": "OtherEffect",
+    "isNotChangePos": false,
+    "isBindAction": false,
+    "isDispelFightEnd": false,
+    "isNotRecordDamageAsCard": false,
+    "iconUrl": "",
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "sourceBase": "FixedValue",
+    "customDataTagBase": "",
+    "buffTypeFO": -1,
+    "overlayType": "UseNew",
+    "sourceList": [],
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelTag": "",
+    "levelMax": 1,
+    "levelMaxTag": "",
+    "maxLevelBuffId": -1,
+    "isSameAttribute": false,
+    "attributeChangeList": [],
+    "baseValue_SN": 10000,
+    "baseRateTag": "",
+    "timeUpEffectList": [],
+    "dispelEffectList": [],
+    "appearEffectList": [],
+    "buffEffectByLevel": [],
+    "disappearEffectList": [],
+    "bDamageWithLevel": false,
+    "bShowLevel": false,
+    "showLevelInfoId": -1,
+    "cooldownFrame": 0,
+    "buffId": 10427953,
+    "isRefreshSnapshot": false,
+    "isNotUseCardActionData": true,
+    "isIgnoreDeadCard": false,
+    "isLeaderCard": false,
+    "sound": -1
+  },
+  {
+    "id": 10427950,
+    "idCN": "快乐BUFF树/00我方/05五星/露比/共振5/触发",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "battleTagIdList": [],
+    "typeTagList": [],
+    "baseEffect": "OtherEffect",
+    "isNotChangePos": false,
+    "treeRoot": [
+      {
+        "buffId": 10427952,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10430795,
+        "targetType": "Owner"
+      },
+      {},
+      {}
+    ],
+    "sound": -1
+  },
+  {
+    "id": 10427951,
+    "idCN": "快乐BUFF树/00我方/05五星/露比/共振5/安装入手和用牌监听",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "battleTagIdList": [],
+    "typeTagList": [],
+    "baseEffect": "OtherEffect",
+    "isNotChangePos": false,
+    "treeRoot": [
+      {
+        "buffId": 10427947,
+        "targetType": "Owner"
+      },
+      {
+        "buffId": 10427946,
+        "targetType": "Owner"
+      },
+      {},
+      {}
+    ],
+    "sound": -1
+  },
+  {
     "id": 10427952,
     "idCN": "BUFF/00我方/05五星/露比/共振5/判断A卡",
     "mod": "判断卡牌标签",
@@ -841172,42 +841056,37 @@
   },
   {
     "id": 10427953,
-    "idCN": "BUFF/00我方/05五星/露比/共振5/小队添加",
-    "mod": "小队添加buff",
-    "isInformalData": false,
-    "battleTagIdList": [],
-    "typeTagList": [],
+    "idCN": "BUFF/00我方/05五星/露比/共振5/在实际使用的卡牌上检查计数",
+    "mod": "卡牌添加buff",
     "baseEffect": "OtherEffect",
-    "isNotChangePos": false,
-    "buffId": 10427945,
-    "sound": -1
+    "buffId": 10427954
   },
   {
     "id": 10427954,
-    "idCN": "BUFF/00我方/05五星/露比/共振5/替换目标到敌方",
-    "mod": "替换目标列表",
+    "idCN": "快乐BUFF树/00我方/05五星/露比/共振5/本队转子飞拳实际打出计数",
+    "mod": "BUFF树",
     "isInformalData": false,
     "battleTagIdList": [],
     "typeTagList": [],
     "baseEffect": "OtherEffect",
     "isNotChangePos": false,
-    "targetType": "Enemy",
-    "targetTagList": [],
-    "halfWidth_SN": 240000,
-    "attributeType": "HpMax",
-    "condition": "All",
-    "numberType": "Number",
-    "number_SN": 0,
-    "filterBuffTypeFO": -1,
-    "filterBuffFO": -1,
-    "filterBuffJudgeType": "Greater",
-    "filterBuffLevel": 0,
-    "targetCount": 1,
-    "filterStance": "DeafaultStance",
-    "filterPosition": "DefaultPos",
-    "isAimSelf": false,
-    "isRandom": false,
-    "isForce": false,
+    "treeRoot": [
+      {
+        "buffId": 10427952,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433176,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10428046,
+        "targetType": "Owner"
+      },
+      {},
+      {},
+      {}
+    ],
     "sound": -1
   },
   {
@@ -843982,18 +843861,13 @@
     "levelTag": "",
     "levelMax": 3,
     "levelMaxTag": "",
-    "maxLevelBuffId": 10428047,
+    "maxLevelBuffId": 10427945,
     "isSameAttribute": false,
     "attributeChangeList": [],
     "baseValue_SN": 10000,
     "baseRateTag": "",
     "timeUpEffectList": [],
-    "dispelEffectList": [
-      {
-        "buffId": 10428048,
-        "targetType": "Target"
-      }
-    ],
+    "dispelEffectList": [],
     "appearEffectList": [],
     "buffEffectByLevel": [],
     "disappearEffectList": [],
@@ -844013,7 +843887,7 @@
     "isNotChangePos": false,
     "targetBuffId": 10428046,
     "dispelTime": 3,
-    "isTriggerDispelEffect": true,
+    "isTriggerDispelEffect": false,
     "sound": -1
   },
   {
@@ -886326,71 +886200,20 @@
   },
   {
     "id": 10409966,
-    "idCN": "快乐BUFF树/00我方/05五星/伊洛娜·暮光/觉醒2/直接打出",
-    "mod": "BUFF树",
+    "idCN": "BUFF/00我方/05五星/伊洛娜·暮光/觉醒2/自动使用选中的手牌",
+    "mod": "自动使用卡牌",
     "isInformalData": false,
     "battleTagIdList": [],
     "typeTagList": [],
     "baseEffect": "OtherEffect",
     "isNotChangePos": false,
-    "treeRoot": [
-      {
-        "buffId": 10423038,
-        "targetType": "Target"
-      },
-      {
-        "buffId": 10423072,
-        "targetType": "Target"
-      },
-      {
-        "buffId": 10425058,
-        "targetType": "Target"
-      },
-      {},
-      {},
-      {
-        "buffId": 10425355,
-        "targetType": "Target"
-      },
-      {
-        "buffId": 10423072,
-        "targetType": "Target"
-      },
-      {
-        "buffId": 10425058,
-        "targetType": "Target"
-      },
-      {},
-      {},
-      {
-        "buffId": 10423010,
-        "targetType": "Target"
-      },
-      {
-        "buffId": 10403328,
-        "targetType": "Target"
-      },
-      {
-        "buffId": 10425058,
-        "targetType": "Target"
-      },
-      {},
-      {},
-      {
-        "buffId": 10423072,
-        "targetType": "Target"
-      },
-      {
-        "buffId": 10425058,
-        "targetType": "Target"
-      },
-      {},
-      {},
-      {},
-      {},
-      {}
-    ],
-    "sound": -1
+    "isContainDeck": false,
+    "isContainHand": true,
+    "useTimes": 1,
+    "sound": -1,
+    "autoUseCardMatchMode": "ExactInstance",
+    "autoUseCardTargetMode": "CardAI",
+    "autoUseCardCoordinatesByTargetSource": true
   },
   {
     "id": 10409917,
@@ -941289,7 +941112,7 @@
         "targetType": "Owner"
       },
       {
-        "buffId": 10425764,
+        "buffId": 10433182,
         "targetType": "Target"
       },
       {},
@@ -943432,7 +943255,10 @@
     "isContainDeck": false,
     "isContainHand": true,
     "useTimes": 1,
-    "sound": -1
+    "sound": -1,
+    "autoUseCardMatchMode": "ExactInstance",
+    "autoUseCardTargetMode": "CardAI",
+    "autoUseCardCoordinatesByTargetSource": true
   },
   {
     "id": 10430791,
@@ -943453,7 +943279,7 @@
   },
   {
     "id": 10430792,
-    "idCN": "BUFF/00我方/05五星/时萝/S/自动使用卡牌/原始用牌执行",
+    "idCN": "BUFF/00我方/05五星/时萝/S/自动使用卡牌/自动使用选中的无人机",
     "mod": "自动使用卡牌",
     "isInformalData": false,
     "battleTagIdList": [],
@@ -943463,7 +943289,10 @@
     "isContainDeck": false,
     "isContainHand": true,
     "useTimes": 1,
-    "sound": -1
+    "sound": -1,
+    "autoUseCardMatchMode": "ExactInstance",
+    "autoUseCardTargetMode": "CardAI",
+    "autoUseCardCoordinatesByTargetSource": true
   },
   {
     "id": 10430793,
@@ -943477,7 +943306,10 @@
     "isContainDeck": false,
     "isContainHand": true,
     "useTimes": 1,
-    "sound": -1
+    "sound": -1,
+    "autoUseCardMatchMode": "ExactInstance",
+    "autoUseCardTargetMode": "CardAI",
+    "autoUseCardCoordinatesByTargetSource": true
   },
   {
     "id": 10430794,
@@ -943491,7 +943323,10 @@
     "isContainDeck": false,
     "isContainHand": true,
     "useTimes": 1,
-    "sound": -1
+    "sound": -1,
+    "autoUseCardMatchMode": "ExactInstance",
+    "autoUseCardTargetMode": "CardAI",
+    "autoUseCardCoordinatesByTargetSource": true
   },
   {
     "id": 10430795,
@@ -943505,7 +943340,10 @@
     "isContainDeck": false,
     "isContainHand": true,
     "useTimes": 1,
-    "sound": -1
+    "sound": -1,
+    "autoUseCardMatchMode": "ExactInstance",
+    "autoUseCardTargetMode": "CardAI",
+    "autoUseCardCoordinatesByTargetSource": true
   },
   {
     "id": 10430796,
@@ -962643,50 +962481,19 @@
     "isNotChangePos": false,
     "treeRoot": [
       {
-        "buffId": 10430782,
-        "targetType": "Target"
-      },
-      {
         "buffId": 10430790,
         "targetType": "Target"
       },
-      {
-        "buffId": 10430784,
-        "targetType": "Target"
-      },
-      {},
-      {},
       {}
     ],
     "sound": -1
   },
   {
     "id": 10425058,
-    "idCN": "快乐BUFF树/00我方/05五星/时萝/S/自动使用卡牌",
-    "mod": "BUFF树",
-    "isInformalData": false,
-    "battleTagIdList": [],
-    "typeTagList": [],
+    "idCN": "BUFF/00我方/05五星/时萝/S/出牌结束后清理所选牌的复制监听",
+    "mod": "卡牌添加buff",
     "baseEffect": "OtherEffect",
-    "isNotChangePos": false,
-    "treeRoot": [
-      {
-        "buffId": 10430782,
-        "targetType": "Target"
-      },
-      {
-        "buffId": 10430792,
-        "targetType": "Target"
-      },
-      {
-        "buffId": 10430784,
-        "targetType": "Target"
-      },
-      {},
-      {},
-      {}
-    ],
-    "sound": -1
+    "buffId": 10433186
   },
   {
     "id": 10425916,
@@ -962745,19 +962552,9 @@
     "isNotChangePos": false,
     "treeRoot": [
       {
-        "buffId": 10430782,
-        "targetType": "Target"
-      },
-      {
         "buffId": 10430793,
         "targetType": "Target"
       },
-      {
-        "buffId": 10430784,
-        "targetType": "Target"
-      },
-      {},
-      {},
       {}
     ],
     "sound": -1
@@ -962773,26 +962570,16 @@
     "isNotChangePos": false,
     "treeRoot": [
       {
-        "buffId": 10430782,
-        "targetType": "Target"
-      },
-      {
         "buffId": 10430794,
         "targetType": "Target"
       },
-      {
-        "buffId": 10430784,
-        "targetType": "Target"
-      },
-      {},
-      {},
       {}
     ],
     "sound": -1
   },
   {
     "id": 10427945,
-    "idCN": "快乐BUFF树/00我方/05五星/露比/共振5/自动打出",
+    "idCN": "快乐BUFF树/00我方/05五星/露比/共振5/打出三张后清除计数并抽牌",
     "mod": "BUFF树",
     "isInformalData": false,
     "battleTagIdList": [],
@@ -962801,18 +962588,13 @@
     "isNotChangePos": false,
     "treeRoot": [
       {
-        "buffId": 10430782,
-        "targetType": "Target"
+        "buffId": 10428047,
+        "targetType": "Owner"
       },
       {
-        "buffId": 10430795,
-        "targetType": "Target"
+        "buffId": 10428048,
+        "targetType": "Owner"
       },
-      {
-        "buffId": 10430784,
-        "targetType": "Target"
-      },
-      {},
       {},
       {}
     ],
@@ -963871,7 +963653,7 @@
   },
   {
     "id": 10431739,
-    "idCN": "快乐BUFF树/00我方/05五星/菲妮娅·烁梦/共振5/清除请求后调用通用自动打出",
+    "idCN": "快乐BUFF树/00我方/05五星/菲妮娅·烁梦/共振5/清除请求后打出所选手牌",
     "mod": "BUFF树",
     "isInformalData": false,
     "battleTagIdList": [],
@@ -963888,7 +963670,7 @@
         "targetType": "Target"
       },
       {
-        "buffId": 10425764,
+        "buffId": 10433184,
         "targetType": "Target"
       },
       {},
@@ -996832,6 +996614,6429 @@
         "buffId": 10418325,
         "targetType": "Owner"
       },
+      {}
+    ]
+  },
+  {
+    "id": 10432898,
+    "idCN": "BUFF/00我方/05五星/陈书闲/B/小队添加检索牌自动打出",
+    "mod": "小队添加buff",
+    "isInformalData": false,
+    "battleTagIdList": [],
+    "typeTagList": [],
+    "baseEffect": "OtherEffect",
+    "isNotChangePos": false,
+    "buffId": 10432899,
+    "sound": -1
+  },
+  {
+    "id": 10432899,
+    "idCN": "BUFF/00我方/05五星/陈书闲/B/小队延迟打出检索到的队长牌",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "battleTagIdList": [],
+    "typeTagList": [],
+    "baseEffect": "OtherEffect",
+    "isNotChangePos": false,
+    "isBindAction": false,
+    "isDispelFightEnd": false,
+    "isNotRecordDamageAsCard": false,
+    "iconUrl": "",
+    "cantBeDispelled": false,
+    "bForever": false,
+    "durationFrame": 0,
+    "recycleDelayFrame": 0,
+    "sourceBase": "FixedValue",
+    "customDataTagBase": "",
+    "buffTypeFO": 13000028,
+    "overlayType": "UseNew",
+    "sourceList": [],
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelTag": "",
+    "levelMax": 1,
+    "levelMaxTag": "",
+    "maxLevelBuffId": -1,
+    "isSameAttribute": false,
+    "attributeChangeList": [],
+    "baseValue_SN": 10000,
+    "baseRateTag": "",
+    "timeUpEffectList": [
+      {
+        "buffId": 10432900,
+        "targetType": "Target"
+      }
+    ],
+    "dispelEffectList": [],
+    "appearEffectList": [],
+    "buffEffectByLevel": [],
+    "disappearEffectList": [],
+    "bDamageWithLevel": false,
+    "bShowLevel": false,
+    "showLevelInfoId": -1,
+    "sound": -1
+  },
+  {
+    "id": 10432900,
+    "idCN": "BUFF/00我方/05五星/陈书闲/B/自动使用检索到的队长牌",
+    "mod": "自动使用卡牌",
+    "isInformalData": false,
+    "battleTagIdList": [],
+    "typeTagList": [],
+    "baseEffect": "OtherEffect",
+    "isNotChangePos": false,
+    "isContainDeck": false,
+    "isContainHand": true,
+    "useTimes": 1,
+    "sound": -1,
+    "autoUseCardMatchMode": "ExactInstance",
+    "autoUseCardTargetMode": "CardAI",
+    "autoUseCardCoordinatesByTargetSource": true
+  },
+  {
+    "id": 10432901,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/A-0/使魔三选一",
+    "mod": "选择印卡",
+    "isInformalData": false,
+    "skillList": [
+      {
+        "skillId": 12305278,
+        "num": 1
+      },
+      {
+        "skillId": 12305279,
+        "num": 1
+      },
+      {
+        "skillId": 12305280,
+        "num": 1
+      }
+    ]
+  },
+  {
+    "id": 10432902,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/A-0/将其余死灰复燃转化",
+    "mod": "替换卡牌",
+    "isInformalData": false,
+    "originalCardID": 12305263,
+    "destinationCardID": 12305281,
+    "bHand": true,
+    "bLibrary": true,
+    "bGraveyard": true,
+    "isChangeOrigin": true
+  },
+  {
+    "id": 10432903,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/A-0/加入牌库/睡眠之神",
+    "mod": "印卡",
+    "isInformalData": false,
+    "destination": "Deck",
+    "drawCardId": 12305278,
+    "source": "FixedValue",
+    "rateFactorSN": 10000
+  },
+  {
+    "id": 10432904,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/A-0/加入牌库/湖栖神",
+    "mod": "印卡",
+    "isInformalData": false,
+    "destination": "Deck",
+    "drawCardId": 12305279,
+    "source": "FixedValue",
+    "rateFactorSN": 10000
+  },
+  {
+    "id": 10432905,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/A-0/加入牌库/孕育狂气的黑山羊",
+    "mod": "印卡",
+    "isInformalData": false,
+    "destination": "Deck",
+    "drawCardId": 12305280,
+    "source": "FixedValue",
+    "rateFactorSN": 10000
+  },
+  {
+    "id": 10432906,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/A-0/选中睡眠之神",
+    "mod": "判断卡牌标签",
+    "isInformalData": false,
+    "judgeTagList": [
+      {
+        "tagId": 12602274
+      }
+    ],
+    "judgeType": "And"
+  },
+  {
+    "id": 10432907,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/A-0/选中湖栖神",
+    "mod": "判断卡牌标签",
+    "isInformalData": false,
+    "judgeTagList": [
+      {
+        "tagId": 12602275
+      }
+    ],
+    "judgeType": "And"
+  },
+  {
+    "id": 10432908,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/A-0/选中孕育狂气的黑山羊",
+    "mod": "判断卡牌标签",
+    "isInformalData": false,
+    "judgeTagList": [
+      {
+        "tagId": 12602276
+      }
+    ],
+    "judgeType": "And"
+  },
+  {
+    "id": 10432909,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/A-0/派发其余两张/睡眠之神",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10432904,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432905,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10432910,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/A-0/派发其余两张/湖栖神",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10432903,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432905,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10432911,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/A-0/派发其余两张/孕育狂气的黑山羊",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10432903,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432904,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10432912,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/通用/空分支",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": false,
+    "durationFrame": 60,
+    "overlayType": "UseNew",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1
+  },
+  {
+    "id": 10432913,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/A-0/判断选择入手",
+    "mod": "判断卡牌来源",
+    "isInformalData": false,
+    "cardSourceList": [
+      {
+        "cardSource": "CreateToHand"
+      }
+    ]
+  },
+  {
+    "id": 10432914,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/A-0/等待选牌",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "UseNew",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1
+  },
+  {
+    "id": 10432915,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/A-0/判断待选牌",
+    "mod": "判断层级",
+    "isInformalData": false,
+    "judgeBuffId": 10432914,
+    "judgeType": "Greater",
+    "judgeLevel": 0
+  },
+  {
+    "id": 10432916,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/A-0/完成选牌",
+    "mod": "驱散对应buff",
+    "isInformalData": false,
+    "targetBuffId": 10432914,
+    "dispelTime": 1
+  },
+  {
+    "id": 10432917,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/A-0/完成/睡眠之神",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10432916,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432909,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10432918,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/A-0/完成/湖栖神",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10432916,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432910,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10432919,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/A-0/完成/孕育狂气的黑山羊",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10432916,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432911,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10432920,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/A-0/分发其余使魔牌",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10432915,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432913,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432906,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432917,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10432907,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432918,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10432908,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432919,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10432912,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {},
+      {
+        "buffId": 10432912,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {
+        "buffId": 10432912,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10432921,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/A-0/首次选牌监听",
+    "mod": "卡牌触发-印卡",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "UseNew",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1,
+    "buffId": 10432920,
+    "notUseCardActionData": true,
+    "cooldownFrame": 0
+  },
+  {
+    "id": 10432922,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/A-0/三选一已开启",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "UseNew",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1
+  },
+  {
+    "id": 10432923,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/A-0/判断三选一已开启",
+    "mod": "判断层级",
+    "isInformalData": false,
+    "judgeBuffId": 10432922,
+    "judgeType": "Greater",
+    "judgeLevel": 0
+  },
+  {
+    "id": 10432924,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/A-0/首次打出",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10432923,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432912,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10432922,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432902,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432914,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10413862,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10432925,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/执行A指令",
+    "mod": "执行指定命令",
+    "isInformalData": false,
+    "commandIndex": 0
+  },
+  {
+    "id": 10432926,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/执行S指令",
+    "mod": "执行指定命令",
+    "isInformalData": false,
+    "commandIndex": 1
+  },
+  {
+    "id": 10432927,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/A指令/睡眠之神",
+    "mod": "对自身召唤物释放",
+    "isInformalData": false,
+    "unitId": 10001595,
+    "buffId": 10433199
+  },
+  {
+    "id": 10432928,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/A指令/湖栖神",
+    "mod": "对自身召唤物释放",
+    "isInformalData": false,
+    "unitId": 10001596,
+    "buffId": 10433199
+  },
+  {
+    "id": 10432929,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/A指令/孕育狂气的黑山羊",
+    "mod": "对自身召唤物释放",
+    "isInformalData": false,
+    "unitId": 10001597,
+    "buffId": 10433199
+  },
+  {
+    "id": 10432930,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/S指令/睡眠之神",
+    "mod": "对自身召唤物释放",
+    "isInformalData": false,
+    "unitId": 10001595,
+    "buffId": 10433205
+  },
+  {
+    "id": 10432931,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/S指令/湖栖神",
+    "mod": "对自身召唤物释放",
+    "isInformalData": false,
+    "unitId": 10001596,
+    "buffId": 10433205
+  },
+  {
+    "id": 10432932,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/S指令/孕育狂气的黑山羊",
+    "mod": "对自身召唤物释放",
+    "isInformalData": false,
+    "unitId": 10001597,
+    "buffId": 10433205
+  },
+  {
+    "id": 10432933,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/使魔/各自释放技能",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10432927,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432928,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432929,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10432934,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/S/各自释放技能",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10432930,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432931,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432932,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10432935,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/使魔/转发给梅贝尔",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10432933,
+        "targetType": "Owner"
+      },
+      {}
+    ]
+  },
+  {
+    "id": 10432936,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/通用/判断卡牌是自己的",
+    "mod": "判断卡牌是自己的",
+    "isInformalData": false
+  },
+  {
+    "id": 10432937,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/通用/判断梅贝尔技能牌",
+    "mod": "判断卡牌标签",
+    "isInformalData": false,
+    "judgeTagList": [
+      {
+        "tagId": 12602272
+      }
+    ],
+    "judgeType": "And"
+  },
+  {
+    "id": 10432938,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/使魔/验证用牌归属",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10432936,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432937,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432933,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10432912,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {
+        "buffId": 10432912,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10432939,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/使用自身技能牌监听",
+    "mod": "卡牌触发-使用卡牌",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "UseNew",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1,
+    "isNotUseCardActionData": true,
+    "cooldownFrame": 0,
+    "buffId": 10432938
+  },
+  {
+    "id": 10432940,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/同步攻击力",
+    "mod": "复制属性",
+    "isInformalData": false,
+    "propertyList": [
+      {
+        "numType": "Number",
+        "propertyType": "Atk",
+        "skillRateFactorSN": 10000,
+        "sourcesProperty": "Atk"
+      }
+    ],
+    "igonreSustainBuff": true
+  },
+  {
+    "id": 10432941,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/实时同步攻击力",
+    "mod": "周期效果",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "UseNew",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1,
+    "firstFrame": 1,
+    "intervalFrame": 6,
+    "isRefreshSnapshot": true,
+    "dotEffectList": [
+      {
+        "buffId": 10432940,
+        "targetType": "Target"
+      }
+    ]
+  },
+  {
+    "id": 10432942,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/召唤初始化/睡眠之神",
+    "mod": "指定出生召唤物附加buff",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "UseNew",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1,
+    "summonId": 10001595,
+    "buffId": 10432941
+  },
+  {
+    "id": 10432943,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/召唤初始化/湖栖神",
+    "mod": "指定出生召唤物附加buff",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "UseNew",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1,
+    "summonId": 10001596,
+    "buffId": 10433106
+  },
+  {
+    "id": 10432944,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/召唤初始化/孕育狂气的黑山羊",
+    "mod": "指定出生召唤物附加buff",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "UseNew",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1,
+    "summonId": 10001597,
+    "buffId": 10432941
+  },
+  {
+    "id": 10432945,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/N/晦暗普攻",
+    "mod": "伤害",
+    "isInformalData": false,
+    "typeTagList": [
+      {
+        "tagId": 12601827
+      },
+      {
+        "tagId": 12602180
+      }
+    ],
+    "type": "Umbra",
+    "source": "Atk",
+    "skillSelect": "Default",
+    "skillRateFactorSN": 20000,
+    "isNormalAttack": true,
+    "isSkillAttack": false,
+    "isIgnoreDefence": false,
+    "skillMultTag": false
+  },
+  {
+    "id": 10432946,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/N/命中",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10432945,
+        "targetType": "Target"
+      },
+      {}
+    ]
+  },
+  {
+    "id": 10432947,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/睡眠之神/精神普攻",
+    "mod": "伤害",
+    "isInformalData": false,
+    "typeTagList": [
+      {
+        "tagId": 12601827
+      },
+      {
+        "tagId": 12602076
+      }
+    ],
+    "type": "Psychic",
+    "source": "Atk",
+    "skillSelect": "Default",
+    "skillRateFactorSN": 20000,
+    "isNormalAttack": true,
+    "isSkillAttack": false,
+    "isIgnoreDefence": false,
+    "skillMultTag": false
+  },
+  {
+    "id": 10432948,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/睡眠之神/减少精力",
+    "mod": "修改能量",
+    "isInformalData": false,
+    "energySN": -10000
+  },
+  {
+    "id": 10432949,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/睡眠之神/30%概率",
+    "mod": "判断概率",
+    "isInformalData": false,
+    "judgeRate_SN": 3000,
+    "luckType": "AddLuck"
+  },
+  {
+    "id": 10432950,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/使魔/睡眠之神/普攻命中",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10432949,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432948,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432947,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {
+        "buffId": 10432947,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10432951,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/黑山羊/晦暗普攻",
+    "mod": "伤害",
+    "isInformalData": false,
+    "typeTagList": [
+      {
+        "tagId": 12601827
+      },
+      {
+        "tagId": 12602180
+      }
+    ],
+    "type": "Umbra",
+    "source": "Atk",
+    "skillSelect": "Default",
+    "skillRateFactorSN": 20000,
+    "isNormalAttack": true,
+    "isSkillAttack": false,
+    "isIgnoreDefence": false,
+    "skillMultTag": false
+  },
+  {
+    "id": 10432952,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/使魔/黑山羊/普攻命中",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10432951,
+        "targetType": "Target"
+      },
+      {}
+    ]
+  },
+  {
+    "id": 10432953,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/梦坠结局/单段",
+    "mod": "伤害",
+    "isInformalData": false,
+    "typeTagList": [
+      {
+        "tagId": 12601827
+      },
+      {
+        "tagId": 12602076
+      }
+    ],
+    "type": "Psychic",
+    "source": "Atk",
+    "skillSelect": "Default",
+    "skillRateFactorSN": 100000,
+    "isNormalAttack": false,
+    "isSkillAttack": true,
+    "isIgnoreDefence": false,
+    "skillMultTag": false
+  },
+  {
+    "id": 10432954,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/S/冷冻噩梦/单段",
+    "mod": "伤害",
+    "isInformalData": false,
+    "typeTagList": [
+      {
+        "tagId": 12601827
+      },
+      {
+        "tagId": 12602076
+      }
+    ],
+    "type": "Psychic",
+    "source": "Atk",
+    "skillSelect": "Skill3",
+    "skillRateFactorSN": 600000,
+    "isNormalAttack": false,
+    "isSkillAttack": true,
+    "isIgnoreDefence": false,
+    "skillMultTag": false,
+    "skillRateTag": "A"
+  },
+  {
+    "id": 10432955,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/湖栖神默示录/单段",
+    "mod": "伤害",
+    "isInformalData": false,
+    "typeTagList": [
+      {
+        "tagId": 12601827
+      },
+      {
+        "tagId": 12602005
+      }
+    ],
+    "type": "MirageLight",
+    "source": "Atk",
+    "skillSelect": "Default",
+    "skillRateFactorSN": 200000,
+    "isNormalAttack": false,
+    "isSkillAttack": true,
+    "isIgnoreDefence": false,
+    "skillMultTag": false
+  },
+  {
+    "id": 10432956,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/S/绿之崩坏/首段",
+    "mod": "伤害",
+    "isInformalData": false,
+    "typeTagList": [
+      {
+        "tagId": 12601827
+      },
+      {
+        "tagId": 12602005
+      }
+    ],
+    "type": "MirageLight",
+    "source": "Atk",
+    "skillSelect": "Skill3",
+    "skillRateFactorSN": 1000000,
+    "isNormalAttack": false,
+    "isSkillAttack": true,
+    "isIgnoreDefence": false,
+    "skillMultTag": false,
+    "skillRateTag": "B"
+  },
+  {
+    "id": 10432957,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/S/绿之崩坏/延迟段",
+    "mod": "伤害",
+    "isInformalData": false,
+    "typeTagList": [
+      {
+        "tagId": 12601827
+      },
+      {
+        "tagId": 12602005
+      }
+    ],
+    "type": "MirageLight",
+    "source": "Atk",
+    "skillSelect": "Skill3",
+    "skillRateFactorSN": 1000000,
+    "isNormalAttack": false,
+    "isSkillAttack": true,
+    "isIgnoreDefence": false,
+    "skillMultTag": false,
+    "skillRateTag": "B"
+  },
+  {
+    "id": 10432958,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/黑色吐息/单段",
+    "mod": "伤害",
+    "isInformalData": false,
+    "typeTagList": [
+      {
+        "tagId": 12601827
+      },
+      {
+        "tagId": 12602180
+      }
+    ],
+    "type": "Umbra",
+    "source": "Atk",
+    "skillSelect": "Default",
+    "skillRateFactorSN": 600000,
+    "isNormalAttack": false,
+    "isSkillAttack": true,
+    "isIgnoreDefence": false,
+    "skillMultTag": false
+  },
+  {
+    "id": 10432959,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/S/空间撕裂/单段",
+    "mod": "伤害",
+    "isInformalData": false,
+    "typeTagList": [
+      {
+        "tagId": 12601827
+      },
+      {
+        "tagId": 12602180
+      }
+    ],
+    "type": "Umbra",
+    "source": "Atk",
+    "skillSelect": "Skill3",
+    "skillRateFactorSN": 1800000,
+    "isNormalAttack": false,
+    "isSkillAttack": true,
+    "isIgnoreDefence": false,
+    "skillMultTag": false,
+    "skillRateTag": "C"
+  },
+  {
+    "id": 10432960,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/异胎爆裂/无视防御伤害",
+    "mod": "伤害",
+    "isInformalData": false,
+    "typeTagList": [
+      {
+        "tagId": 12601827
+      },
+      {
+        "tagId": 12602180
+      }
+    ],
+    "type": "Umbra",
+    "source": "Atk",
+    "skillSelect": "Default",
+    "skillRateFactorSN": 3000000,
+    "isNormalAttack": false,
+    "isSkillAttack": true,
+    "isIgnoreDefence": true,
+    "skillMultTag": false
+  },
+  {
+    "id": 10432961,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/异胎爆裂/读取当前生命",
+    "mod": "记录数据-数据源",
+    "isInformalData": false,
+    "tag": "MabelCurHp",
+    "source": "TargetCurrentHp"
+  },
+  {
+    "id": 10432962,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/异胎爆裂/计算剩余97%",
+    "mod": "计算自定义数据",
+    "isInformalData": false,
+    "tag": "MabelHPAfterBurst",
+    "formulaStr": "MabelCurHp*0.97",
+    "customDataList": [
+      {
+        "customTag": "MabelCurHp"
+      }
+    ]
+  },
+  {
+    "id": 10432963,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/异胎爆裂/扣除当前生命3%",
+    "mod": "设置血量",
+    "isInformalData": false,
+    "type": "Number",
+    "source": "CustomData",
+    "customDataTag": "MabelHPAfterBurst"
+  },
+  {
+    "id": 10432964,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/异孕",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 10,
+    "baseEffect": "NegativeEffect",
+    "maxLevelBuffId": 10432967
+  },
+  {
+    "id": 10432965,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/异胎爆裂/清除异孕",
+    "mod": "驱散对应buff",
+    "isInformalData": false,
+    "targetBuffId": 10432964,
+    "dispelTime": 10
+  },
+  {
+    "id": 10432966,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/使魔/异胎爆裂/命中",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10432960,
+        "targetType": "Target"
+      },
+      {}
+    ]
+  },
+  {
+    "id": 10432967,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/使魔/异胎爆裂",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10432965,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432966,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432961,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432962,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432963,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10432968,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/使魔/梦坠结局/命中",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10432953,
+        "targetType": "Target"
+      },
+      {}
+    ]
+  },
+  {
+    "id": 10432969,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/梦坠结局/六段",
+    "mod": "循环",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": false,
+    "durationFrame": 60,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1,
+    "buffTypeFO": 13000028,
+    "skillParamSN": 60000,
+    "skillParamTag": "",
+    "loopFrame": 3,
+    "buffId": 10432968,
+    "isFirst": true
+  },
+  {
+    "id": 10432970,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/使魔/梦坠结局/单目标",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10401947,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10428393,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432969,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10432971,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/S/冷冻噩梦/命中",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10432954,
+        "targetType": "Target"
+      },
+      {}
+    ]
+  },
+  {
+    "id": 10432972,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/S/冷冻噩梦/三段",
+    "mod": "循环",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": false,
+    "durationFrame": 60,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1,
+    "buffTypeFO": 13000028,
+    "skillParamSN": 30000,
+    "skillParamTag": "",
+    "loopFrame": 3,
+    "buffId": 10432971,
+    "isFirst": true
+  },
+  {
+    "id": 10432973,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/S/冷冻噩梦/单目标",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10419392,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10428409,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432972,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10432974,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/使魔/湖栖神默示录/单目标",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10402405,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432955,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10432975,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/S/绿之崩坏/延迟命中",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10426374,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432957,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10432976,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/S/绿之崩坏/等待崩坏结束",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": false,
+    "durationFrame": 300,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1,
+    "sourceBase": "CustomData",
+    "customDataTagBase": "finalBengHuaiT",
+    "buffTypeFO": 13000028,
+    "timeUpEffectList": [
+      {
+        "buffId": 10432975,
+        "targetType": "Target"
+      }
+    ]
+  },
+  {
+    "id": 10432977,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/S/绿之崩坏/单目标",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10404228,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432976,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432956,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10432978,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/使魔/黑色吐息/单目标",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10432964,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432958,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10432979,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/S/空间撕裂/记录弃牌区",
+    "mod": "记录数据-指定Tag卡牌数量",
+    "isInformalData": false,
+    "tag": "MabelGoatGrave",
+    "isIncludeGrave": true,
+    "tagType": "And"
+  },
+  {
+    "id": 10432980,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/S/空间撕裂/每5张加1段",
+    "mod": "计算自定义数据",
+    "isInformalData": false,
+    "tag": "MabelGoatHits",
+    "formulaStr": "1+MabelGoatGrave/5",
+    "customDataList": [
+      {
+        "customTag": "MabelGoatGrave"
+      }
+    ]
+  },
+  {
+    "id": 10432981,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/S/空间撕裂/命中",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10432959,
+        "targetType": "Target"
+      },
+      {}
+    ]
+  },
+  {
+    "id": 10432982,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/S/空间撕裂/按弃牌数量分帧",
+    "mod": "循环",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": false,
+    "durationFrame": 60,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1,
+    "buffTypeFO": 13000028,
+    "skillParamSN": 10000,
+    "skillParamTag": "MabelGoatHits",
+    "loopFrame": 3,
+    "buffId": 10432981,
+    "isFirst": true
+  },
+  {
+    "id": 10432983,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/S/空间撕裂/单目标",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10404403,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432964,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432982,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10432984,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/觉醒1/解锁",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "UseNew",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1
+  },
+  {
+    "id": 10432985,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/觉醒2/解锁",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "UseNew",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1
+  },
+  {
+    "id": 10432986,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/共振2/解锁",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "UseNew",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1
+  },
+  {
+    "id": 10432987,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/觉醒1/检查解锁",
+    "mod": "判断层级",
+    "isInformalData": false,
+    "judgeBuffId": 10432984,
+    "judgeType": "Greater",
+    "judgeLevel": 0
+  },
+  {
+    "id": 10432988,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/觉醒2/检查解锁",
+    "mod": "判断层级",
+    "isInformalData": false,
+    "judgeBuffId": 10432985,
+    "judgeType": "Greater",
+    "judgeLevel": 0
+  },
+  {
+    "id": 10432989,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/共振2/检查解锁",
+    "mod": "判断层级",
+    "isInformalData": false,
+    "judgeBuffId": 10432986,
+    "judgeType": "Greater",
+    "judgeLevel": 0
+  },
+  {
+    "id": 10432990,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/觉醒2/33%概率",
+    "mod": "判断概率",
+    "isInformalData": false,
+    "judgeRate_SN": 3300,
+    "luckType": "AddLuck"
+  },
+  {
+    "id": 10432991,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/觉醒1/攻击提升",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 22,
+    "attributeChangeList": [
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 300,
+        "level": 1,
+        "rateTag": ""
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 600,
+        "level": 2,
+        "rateTag": ""
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 900,
+        "level": 3,
+        "rateTag": ""
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 1200,
+        "level": 4,
+        "rateTag": ""
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 1500,
+        "level": 5,
+        "rateTag": ""
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 1800,
+        "level": 6,
+        "rateTag": ""
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 2100,
+        "level": 7,
+        "rateTag": ""
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 2400,
+        "level": 8,
+        "rateTag": ""
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 2700,
+        "level": 9,
+        "rateTag": ""
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 3000,
+        "level": 10,
+        "rateTag": ""
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 3300,
+        "level": 11,
+        "rateTag": ""
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 3600,
+        "level": 12,
+        "rateTag": ""
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 3900,
+        "level": 13,
+        "rateTag": ""
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 4200,
+        "level": 14,
+        "rateTag": ""
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 4500,
+        "level": 15,
+        "rateTag": ""
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 4800,
+        "level": 16,
+        "rateTag": ""
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 5100,
+        "level": 17,
+        "rateTag": ""
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 5400,
+        "level": 18,
+        "rateTag": ""
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 5700,
+        "level": 19,
+        "rateTag": ""
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 6000,
+        "level": 20,
+        "rateTag": ""
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 6300,
+        "level": 21,
+        "rateTag": ""
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 6600,
+        "level": 22,
+        "rateTag": ""
+      }
+    ]
+  },
+  {
+    "id": 10432992,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/觉醒1/全体乘员攻击提升",
+    "mod": "检索单位添加buff",
+    "isInformalData": false,
+    "buffId": 10432991,
+    "targetType": "Ally",
+    "condition": "All",
+    "halfWidth_SN": 2400000,
+    "radius_SN": 2400000,
+    "targetCount": 99,
+    "isRandom": false,
+    "targetTagList": [
+      {
+        "tagId": 12601488
+      }
+    ]
+  },
+  {
+    "id": 10432993,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/共振2/使魔施法回复0.5费",
+    "mod": "战斗费用",
+    "isInformalData": false,
+    "costSource": "FixedValue",
+    "costRate_SN": 5000
+  },
+  {
+    "id": 10432994,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/使魔/释放奖励",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10432989,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432993,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10432912,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10432995,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/觉醒1/施法增加队伍攻击",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10432987,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432992,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10432912,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10432996,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/索敌/梦坠结局",
+    "mod": "检索单位添加buff",
+    "isInformalData": false,
+    "buffId": 10432970,
+    "targetType": "Enemy",
+    "condition": "All",
+    "halfWidth_SN": 2400000,
+    "radius_SN": 2400000,
+    "targetCount": 99,
+    "isRandom": false
+  },
+  {
+    "id": 10432997,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/使魔/梦坠结局/额外释放",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10432994,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432995,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432996,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10432998,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/使魔/梦坠结局/额外释放判定",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10432988,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432990,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432997,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10432912,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {
+        "buffId": 10432912,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10432999,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/使魔/梦坠结局/施法",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433198,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432994,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432995,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432996,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432998,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433000,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/索敌/冷冻噩梦",
+    "mod": "检索单位添加buff",
+    "isInformalData": false,
+    "buffId": 10432973,
+    "targetType": "Enemy",
+    "condition": "All",
+    "halfWidth_SN": 2400000,
+    "radius_SN": 2400000,
+    "targetCount": 99,
+    "isRandom": false
+  },
+  {
+    "id": 10433001,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/使魔/冷冻噩梦/额外释放",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10432994,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432995,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433000,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433002,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/使魔/冷冻噩梦/额外释放判定",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10432988,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432990,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433001,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10432912,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {
+        "buffId": 10432912,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433003,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/使魔/冷冻噩梦/施法",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433204,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432994,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432995,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433000,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433002,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433004,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/索敌/湖栖神默示录",
+    "mod": "检索单位添加buff",
+    "isInformalData": false,
+    "buffId": 10432974,
+    "targetType": "Enemy",
+    "condition": "All",
+    "halfWidth_SN": 2400000,
+    "radius_SN": 2400000,
+    "targetCount": 3,
+    "isRandom": true
+  },
+  {
+    "id": 10433005,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/使魔/湖栖神默示录/额外释放",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10432994,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432995,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433004,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433006,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/使魔/湖栖神默示录/额外释放判定",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10432988,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432990,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433005,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10432912,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {
+        "buffId": 10432912,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433007,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/使魔/湖栖神默示录/施法",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433198,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432994,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432995,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433004,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433006,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433008,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/索敌/绿之崩坏",
+    "mod": "检索单位添加buff",
+    "isInformalData": false,
+    "buffId": 10432977,
+    "targetType": "Enemy",
+    "condition": "All",
+    "halfWidth_SN": 2400000,
+    "radius_SN": 2400000,
+    "targetCount": 99,
+    "isRandom": false
+  },
+  {
+    "id": 10433009,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/使魔/绿之崩坏/额外释放",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10432994,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432995,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433008,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433010,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/使魔/绿之崩坏/额外释放判定",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10432988,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432990,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433009,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10432912,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {
+        "buffId": 10432912,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433011,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/使魔/绿之崩坏/施法",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433204,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432994,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432995,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433008,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433010,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433012,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/索敌/黑色吐息",
+    "mod": "检索单位添加buff",
+    "isInformalData": false,
+    "buffId": 10432978,
+    "targetType": "Enemy",
+    "condition": "All",
+    "halfWidth_SN": 2400000,
+    "radius_SN": 2400000,
+    "targetCount": 99,
+    "isRandom": false
+  },
+  {
+    "id": 10433013,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/使魔/黑色吐息/额外释放",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10432994,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432995,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433012,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433014,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/使魔/黑色吐息/额外释放判定",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10432988,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432990,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433013,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10432912,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {
+        "buffId": 10432912,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433015,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/使魔/黑色吐息/施法",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433198,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432994,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432995,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433012,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433014,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433016,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/索敌/空间撕裂",
+    "mod": "检索单位添加buff",
+    "isInformalData": false,
+    "buffId": 10432983,
+    "targetType": "Enemy",
+    "condition": "All",
+    "halfWidth_SN": 2400000,
+    "radius_SN": 2400000,
+    "targetCount": 99,
+    "isRandom": false
+  },
+  {
+    "id": 10433017,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/S/空间撕裂/结算",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10432979,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432980,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433016,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433018,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/使魔/空间撕裂/额外释放",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10432994,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432995,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433017,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433019,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/使魔/空间撕裂/额外释放判定",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10432988,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432990,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433018,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10432912,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {
+        "buffId": 10432912,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433020,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/使魔/空间撕裂/施法",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433204,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432994,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432995,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433017,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433019,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433021,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/血之针/单段",
+    "mod": "伤害",
+    "isInformalData": false,
+    "typeTagList": [
+      {
+        "tagId": 12601827
+      },
+      {
+        "tagId": 12602005
+      }
+    ],
+    "type": "MirageLight",
+    "source": "Atk",
+    "skillSelect": "Default",
+    "skillRateFactorSN": 200000,
+    "isNormalAttack": false,
+    "isSkillAttack": true,
+    "isIgnoreDefence": false,
+    "skillMultTag": false
+  },
+  {
+    "id": 10433022,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/使魔/血之针/单段命中",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433021,
+        "targetType": "Target"
+      },
+      {}
+    ]
+  },
+  {
+    "id": 10433023,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/血之针/三段",
+    "mod": "循环",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": false,
+    "durationFrame": 60,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1,
+    "buffTypeFO": 13000028,
+    "skillParamSN": 30000,
+    "skillParamTag": "",
+    "loopFrame": 3,
+    "buffId": 10433022,
+    "isFirst": true
+  },
+  {
+    "id": 10433024,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/使魔/血之针/还击",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10432994,
+        "targetType": "Owner"
+      },
+      {
+        "buffId": 10432995,
+        "targetType": "Owner"
+      },
+      {
+        "buffId": 10433116,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433117,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433025,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/血之针/梅贝尔受伤监听",
+    "mod": "额外附加buff-指定伤害buff",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "UseNew",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1,
+    "onlyToSelf": true,
+    "isDamageTrigger": true,
+    "excuteBeforeDamage": 2,
+    "toDamageSource": true,
+    "snapshotSource": 2,
+    "isRefreshSnapshot": true,
+    "buffId": 10433024
+  },
+  {
+    "id": 10433026,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/共振5/按各成员最大生命治疗3%",
+    "mod": "伤害",
+    "isInformalData": false,
+    "type": "Heal",
+    "source": "TargetHpMax",
+    "skillRateFactorSN": 300,
+    "banCrit": true
+  },
+  {
+    "id": 10433027,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/共振5/睡眠之神/全队治疗",
+    "mod": "检索单位添加buff",
+    "isInformalData": false,
+    "buffId": 10433026,
+    "targetType": "Ally",
+    "condition": "All",
+    "halfWidth_SN": 2400000,
+    "radius_SN": 2400000,
+    "targetCount": 99,
+    "isRandom": false,
+    "targetTagList": [
+      {
+        "tagId": 12601488
+      }
+    ]
+  },
+  {
+    "id": 10433028,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/共振5/睡眠之神/每秒治疗",
+    "mod": "周期效果",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "UseNew",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1,
+    "firstFrame": 60,
+    "intervalFrame": 60,
+    "isRefreshSnapshot": true,
+    "dotEffectList": [
+      {
+        "buffId": 10433027,
+        "targetType": "Target"
+      }
+    ]
+  },
+  {
+    "id": 10433029,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/共振5/睡眠之神光环",
+    "mod": "指定出生召唤物附加buff",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "UseNew",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1,
+    "summonId": 10001595,
+    "buffId": 10433028
+  },
+  {
+    "id": 10433030,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/共振5/黑山羊/随机敌人叠异孕",
+    "mod": "检索单位添加buff",
+    "isInformalData": false,
+    "buffId": 10432964,
+    "targetType": "Enemy",
+    "condition": "All",
+    "halfWidth_SN": 2400000,
+    "radius_SN": 2400000,
+    "targetCount": 1,
+    "isRandom": true
+  },
+  {
+    "id": 10433031,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/共振5/黑山羊/每秒叠异孕",
+    "mod": "周期效果",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "UseNew",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1,
+    "firstFrame": 60,
+    "intervalFrame": 60,
+    "isRefreshSnapshot": true,
+    "dotEffectList": [
+      {
+        "buffId": 10433030,
+        "targetType": "Target"
+      }
+    ]
+  },
+  {
+    "id": 10433032,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/共振5/黑山羊光环",
+    "mod": "指定出生召唤物附加buff",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "UseNew",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1,
+    "summonId": 10001597,
+    "buffId": 10433031
+  },
+  {
+    "id": 10433033,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/觉醒5/回复自身30%最大生命",
+    "mod": "伤害",
+    "isInformalData": false,
+    "type": "Heal",
+    "source": "TargetHpMax",
+    "skillRateFactorSN": 3000,
+    "banCrit": true
+  },
+  {
+    "id": 10433034,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/觉醒5/每3秒治疗",
+    "mod": "周期效果",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "UseNew",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1,
+    "firstFrame": 180,
+    "intervalFrame": 180,
+    "isRefreshSnapshot": true,
+    "dotEffectList": [
+      {
+        "buffId": 10433033,
+        "targetType": "Target"
+      }
+    ]
+  },
+  {
+    "id": 10433035,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/A-4/弃掉当前牌",
+    "mod": "弃除目标牌",
+    "isInformalData": false
+  },
+  {
+    "id": 10433036,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/A-4/在手五秒",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": false,
+    "durationFrame": 300,
+    "overlayType": "UseNew",
+    "overlayTimeType": "Reset",
+    "level": 1,
+    "levelMax": 1,
+    "timeUpEffectList": [
+      {
+        "buffId": 10433035,
+        "targetType": "Target"
+      }
+    ]
+  },
+  {
+    "id": 10433037,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/A-4/给入手的玩耍单独计时",
+    "mod": "卡牌添加buff",
+    "isInformalData": false,
+    "buffId": 10433036
+  },
+  {
+    "id": 10433038,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/A-4/入手",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433037,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432935,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433039,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/通用/判断玩耍",
+    "mod": "判断卡牌标签",
+    "isInformalData": false,
+    "judgeTagList": [
+      {
+        "tagId": 12602273
+      }
+    ],
+    "judgeType": "And"
+  },
+  {
+    "id": 10433040,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/A-4/入手归属检查",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10432936,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433039,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433038,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10432912,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {
+        "buffId": 10432912,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433041,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/A-4/监听抽到或转化入手",
+    "mod": "卡牌触发-任意方式获得手牌",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "UseNew",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1,
+    "cooldownFrame": 0,
+    "buffId": 10433040
+  },
+  {
+    "id": 10433042,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/抽1张",
+    "mod": "抽卡",
+    "isInformalData": false,
+    "cardSource": "StandardDraw",
+    "source": "FixedValue",
+    "cardNum_SN": 10000,
+    "isReturnInHand": true
+  },
+  {
+    "id": 10433043,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/车/首张橙后检索",
+    "mod": "标签检索",
+    "isInformalData": false,
+    "cardSource": "OnlyDeck",
+    "source": "FixedValue",
+    "cardNum_SN": 20000,
+    "condition": "All",
+    "isReturnInHand": true,
+    "tagList": [
+      {
+        "tagId": 12602277
+      }
+    ],
+    "tagType": "And"
+  },
+  {
+    "id": 10433044,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/车/判断首张橙",
+    "mod": "判断卡牌标签",
+    "isInformalData": false,
+    "judgeTagList": [
+      {
+        "tagId": 12600111
+      }
+    ],
+    "judgeType": "And"
+  },
+  {
+    "id": 10433045,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/车/首张黑后检索",
+    "mod": "标签检索",
+    "isInformalData": false,
+    "cardSource": "OnlyDeck",
+    "source": "FixedValue",
+    "cardNum_SN": 20000,
+    "condition": "All",
+    "isReturnInHand": true,
+    "tagList": [
+      {
+        "tagId": 12602277
+      }
+    ],
+    "tagType": "And"
+  },
+  {
+    "id": 10433046,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/车/判断首张黑",
+    "mod": "判断卡牌标签",
+    "isInformalData": false,
+    "judgeTagList": [
+      {
+        "tagId": 12600037
+      }
+    ],
+    "judgeType": "And"
+  },
+  {
+    "id": 10433047,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/车/首张紫后检索",
+    "mod": "标签检索",
+    "isInformalData": false,
+    "cardSource": "OnlyDeck",
+    "source": "FixedValue",
+    "cardNum_SN": 20000,
+    "condition": "All",
+    "isReturnInHand": true,
+    "tagList": [
+      {
+        "tagId": 12602277
+      }
+    ],
+    "tagType": "And"
+  },
+  {
+    "id": 10433048,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/车/判断首张紫",
+    "mod": "判断卡牌标签",
+    "isInformalData": false,
+    "judgeTagList": [
+      {
+        "tagId": 12600073
+      }
+    ],
+    "judgeType": "And"
+  },
+  {
+    "id": 10433049,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/车/首张蓝后检索",
+    "mod": "标签检索",
+    "isInformalData": false,
+    "cardSource": "OnlyDeck",
+    "source": "FixedValue",
+    "cardNum_SN": 20000,
+    "condition": "All",
+    "isReturnInHand": true,
+    "tagList": [
+      {
+        "tagId": 12602277
+      }
+    ],
+    "tagType": "And"
+  },
+  {
+    "id": 10433050,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/车/判断首张蓝",
+    "mod": "判断卡牌标签",
+    "isInformalData": false,
+    "judgeTagList": [
+      {
+        "tagId": 12600009
+      }
+    ],
+    "judgeType": "And"
+  },
+  {
+    "id": 10433051,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/车/首张绿后检索",
+    "mod": "标签检索",
+    "isInformalData": false,
+    "cardSource": "OnlyDeck",
+    "source": "FixedValue",
+    "cardNum_SN": 20000,
+    "condition": "All",
+    "isReturnInHand": true,
+    "tagList": [
+      {
+        "tagId": 12602277
+      }
+    ],
+    "tagType": "And"
+  },
+  {
+    "id": 10433052,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/车/判断首张绿",
+    "mod": "判断卡牌标签",
+    "isInformalData": false,
+    "judgeTagList": [
+      {
+        "tagId": 12600028
+      }
+    ],
+    "judgeType": "And"
+  },
+  {
+    "id": 10433053,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/车/首张黄后检索",
+    "mod": "标签检索",
+    "isInformalData": false,
+    "cardSource": "OnlyDeck",
+    "source": "FixedValue",
+    "cardNum_SN": 20000,
+    "condition": "All",
+    "isReturnInHand": true,
+    "tagList": [
+      {
+        "tagId": 12602277
+      }
+    ],
+    "tagType": "And"
+  },
+  {
+    "id": 10433054,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/车/判断首张黄",
+    "mod": "判断卡牌标签",
+    "isInformalData": false,
+    "judgeTagList": [
+      {
+        "tagId": 12600146
+      }
+    ],
+    "judgeType": "And"
+  },
+  {
+    "id": 10433055,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/车/首张红后检索",
+    "mod": "标签检索",
+    "isInformalData": false,
+    "cardSource": "OnlyDeck",
+    "source": "FixedValue",
+    "cardNum_SN": 20000,
+    "condition": "All",
+    "isReturnInHand": true,
+    "tagList": [
+      {
+        "tagId": 12602277
+      }
+    ],
+    "tagType": "And"
+  },
+  {
+    "id": 10433056,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/车/判断首张红",
+    "mod": "判断卡牌标签",
+    "isInformalData": false,
+    "judgeTagList": [
+      {
+        "tagId": 12600145
+      }
+    ],
+    "judgeType": "And"
+  },
+  {
+    "id": 10433057,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/B/车/根据首张颜色检索",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433056,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433147,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10433054,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433144,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10433052,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433141,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10433050,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433138,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10433048,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433135,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10433046,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433132,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10433044,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433129,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10432912,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433058,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/车",
+    "mod": "抽卡",
+    "isInformalData": false,
+    "cardSource": "StandardDraw",
+    "source": "FixedValue",
+    "cardNum_SN": 10000,
+    "isReturnInHand": true,
+    "buffId": 10432912,
+    "targetBuffId": 10433057
+  },
+  {
+    "id": 10433059,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/马/首张橙后检索",
+    "mod": "标签检索",
+    "isInformalData": false,
+    "cardSource": "OnlyDeck",
+    "source": "FixedValue",
+    "cardNum_SN": 20000,
+    "condition": "All",
+    "isReturnInHand": true,
+    "tagList": [
+      {
+        "tagId": 12602277
+      }
+    ],
+    "tagType": "And"
+  },
+  {
+    "id": 10433060,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/马/判断首张橙",
+    "mod": "判断卡牌标签",
+    "isInformalData": false,
+    "judgeTagList": [
+      {
+        "tagId": 12600111
+      }
+    ],
+    "judgeType": "And"
+  },
+  {
+    "id": 10433061,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/马/首张黑后检索",
+    "mod": "标签检索",
+    "isInformalData": false,
+    "cardSource": "OnlyDeck",
+    "source": "FixedValue",
+    "cardNum_SN": 20000,
+    "condition": "All",
+    "isReturnInHand": true,
+    "tagList": [
+      {
+        "tagId": 12602277
+      }
+    ],
+    "tagType": "And"
+  },
+  {
+    "id": 10433062,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/马/判断首张黑",
+    "mod": "判断卡牌标签",
+    "isInformalData": false,
+    "judgeTagList": [
+      {
+        "tagId": 12600037
+      }
+    ],
+    "judgeType": "And"
+  },
+  {
+    "id": 10433063,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/马/首张紫后检索",
+    "mod": "标签检索",
+    "isInformalData": false,
+    "cardSource": "OnlyDeck",
+    "source": "FixedValue",
+    "cardNum_SN": 20000,
+    "condition": "All",
+    "isReturnInHand": true,
+    "tagList": [
+      {
+        "tagId": 12602277
+      }
+    ],
+    "tagType": "And"
+  },
+  {
+    "id": 10433064,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/马/判断首张紫",
+    "mod": "判断卡牌标签",
+    "isInformalData": false,
+    "judgeTagList": [
+      {
+        "tagId": 12600073
+      }
+    ],
+    "judgeType": "And"
+  },
+  {
+    "id": 10433065,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/马/首张蓝后检索",
+    "mod": "标签检索",
+    "isInformalData": false,
+    "cardSource": "OnlyDeck",
+    "source": "FixedValue",
+    "cardNum_SN": 20000,
+    "condition": "All",
+    "isReturnInHand": true,
+    "tagList": [
+      {
+        "tagId": 12602277
+      }
+    ],
+    "tagType": "And"
+  },
+  {
+    "id": 10433066,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/马/判断首张蓝",
+    "mod": "判断卡牌标签",
+    "isInformalData": false,
+    "judgeTagList": [
+      {
+        "tagId": 12600009
+      }
+    ],
+    "judgeType": "And"
+  },
+  {
+    "id": 10433067,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/马/首张绿后检索",
+    "mod": "标签检索",
+    "isInformalData": false,
+    "cardSource": "OnlyDeck",
+    "source": "FixedValue",
+    "cardNum_SN": 20000,
+    "condition": "All",
+    "isReturnInHand": true,
+    "tagList": [
+      {
+        "tagId": 12602277
+      }
+    ],
+    "tagType": "And"
+  },
+  {
+    "id": 10433068,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/马/判断首张绿",
+    "mod": "判断卡牌标签",
+    "isInformalData": false,
+    "judgeTagList": [
+      {
+        "tagId": 12600028
+      }
+    ],
+    "judgeType": "And"
+  },
+  {
+    "id": 10433069,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/马/首张黄后检索",
+    "mod": "标签检索",
+    "isInformalData": false,
+    "cardSource": "OnlyDeck",
+    "source": "FixedValue",
+    "cardNum_SN": 20000,
+    "condition": "All",
+    "isReturnInHand": true,
+    "tagList": [
+      {
+        "tagId": 12602277
+      }
+    ],
+    "tagType": "And"
+  },
+  {
+    "id": 10433070,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/马/判断首张黄",
+    "mod": "判断卡牌标签",
+    "isInformalData": false,
+    "judgeTagList": [
+      {
+        "tagId": 12600146
+      }
+    ],
+    "judgeType": "And"
+  },
+  {
+    "id": 10433071,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/马/首张红后检索",
+    "mod": "标签检索",
+    "isInformalData": false,
+    "cardSource": "OnlyDeck",
+    "source": "FixedValue",
+    "cardNum_SN": 20000,
+    "condition": "All",
+    "isReturnInHand": true,
+    "tagList": [
+      {
+        "tagId": 12602277
+      }
+    ],
+    "tagType": "And"
+  },
+  {
+    "id": 10433072,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/马/判断首张红",
+    "mod": "判断卡牌标签",
+    "isInformalData": false,
+    "judgeTagList": [
+      {
+        "tagId": 12600145
+      }
+    ],
+    "judgeType": "And"
+  },
+  {
+    "id": 10433073,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/B/马/根据首张颜色检索",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433072,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433168,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10433070,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433165,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10433068,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433162,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10433066,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433159,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10433064,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433156,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10433062,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433153,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10433060,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433150,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10432912,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433074,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/马",
+    "mod": "抽卡",
+    "isInformalData": false,
+    "cardSource": "StandardDraw",
+    "source": "FixedValue",
+    "cardNum_SN": 10000,
+    "isReturnInHand": true,
+    "buffId": 10432912,
+    "targetBuffId": 10433073
+  },
+  {
+    "id": 10433075,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/兵/随机车马",
+    "mod": "随机执行buff",
+    "isInformalData": false,
+    "buffList": [
+      {
+        "buffId": 10433058
+      },
+      {
+        "buffId": 10433074
+      }
+    ]
+  },
+  {
+    "id": 10433076,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/兵/计数",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 3,
+    "maxLevelBuffId": 10433078
+  },
+  {
+    "id": 10433077,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/兵/清计数",
+    "mod": "驱散对应buff",
+    "isInformalData": false,
+    "targetBuffId": 10433076,
+    "dispelTime": 3
+  },
+  {
+    "id": 10433078,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/B/兵/第三次",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433077,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433075,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433079,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/B/兵",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433042,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433076,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433080,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/随机车马兵",
+    "mod": "随机执行buff",
+    "isInformalData": false,
+    "buffList": [
+      {
+        "buffId": 10433058
+      },
+      {
+        "buffId": 10433074
+      },
+      {
+        "buffId": 10433079
+      }
+    ]
+  },
+  {
+    "id": 10433081,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/S/入手自身牌缩短5秒",
+    "mod": "指定队长技充能",
+    "isInformalData": false,
+    "leaderId": 10800140,
+    "progress": 5
+  },
+  {
+    "id": 10433082,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/S/入墓缩短3秒",
+    "mod": "指定队长技充能",
+    "isInformalData": false,
+    "leaderId": 10800140,
+    "progress": 3
+  },
+  {
+    "id": 10433083,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/S/入手判定",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10432936,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432937,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433081,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10432912,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {
+        "buffId": 10432912,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433084,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/S/监听入手",
+    "mod": "卡牌触发-任意方式获得手牌",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "UseNew",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1,
+    "cooldownFrame": 0,
+    "buffId": 10433083
+  },
+  {
+    "id": 10433085,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/S/过滤没有实际进墓的事件",
+    "mod": "判断卡牌来源",
+    "isInformalData": false,
+    "cardSourceList": [
+      {
+        "cardSource": "InHand"
+      },
+      {
+        "cardSource": "DeckToGrave"
+      },
+      {
+        "cardSource": "CreateToGrave"
+      },
+      {
+        "cardSource": "DrawToGrave"
+      },
+      {
+        "cardSource": "SearchFromDeckToGrave"
+      },
+      {
+        "cardSource": "ChooseCardToGrave"
+      }
+    ]
+  },
+  {
+    "id": 10433086,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/S/实际进墓才缩短冷却",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433085,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433082,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10432912,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433087,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/S/监听入墓",
+    "mod": "卡牌触发-进入墓地",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "UseNew",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1,
+    "cooldownFrame": 0,
+    "buffId": 10433086
+  },
+  {
+    "id": 10433088,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/共振1/检索死灰复燃",
+    "mod": "抽指定卡",
+    "isInformalData": false,
+    "skillId": 12305263,
+    "cardSource": "OnlyDeck",
+    "source": "FixedValue",
+    "cardNum_SN": 10000,
+    "isReturnInHand": true
+  },
+  {
+    "id": 10433089,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/共振1/记录目标等级",
+    "mod": "记录数据-数据源",
+    "isInformalData": false,
+    "tag": "MabelTargetLevel",
+    "source": "TargetLevel"
+  },
+  {
+    "id": 10433090,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/共振1/等级乘二",
+    "mod": "计算自定义数据",
+    "isInformalData": false,
+    "tag": "MabelStartAtkDef",
+    "formulaStr": "MabelTargetLevel*2",
+    "customDataList": [
+      {
+        "customTag": "MabelTargetLevel"
+      }
+    ]
+  },
+  {
+    "id": 10433091,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/共振1/攻防提升60秒",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": false,
+    "durationFrame": 3600,
+    "overlayType": "UseNew",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1,
+    "attributeChangeList": [
+      {
+        "attributeType": "Atk",
+        "numberType": "Number",
+        "value_SN": 0,
+        "level": 1,
+        "rateTag": "MabelStartAtkDef"
+      },
+      {
+        "attributeType": "Def",
+        "numberType": "Number",
+        "value_SN": 0,
+        "level": 1,
+        "rateTag": "MabelStartAtkDef"
+      }
+    ]
+  },
+  {
+    "id": 10433092,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/共振1/按目标等级应用",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433089,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433090,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433091,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433093,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/共振1/其他乘员等级增益",
+    "mod": "检索单位添加buff",
+    "isInformalData": false,
+    "buffId": 10433092,
+    "targetType": "AllyExceptSelf",
+    "condition": "All",
+    "halfWidth_SN": 2400000,
+    "radius_SN": 2400000,
+    "targetCount": 99,
+    "isRandom": false,
+    "targetTagList": [
+      {
+        "tagId": 12601488
+      }
+    ]
+  },
+  {
+    "id": 10433094,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/共振1/开局",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433088,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433093,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433095,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/共振1/开局监听",
+    "mod": "触发-第一场战斗开始",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "UseNew",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1,
+    "buffId": 10433094
+  },
+  {
+    "id": 10433096,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/共振4/丢弃后模拟使用并抽牌",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10432933,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433042,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433097,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/共振4/判断丢弃玩耍",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10432936,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433039,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433096,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10432912,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {
+        "buffId": 10432912,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433098,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/共振4/监听丢弃",
+    "mod": "卡牌触发-弃牌",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "UseNew",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1,
+    "notUseCardActionData": true,
+    "cooldownFrame": 0,
+    "isIncludeDiscardBtn": true,
+    "isIncludeSkill": true,
+    "isIncludeDeck": true,
+    "isIncludeGraveyard": true,
+    "buffId": 10433097
+  },
+  {
+    "id": 10433099,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/觉醒4/手牌是否有玩耍",
+    "mod": "判断卡牌拥有数量",
+    "isInformalData": false,
+    "isIncludeHand": true,
+    "tagList": [
+      {
+        "tagId": 12602273
+      }
+    ],
+    "tagType": "And",
+    "judgeType": "Greater",
+    "cardNum": 0
+  },
+  {
+    "id": 10433100,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/觉醒4/弃掉一张玩耍",
+    "mod": "弃除指定标签手牌",
+    "isInformalData": false,
+    "tagList": [
+      {
+        "tagId": 12602273
+      }
+    ],
+    "tagType": "And",
+    "cardNum": 1,
+    "isToGraveyard": true
+  },
+  {
+    "id": 10433101,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/觉醒4/从弃牌区或牌库取回玩耍",
+    "mod": "抽指定卡",
+    "isInformalData": false,
+    "skillId": 12305281,
+    "cardSource": "PrecedenceGraveyard",
+    "source": "FixedValue",
+    "cardNum_SN": 10000,
+    "isReturnInHand": true
+  },
+  {
+    "id": 10433102,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/觉醒4/获得牌累计",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 6,
+    "maxLevelBuffId": 10433104
+  },
+  {
+    "id": 10433103,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/觉醒4/扣掉六次计数",
+    "mod": "驱散对应buff",
+    "isInformalData": false,
+    "targetBuffId": 10433102,
+    "dispelTime": 6
+  },
+  {
+    "id": 10433104,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/觉醒4/每六张",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433103,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433099,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433100,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10433101,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433105,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/觉醒4/监听获得牌",
+    "mod": "卡牌触发-任意方式获得手牌",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "UseNew",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1,
+    "cooldownFrame": 0,
+    "buffId": 10433102
+  },
+  {
+    "id": 10433106,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/召唤/湖栖神初始化",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10432941,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433025,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433107,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/通用/监听入口",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10432921,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432939,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433084,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433087,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433041,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433108,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/共振2/附加解锁",
+    "mod": "指定出生召唤物附加buff",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "UseNew",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1,
+    "summonId": -1,
+    "buffId": 10432986
+  },
+  {
+    "id": 10433109,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/共振5/使魔存在效果",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433029,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433172,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433032,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433110,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/觉醒1/附加解锁",
+    "mod": "指定出生召唤物附加buff",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "UseNew",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1,
+    "summonId": -1,
+    "buffId": 10432984
+  },
+  {
+    "id": 10433111,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/觉醒2/附加解锁",
+    "mod": "指定出生召唤物附加buff",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "UseNew",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1,
+    "summonId": -1,
+    "buffId": 10432985
+  },
+  {
+    "id": 10433112,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/养成/使魔伤害提高",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "UseNew",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1,
+    "attributeChangeList": [
+      {
+        "attributeType": "SummonFinalDamageUp",
+        "numberType": "Number",
+        "value_SN": 0,
+        "level": 1,
+        "rateTag": "MabelSummonDmg"
+      }
+    ]
+  },
+  {
+    "id": 10433113,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/养成/精神虚光晦暗易伤",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": false,
+    "durationFrame": 120,
+    "overlayType": "UseNew",
+    "overlayTimeType": "Reset",
+    "level": 1,
+    "levelMax": 1,
+    "baseEffect": "NegativeEffect",
+    "attributeChangeList": [
+      {
+        "attributeType": "GetDamageUpPsychic",
+        "numberType": "Number",
+        "value_SN": 0,
+        "level": 1,
+        "rateTag": "MabelElementVuln"
+      },
+      {
+        "attributeType": "GetDamageUpMirageLight",
+        "numberType": "Number",
+        "value_SN": 0,
+        "level": 1,
+        "rateTag": "MabelElementVuln"
+      },
+      {
+        "attributeType": "GetDamageUpUmbra",
+        "numberType": "Number",
+        "value_SN": 0,
+        "level": 1,
+        "rateTag": "MabelElementVuln"
+      }
+    ]
+  },
+  {
+    "id": 10433114,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/养成/检索全体敌方",
+    "mod": "检索单位添加buff",
+    "isInformalData": false,
+    "buffId": 10433113,
+    "targetType": "Enemy",
+    "condition": "All",
+    "halfWidth_SN": 2400000,
+    "radius_SN": 2400000,
+    "targetCount": 99,
+    "isRandom": false
+  },
+  {
+    "id": 10433115,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/养成/按波次刷新敌方易伤",
+    "mod": "周期效果",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "UseNew",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1,
+    "firstFrame": 1,
+    "intervalFrame": 60,
+    "isRefreshSnapshot": false,
+    "dotEffectList": [
+      {
+        "buffId": 10433114,
+        "targetType": "Target"
+      }
+    ]
+  },
+  {
+    "id": 10433116,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/使魔/血之针/实际命中",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10404388,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433023,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433117,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/使魔/血之针/额外释放判定",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10432988,
+        "targetType": "Owner"
+      },
+      {
+        "buffId": 10432990,
+        "targetType": "Owner"
+      },
+      {
+        "buffId": 10432994,
+        "targetType": "Owner"
+      },
+      {
+        "buffId": 10432995,
+        "targetType": "Owner"
+      },
+      {
+        "buffId": 10433116,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433118,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/额外检索/临时标签",
+    "mod": "设置卡牌标签",
+    "isInformalData": false,
+    "tagList": [
+      {
+        "tagId": 12602277
+      }
+    ],
+    "isAdd": true,
+    "cantBeDispelled": true,
+    "bForever": false,
+    "durationFrame": 1,
+    "overlayType": "NotChange",
+    "overlayTimeType": "Reset",
+    "level": 1,
+    "levelMax": 1
+  },
+  {
+    "id": 10433119,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/额外检索/给当前牌标记",
+    "mod": "卡牌添加buff",
+    "isInformalData": false,
+    "buffId": 10433118
+  },
+  {
+    "id": 10433120,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/额外检索/限制乘员技能牌",
+    "mod": "卡牌拥有者添加buff",
+    "isInformalData": false,
+    "buffId": 10433119
+  },
+  {
+    "id": 10433121,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/B/额外检索/按持有者过滤",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433120,
+        "targetType": "Target"
+      },
+      {}
+    ]
+  },
+  {
+    "id": 10433122,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/额外检索/移除候选标记",
+    "mod": "驱散对应buff",
+    "isInformalData": false,
+    "targetBuffId": 10433118,
+    "dispelTime": 1
+  },
+  {
+    "id": 10433123,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/额外检索/清理牌库",
+    "mod": "指定Tag卡牌添加buff",
+    "isInformalData": false,
+    "tagList": [
+      {
+        "tagId": 12602277
+      }
+    ],
+    "tagType": "And",
+    "cardNum": 999,
+    "isRepeatable": false,
+    "targetType": "Everyone",
+    "buffId": 10433122,
+    "from": "Deck"
+  },
+  {
+    "id": 10433124,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/额外检索/清理弃牌区",
+    "mod": "指定Tag卡牌添加buff",
+    "isInformalData": false,
+    "tagList": [
+      {
+        "tagId": 12602277
+      }
+    ],
+    "tagType": "And",
+    "cardNum": 999,
+    "isRepeatable": false,
+    "targetType": "Everyone",
+    "buffId": 10433122,
+    "from": "Grave"
+  },
+  {
+    "id": 10433125,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/额外检索/清理手牌",
+    "mod": "指定Tag卡牌添加buff",
+    "isInformalData": false,
+    "tagList": [
+      {
+        "tagId": 12602277
+      }
+    ],
+    "tagType": "And",
+    "cardNum": 999,
+    "isRepeatable": false,
+    "targetType": "Everyone",
+    "buffId": 10433122,
+    "from": "Hand"
+  },
+  {
+    "id": 10433126,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/B/额外检索/清理候选牌标记",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433123,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433124,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433125,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433127,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/车/首张橙/标记牌库",
+    "mod": "指定Tag卡牌添加buff",
+    "isInformalData": false,
+    "tagList": [
+      {
+        "tagId": 12600111
+      }
+    ],
+    "tagType": "And",
+    "cardNum": 999,
+    "isRepeatable": false,
+    "targetType": "Everyone",
+    "buffId": 10433121,
+    "from": "Deck"
+  },
+  {
+    "id": 10433128,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/车/首张橙/标记弃牌区",
+    "mod": "指定Tag卡牌添加buff",
+    "isInformalData": false,
+    "tagList": [
+      {
+        "tagId": 12600111
+      }
+    ],
+    "tagType": "And",
+    "cardNum": 999,
+    "isRepeatable": false,
+    "targetType": "Everyone",
+    "buffId": 10433121,
+    "from": "Grave"
+  },
+  {
+    "id": 10433129,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/B/车/首张橙/筛选并抽牌",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433126,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433127,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433128,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433043,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433126,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433130,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/车/首张黑/标记牌库",
+    "mod": "指定Tag卡牌添加buff",
+    "isInformalData": false,
+    "tagList": [
+      {
+        "tagId": 12600037
+      }
+    ],
+    "tagType": "And",
+    "cardNum": 999,
+    "isRepeatable": false,
+    "targetType": "Everyone",
+    "buffId": 10433121,
+    "from": "Deck"
+  },
+  {
+    "id": 10433131,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/车/首张黑/标记弃牌区",
+    "mod": "指定Tag卡牌添加buff",
+    "isInformalData": false,
+    "tagList": [
+      {
+        "tagId": 12600037
+      }
+    ],
+    "tagType": "And",
+    "cardNum": 999,
+    "isRepeatable": false,
+    "targetType": "Everyone",
+    "buffId": 10433121,
+    "from": "Grave"
+  },
+  {
+    "id": 10433132,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/B/车/首张黑/筛选并抽牌",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433126,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433130,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433131,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433045,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433126,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433133,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/车/首张紫/标记牌库",
+    "mod": "指定Tag卡牌添加buff",
+    "isInformalData": false,
+    "tagList": [
+      {
+        "tagId": 12600073
+      }
+    ],
+    "tagType": "And",
+    "cardNum": 999,
+    "isRepeatable": false,
+    "targetType": "Everyone",
+    "buffId": 10433121,
+    "from": "Deck"
+  },
+  {
+    "id": 10433134,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/车/首张紫/标记弃牌区",
+    "mod": "指定Tag卡牌添加buff",
+    "isInformalData": false,
+    "tagList": [
+      {
+        "tagId": 12600073
+      }
+    ],
+    "tagType": "And",
+    "cardNum": 999,
+    "isRepeatable": false,
+    "targetType": "Everyone",
+    "buffId": 10433121,
+    "from": "Grave"
+  },
+  {
+    "id": 10433135,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/B/车/首张紫/筛选并抽牌",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433126,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433133,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433134,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433047,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433126,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433136,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/车/首张蓝/标记牌库",
+    "mod": "指定Tag卡牌添加buff",
+    "isInformalData": false,
+    "tagList": [
+      {
+        "tagId": 12600009
+      }
+    ],
+    "tagType": "And",
+    "cardNum": 999,
+    "isRepeatable": false,
+    "targetType": "Everyone",
+    "buffId": 10433121,
+    "from": "Deck"
+  },
+  {
+    "id": 10433137,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/车/首张蓝/标记弃牌区",
+    "mod": "指定Tag卡牌添加buff",
+    "isInformalData": false,
+    "tagList": [
+      {
+        "tagId": 12600009
+      }
+    ],
+    "tagType": "And",
+    "cardNum": 999,
+    "isRepeatable": false,
+    "targetType": "Everyone",
+    "buffId": 10433121,
+    "from": "Grave"
+  },
+  {
+    "id": 10433138,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/B/车/首张蓝/筛选并抽牌",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433126,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433136,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433137,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433049,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433126,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433139,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/车/首张绿/标记牌库",
+    "mod": "指定Tag卡牌添加buff",
+    "isInformalData": false,
+    "tagList": [
+      {
+        "tagId": 12600028
+      }
+    ],
+    "tagType": "And",
+    "cardNum": 999,
+    "isRepeatable": false,
+    "targetType": "Everyone",
+    "buffId": 10433121,
+    "from": "Deck"
+  },
+  {
+    "id": 10433140,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/车/首张绿/标记弃牌区",
+    "mod": "指定Tag卡牌添加buff",
+    "isInformalData": false,
+    "tagList": [
+      {
+        "tagId": 12600028
+      }
+    ],
+    "tagType": "And",
+    "cardNum": 999,
+    "isRepeatable": false,
+    "targetType": "Everyone",
+    "buffId": 10433121,
+    "from": "Grave"
+  },
+  {
+    "id": 10433141,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/B/车/首张绿/筛选并抽牌",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433126,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433139,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433140,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433051,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433126,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433142,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/车/首张黄/标记牌库",
+    "mod": "指定Tag卡牌添加buff",
+    "isInformalData": false,
+    "tagList": [
+      {
+        "tagId": 12600146
+      }
+    ],
+    "tagType": "And",
+    "cardNum": 999,
+    "isRepeatable": false,
+    "targetType": "Everyone",
+    "buffId": 10433121,
+    "from": "Deck"
+  },
+  {
+    "id": 10433143,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/车/首张黄/标记弃牌区",
+    "mod": "指定Tag卡牌添加buff",
+    "isInformalData": false,
+    "tagList": [
+      {
+        "tagId": 12600146
+      }
+    ],
+    "tagType": "And",
+    "cardNum": 999,
+    "isRepeatable": false,
+    "targetType": "Everyone",
+    "buffId": 10433121,
+    "from": "Grave"
+  },
+  {
+    "id": 10433144,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/B/车/首张黄/筛选并抽牌",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433126,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433142,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433143,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433053,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433126,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433145,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/车/首张红/标记牌库",
+    "mod": "指定Tag卡牌添加buff",
+    "isInformalData": false,
+    "tagList": [
+      {
+        "tagId": 12600145
+      }
+    ],
+    "tagType": "And",
+    "cardNum": 999,
+    "isRepeatable": false,
+    "targetType": "Everyone",
+    "buffId": 10433121,
+    "from": "Deck"
+  },
+  {
+    "id": 10433146,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/车/首张红/标记弃牌区",
+    "mod": "指定Tag卡牌添加buff",
+    "isInformalData": false,
+    "tagList": [
+      {
+        "tagId": 12600145
+      }
+    ],
+    "tagType": "And",
+    "cardNum": 999,
+    "isRepeatable": false,
+    "targetType": "Everyone",
+    "buffId": 10433121,
+    "from": "Grave"
+  },
+  {
+    "id": 10433147,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/B/车/首张红/筛选并抽牌",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433126,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433145,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433146,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433055,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433126,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433148,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/马/首张橙/标记牌库",
+    "mod": "指定Tag卡牌添加buff",
+    "isInformalData": false,
+    "tagList": [
+      {
+        "tagId": 12600145
+      },
+      {
+        "tagId": 12600146
+      },
+      {
+        "tagId": 12600028
+      },
+      {
+        "tagId": 12600009
+      },
+      {
+        "tagId": 12600073
+      },
+      {
+        "tagId": 12600037
+      }
+    ],
+    "tagType": "Or",
+    "cardNum": 999,
+    "isRepeatable": false,
+    "targetType": "Everyone",
+    "buffId": 10433121,
+    "from": "Deck"
+  },
+  {
+    "id": 10433149,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/马/首张橙/标记弃牌区",
+    "mod": "指定Tag卡牌添加buff",
+    "isInformalData": false,
+    "tagList": [
+      {
+        "tagId": 12600145
+      },
+      {
+        "tagId": 12600146
+      },
+      {
+        "tagId": 12600028
+      },
+      {
+        "tagId": 12600009
+      },
+      {
+        "tagId": 12600073
+      },
+      {
+        "tagId": 12600037
+      }
+    ],
+    "tagType": "Or",
+    "cardNum": 999,
+    "isRepeatable": false,
+    "targetType": "Everyone",
+    "buffId": 10433121,
+    "from": "Grave"
+  },
+  {
+    "id": 10433150,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/B/马/首张橙/筛选并抽牌",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433126,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433148,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433149,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433059,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433126,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433151,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/马/首张黑/标记牌库",
+    "mod": "指定Tag卡牌添加buff",
+    "isInformalData": false,
+    "tagList": [
+      {
+        "tagId": 12600145
+      },
+      {
+        "tagId": 12600146
+      },
+      {
+        "tagId": 12600028
+      },
+      {
+        "tagId": 12600009
+      },
+      {
+        "tagId": 12600073
+      },
+      {
+        "tagId": 12600111
+      }
+    ],
+    "tagType": "Or",
+    "cardNum": 999,
+    "isRepeatable": false,
+    "targetType": "Everyone",
+    "buffId": 10433121,
+    "from": "Deck"
+  },
+  {
+    "id": 10433152,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/马/首张黑/标记弃牌区",
+    "mod": "指定Tag卡牌添加buff",
+    "isInformalData": false,
+    "tagList": [
+      {
+        "tagId": 12600145
+      },
+      {
+        "tagId": 12600146
+      },
+      {
+        "tagId": 12600028
+      },
+      {
+        "tagId": 12600009
+      },
+      {
+        "tagId": 12600073
+      },
+      {
+        "tagId": 12600111
+      }
+    ],
+    "tagType": "Or",
+    "cardNum": 999,
+    "isRepeatable": false,
+    "targetType": "Everyone",
+    "buffId": 10433121,
+    "from": "Grave"
+  },
+  {
+    "id": 10433153,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/B/马/首张黑/筛选并抽牌",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433126,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433151,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433152,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433061,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433126,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433154,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/马/首张紫/标记牌库",
+    "mod": "指定Tag卡牌添加buff",
+    "isInformalData": false,
+    "tagList": [
+      {
+        "tagId": 12600145
+      },
+      {
+        "tagId": 12600146
+      },
+      {
+        "tagId": 12600028
+      },
+      {
+        "tagId": 12600009
+      },
+      {
+        "tagId": 12600037
+      },
+      {
+        "tagId": 12600111
+      }
+    ],
+    "tagType": "Or",
+    "cardNum": 999,
+    "isRepeatable": false,
+    "targetType": "Everyone",
+    "buffId": 10433121,
+    "from": "Deck"
+  },
+  {
+    "id": 10433155,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/马/首张紫/标记弃牌区",
+    "mod": "指定Tag卡牌添加buff",
+    "isInformalData": false,
+    "tagList": [
+      {
+        "tagId": 12600145
+      },
+      {
+        "tagId": 12600146
+      },
+      {
+        "tagId": 12600028
+      },
+      {
+        "tagId": 12600009
+      },
+      {
+        "tagId": 12600037
+      },
+      {
+        "tagId": 12600111
+      }
+    ],
+    "tagType": "Or",
+    "cardNum": 999,
+    "isRepeatable": false,
+    "targetType": "Everyone",
+    "buffId": 10433121,
+    "from": "Grave"
+  },
+  {
+    "id": 10433156,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/B/马/首张紫/筛选并抽牌",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433126,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433154,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433155,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433063,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433126,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433157,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/马/首张蓝/标记牌库",
+    "mod": "指定Tag卡牌添加buff",
+    "isInformalData": false,
+    "tagList": [
+      {
+        "tagId": 12600145
+      },
+      {
+        "tagId": 12600146
+      },
+      {
+        "tagId": 12600028
+      },
+      {
+        "tagId": 12600073
+      },
+      {
+        "tagId": 12600037
+      },
+      {
+        "tagId": 12600111
+      }
+    ],
+    "tagType": "Or",
+    "cardNum": 999,
+    "isRepeatable": false,
+    "targetType": "Everyone",
+    "buffId": 10433121,
+    "from": "Deck"
+  },
+  {
+    "id": 10433158,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/马/首张蓝/标记弃牌区",
+    "mod": "指定Tag卡牌添加buff",
+    "isInformalData": false,
+    "tagList": [
+      {
+        "tagId": 12600145
+      },
+      {
+        "tagId": 12600146
+      },
+      {
+        "tagId": 12600028
+      },
+      {
+        "tagId": 12600073
+      },
+      {
+        "tagId": 12600037
+      },
+      {
+        "tagId": 12600111
+      }
+    ],
+    "tagType": "Or",
+    "cardNum": 999,
+    "isRepeatable": false,
+    "targetType": "Everyone",
+    "buffId": 10433121,
+    "from": "Grave"
+  },
+  {
+    "id": 10433159,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/B/马/首张蓝/筛选并抽牌",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433126,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433157,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433158,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433065,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433126,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433160,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/马/首张绿/标记牌库",
+    "mod": "指定Tag卡牌添加buff",
+    "isInformalData": false,
+    "tagList": [
+      {
+        "tagId": 12600145
+      },
+      {
+        "tagId": 12600146
+      },
+      {
+        "tagId": 12600009
+      },
+      {
+        "tagId": 12600073
+      },
+      {
+        "tagId": 12600037
+      },
+      {
+        "tagId": 12600111
+      }
+    ],
+    "tagType": "Or",
+    "cardNum": 999,
+    "isRepeatable": false,
+    "targetType": "Everyone",
+    "buffId": 10433121,
+    "from": "Deck"
+  },
+  {
+    "id": 10433161,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/马/首张绿/标记弃牌区",
+    "mod": "指定Tag卡牌添加buff",
+    "isInformalData": false,
+    "tagList": [
+      {
+        "tagId": 12600145
+      },
+      {
+        "tagId": 12600146
+      },
+      {
+        "tagId": 12600009
+      },
+      {
+        "tagId": 12600073
+      },
+      {
+        "tagId": 12600037
+      },
+      {
+        "tagId": 12600111
+      }
+    ],
+    "tagType": "Or",
+    "cardNum": 999,
+    "isRepeatable": false,
+    "targetType": "Everyone",
+    "buffId": 10433121,
+    "from": "Grave"
+  },
+  {
+    "id": 10433162,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/B/马/首张绿/筛选并抽牌",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433126,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433160,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433161,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433067,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433126,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433163,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/马/首张黄/标记牌库",
+    "mod": "指定Tag卡牌添加buff",
+    "isInformalData": false,
+    "tagList": [
+      {
+        "tagId": 12600145
+      },
+      {
+        "tagId": 12600028
+      },
+      {
+        "tagId": 12600009
+      },
+      {
+        "tagId": 12600073
+      },
+      {
+        "tagId": 12600037
+      },
+      {
+        "tagId": 12600111
+      }
+    ],
+    "tagType": "Or",
+    "cardNum": 999,
+    "isRepeatable": false,
+    "targetType": "Everyone",
+    "buffId": 10433121,
+    "from": "Deck"
+  },
+  {
+    "id": 10433164,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/马/首张黄/标记弃牌区",
+    "mod": "指定Tag卡牌添加buff",
+    "isInformalData": false,
+    "tagList": [
+      {
+        "tagId": 12600145
+      },
+      {
+        "tagId": 12600028
+      },
+      {
+        "tagId": 12600009
+      },
+      {
+        "tagId": 12600073
+      },
+      {
+        "tagId": 12600037
+      },
+      {
+        "tagId": 12600111
+      }
+    ],
+    "tagType": "Or",
+    "cardNum": 999,
+    "isRepeatable": false,
+    "targetType": "Everyone",
+    "buffId": 10433121,
+    "from": "Grave"
+  },
+  {
+    "id": 10433165,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/B/马/首张黄/筛选并抽牌",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433126,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433163,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433164,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433069,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433126,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433166,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/马/首张红/标记牌库",
+    "mod": "指定Tag卡牌添加buff",
+    "isInformalData": false,
+    "tagList": [
+      {
+        "tagId": 12600146
+      },
+      {
+        "tagId": 12600028
+      },
+      {
+        "tagId": 12600009
+      },
+      {
+        "tagId": 12600073
+      },
+      {
+        "tagId": 12600037
+      },
+      {
+        "tagId": 12600111
+      }
+    ],
+    "tagType": "Or",
+    "cardNum": 999,
+    "isRepeatable": false,
+    "targetType": "Everyone",
+    "buffId": 10433121,
+    "from": "Deck"
+  },
+  {
+    "id": 10433167,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/B/马/首张红/标记弃牌区",
+    "mod": "指定Tag卡牌添加buff",
+    "isInformalData": false,
+    "tagList": [
+      {
+        "tagId": 12600146
+      },
+      {
+        "tagId": 12600028
+      },
+      {
+        "tagId": 12600009
+      },
+      {
+        "tagId": 12600073
+      },
+      {
+        "tagId": 12600037
+      },
+      {
+        "tagId": 12600111
+      }
+    ],
+    "tagType": "Or",
+    "cardNum": 999,
+    "isRepeatable": false,
+    "targetType": "Everyone",
+    "buffId": 10433121,
+    "from": "Grave"
+  },
+  {
+    "id": 10433168,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/B/马/首张红/筛选并抽牌",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433126,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433166,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433167,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433071,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433126,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433169,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/共振5/湖栖神/幸运提高5个百分点",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": false,
+    "durationFrame": 31,
+    "overlayType": "NotChange",
+    "overlayTimeType": "Reset",
+    "level": 1,
+    "levelMax": 1,
+    "attributeChangeList": [
+      {
+        "attributeType": "Luck",
+        "numberType": "Number",
+        "value_SN": 500,
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": 10433170,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/共振5/湖栖神/检索我方全体添加幸运",
+    "mod": "检索单位添加buff",
+    "isInformalData": false,
+    "isForceSearch": true,
+    "targetType": "Ally",
+    "radius_SN": 2400000,
+    "halfWidth_SN": 2400000,
+    "targetCount": 99,
+    "condition": "All",
+    "buffId": 10433169
+  },
+  {
+    "id": 10433171,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/共振5/湖栖神/在场刷新幸运",
+    "mod": "周期效果",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1,
+    "firstFrame": 1,
+    "intervalFrame": 30,
+    "dotEffectList": [
+      {
+        "buffId": 10433170,
+        "targetType": "Target"
+      }
+    ]
+  },
+  {
+    "id": 10433172,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/共振5/湖栖神/出生附加",
+    "mod": "指定出生召唤物附加buff",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1,
+    "summonId": 10001596,
+    "buffId": 10433171
+  },
+  {
+    "id": 10433173,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/觉醒5/成功后10秒冷却",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": false,
+    "durationFrame": 600,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1
+  },
+  {
+    "id": 10433174,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/觉醒5/检查梅贝尔冷却",
+    "mod": "判断层级",
+    "isInformalData": false,
+    "judgeBuffId": 10433173,
+    "judgeType": "Greater",
+    "judgeLevel": 0
+  },
+  {
+    "id": 10433175,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/觉醒5/33%影牌概率",
+    "mod": "判断概率",
+    "isInformalData": false,
+    "judgeRate_SN": 3300,
+    "luckType": "AddLuck"
+  },
+  {
+    "id": 10433176,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/觉醒5/检查出牌者同队",
+    "mod": "判断阵营",
+    "isInformalData": false,
+    "teamType": "Ally"
+  },
+  {
+    "id": 10433177,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/觉醒5/队友同队及冷却检查",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433176,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433174,
+        "targetType": "Owner"
+      },
+      {
+        "buffId": 10432912,
+        "targetType": "Owner"
+      },
+      {},
+      {
+        "buffId": 10433175,
+        "targetType": "Owner"
+      },
+      {
+        "buffId": 10433173,
+        "targetType": "Owner"
+      },
+      {
+        "buffId": 10400711,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433178,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/觉醒5/检查实际出牌乘员",
+    "mod": "卡牌拥有者添加buff",
+    "isInformalData": false,
+    "buffId": 10433177
+  },
+  {
+    "id": 10433179,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/觉醒5/仅队友用牌",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10432936,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432912,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10433178,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433180,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/觉醒5/队友技能牌监听",
+    "mod": "卡牌触发-使用卡牌",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1,
+    "cooldownFrame": 0,
+    "isIgnoreDeadCard": true,
+    "isNotUseCardActionData": true,
+    "isRefreshSnapshot": true,
+    "buffId": 10433179
+  },
+  {
+    "id": 10433181,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/觉醒5/夜空的神秘入口",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433034,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433180,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10413611,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/普攻1",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "battleTagIdList": [],
+    "typeTagList": [],
+    "baseEffect": "OtherEffect",
+    "isNotChangePos": false,
+    "treeRoot": [
+      {
+        "buffId": 10413650,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10413678,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ],
+    "sound": -1
+  },
+  {
+    "id": 10413650,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/普攻1伤害",
+    "mod": "伤害",
+    "isInformalData": false,
+    "battleTagIdList": [],
+    "typeTagList": [
+      {
+        "tagId": 12601827
+      },
+      {
+        "tagId": 12602180
+      }
+    ],
+    "baseEffect": "OtherEffect",
+    "isNotChangePos": false,
+    "type": "Umbra",
+    "isNotShowDamage": false,
+    "isNotRecord": false,
+    "banCrit": false,
+    "isMustCrit": false,
+    "isNoAdditionalAttack": false,
+    "isNormalAttack": true,
+    "isSkillAttack": false,
+    "source": "Atk",
+    "customDataTag": "",
+    "skillSelect": "Default",
+    "skillRateFactorSN": 20000,
+    "skillRateTag": "",
+    "isStraightDamage": false,
+    "isIgnoreDefence": false,
+    "skillMultTag": false,
+    "isLeaderSource": false,
+    "shakeXPerFrame": 0.0,
+    "shakeDuration": 0,
+    "setCustomValue": "",
+    "isHitSpakle": false,
+    "critAddBuff": -1,
+    "sound": -1,
+    "isSkillLua": false
+  },
+  {
+    "id": 10413678,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/普攻1受击特效",
+    "mod": "特效",
+    "isInformalData": false,
+    "battleTagIdList": [],
+    "typeTagList": [],
+    "baseEffect": "OtherEffect",
+    "isNotChangePos": false,
+    "effectPointType": "GetHit",
+    "effectId": 11102733,
+    "offsetX": 0.0,
+    "offsetY": 0.0,
+    "isUseSnapshotDirection": false,
+    "sound": -1
+  },
+  {
+    "id": 10413712,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/A-1/召唤bot01",
+    "mod": "召唤物",
+    "isInformalData": false,
+    "battleTagIdList": [],
+    "typeTagList": [],
+    "baseEffect": "OtherEffect",
+    "isNotChangePos": false,
+    "sound": -1,
+    "summonID": 10001595,
+    "propertyList": [
+      {
+        "customDataTag": "",
+        "numType": "Number",
+        "propertyType": "HpMax",
+        "skillRateFactorSN": 30000,
+        "skillRateTag": "",
+        "sourcesProperty": "HpMax"
+      },
+      {
+        "customDataTag": "",
+        "numType": "Number",
+        "propertyType": "Atk",
+        "skillRateFactorSN": 10000,
+        "skillRateTag": "",
+        "sourcesProperty": "Atk"
+      },
+      {
+        "customDataTag": "",
+        "numType": "Number",
+        "propertyType": "Accelerate",
+        "skillRateFactorSN": 10000,
+        "skillRateTag": "",
+        "sourcesProperty": "Accelerate"
+      },
+      {
+        "customDataTag": "",
+        "numType": "Number",
+        "propertyType": "CurrentHp",
+        "skillRateFactorSN": 30000,
+        "skillRateTag": "",
+        "sourcesProperty": "HpMax"
+      }
+    ],
+    "offsetZ_SN": 20000,
+    "offsetX_SN": -20000,
+    "waveOffsetX_SN": 80000
+  },
+  {
+    "id": 10413737,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/A-2/召唤bot02",
+    "mod": "召唤物",
+    "isInformalData": false,
+    "battleTagIdList": [],
+    "typeTagList": [],
+    "baseEffect": "OtherEffect",
+    "isNotChangePos": false,
+    "sound": -1,
+    "summonID": 10001596,
+    "propertyList": [
+      {
+        "customDataTag": "",
+        "numType": "Number",
+        "propertyType": "HpMax",
+        "skillRateFactorSN": 30000,
+        "skillRateTag": "",
+        "sourcesProperty": "HpMax"
+      },
+      {
+        "customDataTag": "",
+        "numType": "Number",
+        "propertyType": "Atk",
+        "skillRateFactorSN": 10000,
+        "skillRateTag": "",
+        "sourcesProperty": "Atk"
+      },
+      {
+        "customDataTag": "",
+        "numType": "Number",
+        "propertyType": "Accelerate",
+        "skillRateFactorSN": 10000,
+        "skillRateTag": "",
+        "sourcesProperty": "Accelerate"
+      },
+      {
+        "customDataTag": "",
+        "numType": "Number",
+        "propertyType": "CurrentHp",
+        "skillRateFactorSN": 30000,
+        "skillRateTag": "",
+        "sourcesProperty": "HpMax"
+      }
+    ],
+    "offsetZ_SN": 60000,
+    "offsetX_SN": 20000,
+    "waveOffsetX_SN": 40000
+  },
+  {
+    "id": 10413787,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/A-3/召唤bot03",
+    "mod": "召唤物",
+    "isInformalData": false,
+    "battleTagIdList": [],
+    "typeTagList": [],
+    "baseEffect": "OtherEffect",
+    "isNotChangePos": false,
+    "sound": -1,
+    "summonID": 10001597,
+    "propertyList": [
+      {
+        "customDataTag": "",
+        "numType": "Number",
+        "propertyType": "HpMax",
+        "skillRateFactorSN": 30000,
+        "skillRateTag": "",
+        "sourcesProperty": "HpMax"
+      },
+      {
+        "customDataTag": "",
+        "numType": "Number",
+        "propertyType": "Atk",
+        "skillRateFactorSN": 10000,
+        "skillRateTag": "",
+        "sourcesProperty": "Atk"
+      },
+      {
+        "customDataTag": "",
+        "numType": "Number",
+        "propertyType": "Accelerate",
+        "skillRateFactorSN": 10000,
+        "skillRateTag": "",
+        "sourcesProperty": "Accelerate"
+      },
+      {
+        "customDataTag": "",
+        "numType": "Number",
+        "propertyType": "CurrentHp",
+        "skillRateFactorSN": 30000,
+        "skillRateTag": "",
+        "sourcesProperty": "HpMax"
+      }
+    ],
+    "offsetZ_SN": 40000,
+    "offsetX_SN": -40000,
+    "waveOffsetX_SN": 120000
+  },
+  {
+    "id": 10413862,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/A-0/选择印卡",
+    "mod": "选择印卡",
+    "isInformalData": false,
+    "battleTagIdList": [],
+    "typeTagList": [],
+    "baseEffect": "OtherEffect",
+    "isNotChangePos": false,
+    "sound": -1,
+    "skillList": [
+      {
+        "skillId": 12305278,
+        "num": -1
+      },
+      {
+        "skillId": 12305279,
+        "num": -1
+      },
+      {
+        "skillId": 12305280,
+        "num": -1
+      }
+    ],
+    "isOverHandCard": true
+  },
+  {
+    "id": 10433182,
+    "idCN": "BUFF/00我方/05五星/菲妮娅·烁梦/共振5/小队添加首张抽牌的自动打出",
+    "mod": "小队添加buff",
+    "isInformalData": false,
+    "battleTagIdList": [],
+    "typeTagList": [],
+    "baseEffect": "OtherEffect",
+    "isNotChangePos": false,
+    "buffId": 10433183,
+    "sound": -1
+  },
+  {
+    "id": 10433183,
+    "idCN": "BUFF/00我方/05五星/菲妮娅·烁梦/共振5/入手后打出首张抽牌",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "battleTagIdList": [],
+    "typeTagList": [],
+    "baseEffect": "OtherEffect",
+    "isNotChangePos": false,
+    "isBindAction": false,
+    "isDispelFightEnd": false,
+    "isNotRecordDamageAsCard": false,
+    "iconUrl": "",
+    "cantBeDispelled": false,
+    "bForever": false,
+    "durationFrame": 0,
+    "recycleDelayFrame": 0,
+    "sourceBase": "FixedValue",
+    "customDataTagBase": "",
+    "buffTypeFO": 13000028,
+    "overlayType": "UseNew",
+    "sourceList": [],
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelTag": "",
+    "levelMax": 1,
+    "levelMaxTag": "",
+    "maxLevelBuffId": -1,
+    "isSameAttribute": false,
+    "attributeChangeList": [],
+    "baseValue_SN": 10000,
+    "baseRateTag": "",
+    "timeUpEffectList": [
+      {
+        "buffId": 10433184,
+        "targetType": "Target"
+      }
+    ],
+    "dispelEffectList": [],
+    "appearEffectList": [],
+    "buffEffectByLevel": [],
+    "disappearEffectList": [],
+    "bDamageWithLevel": false,
+    "bShowLevel": false,
+    "showLevelInfoId": -1,
+    "sound": -1
+  },
+  {
+    "id": 10433184,
+    "idCN": "BUFF/00我方/05五星/菲妮娅·烁梦/共振5/自动使用选中的手牌",
+    "mod": "自动使用卡牌",
+    "isInformalData": false,
+    "battleTagIdList": [],
+    "typeTagList": [],
+    "baseEffect": "OtherEffect",
+    "isNotChangePos": false,
+    "isContainDeck": false,
+    "isContainHand": true,
+    "useTimes": 1,
+    "sound": -1,
+    "autoUseCardMatchMode": "ExactInstance",
+    "autoUseCardTargetMode": "CardAI",
+    "autoUseCardCoordinatesByTargetSource": true
+  },
+  {
+    "id": 10433185,
+    "idCN": "BUFF/00我方/05五星/时萝/S/对入手的无人机执行自动打出",
+    "mod": "卡牌添加buff",
+    "baseEffect": "OtherEffect",
+    "buffId": 10425053
+  },
+  {
+    "id": 10433186,
+    "idCN": "BUFF/00我方/05五星/时萝/S/移除无人机复制监听并清理标记",
+    "mod": "驱散对应buff",
+    "isInformalData": false,
+    "battleTagIdList": [],
+    "typeTagList": [],
+    "baseEffect": "OtherEffect",
+    "isNotChangePos": false,
+    "targetBuffId": 10425060,
+    "dispelTime": 1,
+    "isTriggerDispelEffect": true,
+    "sound": -1
+  },
+  {
+    "id": 10433187,
+    "idCN": "BUFF/00我方/05五星/时萝/S/在实际使用的牌上触发复制标记",
+    "mod": "卡牌添加buff",
+    "baseEffect": "OtherEffect",
+    "buffId": 10433189
+  },
+  {
+    "id": 10433188,
+    "idCN": "BUFF/00我方/05五星/时萝/S/选中无人机的一次性复制标记",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "battleTagIdList": [],
+    "typeTagList": [],
+    "baseEffect": "OtherEffect",
+    "isNotChangePos": false,
+    "isBindAction": false,
+    "isDispelFightEnd": false,
+    "isNotRecordDamageAsCard": false,
+    "iconUrl": "",
+    "cantBeDispelled": true,
+    "bForever": false,
+    "durationFrame": 1,
+    "recycleDelayFrame": 0,
+    "sourceBase": "FixedValue",
+    "customDataTagBase": "",
+    "buffTypeFO": -1,
+    "overlayType": "UseNew",
+    "sourceList": [],
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelTag": "",
+    "levelMax": 1,
+    "levelMaxTag": "",
+    "maxLevelBuffId": -1,
+    "isSameAttribute": false,
+    "attributeChangeList": [],
+    "baseValue_SN": 10000,
+    "baseRateTag": "",
+    "timeUpEffectList": [],
+    "dispelEffectList": [
+      {
+        "buffId": 10425051,
+        "targetType": "Target"
+      }
+    ],
+    "appearEffectList": [],
+    "buffEffectByLevel": [],
+    "disappearEffectList": [],
+    "bDamageWithLevel": false,
+    "bShowLevel": false,
+    "showLevelInfoId": -1,
+    "sound": -1
+  },
+  {
+    "id": 10433189,
+    "idCN": "BUFF/00我方/05五星/时萝/S/消耗标记并复制无人机",
+    "mod": "驱散对应buff",
+    "isInformalData": false,
+    "battleTagIdList": [],
+    "typeTagList": [],
+    "baseEffect": "OtherEffect",
+    "isNotChangePos": false,
+    "targetBuffId": 10433188,
+    "dispelTime": 1,
+    "isTriggerDispelEffect": true,
+    "sound": -1
+  },
+  {
+    "id": 10433190,
+    "idCN": "BUFF/00我方/05五星/时萝/S/取消未使用的无人机复制标记",
+    "mod": "驱散对应buff",
+    "isInformalData": false,
+    "battleTagIdList": [],
+    "typeTagList": [],
+    "baseEffect": "OtherEffect",
+    "isNotChangePos": false,
+    "targetBuffId": 10433188,
+    "dispelTime": 1,
+    "isTriggerDispelEffect": false,
+    "sound": -1
+  },
+  {
+    "id": 10433191,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/指令队列/等待次数及调度",
+    "mod": "周期效果",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 2147483646,
+    "firstFrame": 1,
+    "intervalFrame": 6,
+    "dotEffectList": [
+      {
+        "buffId": 10433212,
+        "targetType": "Target"
+      }
+    ]
+  },
+  {
+    "id": 10433192,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/指令队列/记录本次排位",
+    "mod": "记录数据-获取指定Buff层数",
+    "isInformalData": false,
+    "tag": "MabelFamiliarQueuePosition",
+    "targetType": "Target",
+    "buffId": 10433191
+  },
+  {
+    "id": 10433193,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/指令队列/转出一次等待",
+    "mod": "驱散对应buff",
+    "isInformalData": false,
+    "targetBuffId": 10433191,
+    "dispelTime": 1,
+    "isTriggerDispelEffect": false
+  },
+  {
+    "id": 10433194,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/指令队列/A指令待效果帧确认",
+    "mod": "周期效果",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1,
+    "firstFrame": 1,
+    "intervalFrame": 6,
+    "dotEffectList": [
+      {
+        "buffId": 10432925,
+        "targetType": "Target"
+      }
+    ]
+  },
+  {
+    "id": 10433195,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/指令队列/A指令未占用",
+    "mod": "判断层级",
+    "isInformalData": false,
+    "judgeBuffId": 10433194,
+    "judgeType": "Equal",
+    "judgeLevel": 0
+  },
+  {
+    "id": 10433196,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/指令队列/A指令排位",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 2147483646,
+    "levelTag": "MabelFamiliarQueuePosition",
+    "buffTypeFO": 13000028,
+    "dispelEffectList": [
+      {
+        "buffId": 10433194,
+        "targetType": "Target"
+      }
+    ]
+  },
+  {
+    "id": 10433197,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/指令队列/A等待排位前移",
+    "mod": "驱散对应buff",
+    "isInformalData": false,
+    "targetBuffId": 10433196,
+    "dispelTime": 1,
+    "isTriggerDispelEffect": true
+  },
+  {
+    "id": 10433198,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/指令队列/A效果帧确认",
+    "mod": "驱散对应buff",
+    "isInformalData": false,
+    "targetBuffId": 10433194,
+    "dispelTime": 1,
+    "isTriggerDispelEffect": false
+  },
+  {
+    "id": 10433199,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/使魔/指令队列/A指令入队",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433191,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433192,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433196,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433200,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/指令队列/S指令待效果帧确认",
+    "mod": "周期效果",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 1,
+    "firstFrame": 1,
+    "intervalFrame": 6,
+    "dotEffectList": [
+      {
+        "buffId": 10432926,
+        "targetType": "Target"
+      }
+    ]
+  },
+  {
+    "id": 10433201,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/指令队列/S指令未占用",
+    "mod": "判断层级",
+    "isInformalData": false,
+    "judgeBuffId": 10433200,
+    "judgeType": "Equal",
+    "judgeLevel": 0
+  },
+  {
+    "id": 10433202,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/指令队列/S指令排位",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "level": 1,
+    "levelMax": 2147483646,
+    "levelTag": "MabelFamiliarQueuePosition",
+    "buffTypeFO": 13000028,
+    "dispelEffectList": [
+      {
+        "buffId": 10433200,
+        "targetType": "Target"
+      }
+    ]
+  },
+  {
+    "id": 10433203,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/指令队列/S等待排位前移",
+    "mod": "驱散对应buff",
+    "isInformalData": false,
+    "targetBuffId": 10433202,
+    "dispelTime": 1,
+    "isTriggerDispelEffect": true
+  },
+  {
+    "id": 10433204,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/指令队列/S效果帧确认",
+    "mod": "驱散对应buff",
+    "isInformalData": false,
+    "targetBuffId": 10433200,
+    "dispelTime": 1,
+    "isTriggerDispelEffect": false
+  },
+  {
+    "id": 10433205,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/使魔/指令队列/S指令入队",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433191,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433192,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433202,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433206,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/指令队列/睡眠之神A动作中",
+    "mod": "判断当前动作",
+    "isInformalData": false,
+    "actionId": 10105480
+  },
+  {
+    "id": 10433207,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/指令队列/睡眠之神S动作中",
+    "mod": "判断当前动作",
+    "isInformalData": false,
+    "actionId": 10105481
+  },
+  {
+    "id": 10433208,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/指令队列/湖栖神A动作中",
+    "mod": "判断当前动作",
+    "isInformalData": false,
+    "actionId": 10105492
+  },
+  {
+    "id": 10433209,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/指令队列/湖栖神S动作中",
+    "mod": "判断当前动作",
+    "isInformalData": false,
+    "actionId": 10105493
+  },
+  {
+    "id": 10433210,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/指令队列/黑山羊A动作中",
+    "mod": "判断当前动作",
+    "isInformalData": false,
+    "actionId": 10105486
+  },
+  {
+    "id": 10433211,
+    "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/指令队列/黑山羊S动作中",
+    "mod": "判断当前动作",
+    "isInformalData": false,
+    "actionId": 10105487
+  },
+  {
+    "id": 10433212,
+    "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/使魔/指令队列/等待队首调度",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433195,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433201,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433206,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432912,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10433207,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432912,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10433208,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432912,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10433209,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432912,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10433210,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432912,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10433211,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10432912,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10433193,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433197,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433203,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
       {}
     ]
   }
