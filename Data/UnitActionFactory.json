@@ -240800,49 +240800,8 @@
     "backShakeFrame": -1
   },
   {
-    "id": 10105512,
-    "idCN": "我方/05五星/联动BS/梅贝尔/bot03-黑山羊/普攻1",
-    "mod": "基础动作",
-    "isInformalData": false,
-    "isCharge": false,
-    "isSkill": false,
-    "actionLevel": "NormalAttack",
-    "isUseTargetFilter": false,
-    "isIgnoreInvisibleEnemy": true,
-    "targetType": "Enemy",
-    "targetTagList": [],
-    "tagType": "And",
-    "halfWidth_SN": 0,
-    "attributeType": "HpMax",
-    "condition": "All",
-    "numberType": "Number",
-    "number_SN": 0,
-    "buffTypeFO": -1,
-    "buffFO": -1,
-    "buffJudgeType": "Greater",
-    "buffLevel": 0,
-    "filterStance": "DeafaultStance",
-    "filterPosition": "DefaultPos",
-    "isAimSelf": false,
-    "targetCount": 0,
-    "distance_SN": 0,
-    "radius_SN": 0,
-    "isCustomRadius": false,
-    "radiusTag": "",
-    "damageHitBuffList": [],
-    "healHitBuffList": [],
-    "cdFrame": 76,
-    "isUseBigNumber": false,
-    "stateIdList": [
-      {
-        "stateId": 10206012
-      }
-    ],
-    "backShakeFrame": -1
-  },
-  {
     "id": 10105531,
-    "idCN": "我方/05五星/联动BS/梅贝尔/bot03-黑山羊/普攻1_10105531",
+    "idCN": "我方/05五星/联动BS/梅贝尔/bot03-黑山羊/普攻1",
     "mod": "基础动作",
     "isInformalData": false,
     "isCharge": false,
@@ -240877,6 +240836,51 @@
     "stateIdList": [
       {
         "stateId": 10206030
+      }
+    ],
+    "backShakeFrame": -1
+  },
+  {
+    "id": 10105532,
+    "idCN": "敌方/深渊/61期/莱格爆爆/倒计时红灯站立",
+    "mod": "基础动作",
+    "isInformalData": false,
+    "isCharge": false,
+    "isSkill": false,
+    "actionLevel": "Stand",
+    "isUseTargetFilter": false,
+    "isIgnoreInvisibleEnemy": true,
+    "targetType": "Enemy",
+    "targetTagList": [],
+    "tagType": "And",
+    "halfWidth_SN": 0,
+    "attributeType": "HpMax",
+    "condition": "Max",
+    "numberType": "Number",
+    "number_SN": 0,
+    "buffTypeFO": -1,
+    "buffFO": -1,
+    "buffJudgeType": "Greater",
+    "buffLevel": 0,
+    "filterStance": "DeafaultStance",
+    "filterPosition": "DefaultPos",
+    "isAimSelf": false,
+    "targetCount": 0,
+    "distance_SN": 0,
+    "radius_SN": 0,
+    "isCustomRadius": false,
+    "radiusTag": "",
+    "damageHitBuffList": [],
+    "healHitBuffList": [],
+    "cdFrame": 17,
+    "isUseBigNumber": false,
+    "stateIdList": [
+      {
+        "bPlayTimes": false,
+        "customDataTag": "",
+        "stateId": 10206031,
+        "timesRate_SN": 10000,
+        "timesSource": "CurrentHp"
       }
     ],
     "backShakeFrame": -1
