@@ -282767,6 +282767,11 @@
         "soundId": 30008228,
         "triggerFrame": 1,
         "triggerTime_SN": 0
+      },
+      {
+        "soundId": 30008438,
+        "triggerFrame": 30,
+        "triggerTime_SN": 5000
       }
     ],
     "isYChange": false,
@@ -283148,6 +283153,11 @@
         "soundId": 30008436,
         "triggerFrame": 1,
         "triggerTime_SN": 0
+      },
+      {
+        "soundId": 30008443,
+        "triggerFrame": 1,
+        "triggerTime_SN": 0
       }
     ],
     "isYChange": false,
@@ -283193,7 +283203,7 @@
   },
   {
     "id": 10205962,
-    "idCN": "敌方/深渊/60期/上半/深眠者·沉溺/增援入场跑动",
+    "idCN": "敌方/深渊/BS联动/1期/上半/深眠者·沉溺/增援入场跑动",
     "mod": "基础状态",
     "isInformalData": false,
     "actionLevel": "Move",
@@ -283217,7 +283227,7 @@
   },
   {
     "id": 10205963,
-    "idCN": "敌方/深渊/60期/下半/祸链囚徒/出场结束后召唤增援",
+    "idCN": "敌方/深渊/BS联动/1期/下半/祸链囚徒/出场结束后召唤增援",
     "mod": "基础状态",
     "isInformalData": false,
     "actionLevel": "System",
@@ -284070,20 +284080,33 @@
     "sortingOrder": 0
   },
   {
-    "id": 10205995,
-    "idCN": "敌方/23联动BS/地狱王子/入场",
+    "id": 10206036,
+    "idCN": "敌方/23联动BS/地狱王子/普攻",
     "mod": "基础状态",
     "isInformalData": false,
-    "actionLevel": "NormalSkill",
+    "actionLevel": "NormalAttack",
     "viewId": 11000870,
-    "aniName": "show",
+    "aniName": "attack_01",
     "isLoop": false,
-    "aniTime_SN": 11666,
-    "totalFrame": 70,
+    "aniTime_SN": 10000,
+    "totalFrame": 60,
     "customFrameTag": "",
     "frameChanged": false,
     "scaleRateSN": 10000,
-    "frameEventList": [],
+    "frameEventList": [
+      {
+        "triggerTime_SN": 5000,
+        "triggerFrame": 30,
+        "frameEventId": 10503916,
+        "x_SN": 0,
+        "y_SN": 0,
+        "wHalf_SN": 0,
+        "hHalf_SN": 0,
+        "timesSource": "FixedValue",
+        "customDataTag": "",
+        "excuteTimes": 10000
+      }
+    ],
     "effectList": [],
     "soundList": [],
     "isYChange": false,
@@ -284118,7 +284141,13 @@
         "offsetY": 0.0
       }
     ],
-    "soundList": [],
+    "soundList": [
+      {
+        "soundId": 30008448,
+        "triggerFrame": 1,
+        "triggerTime_SN": 0
+      }
+    ],
     "isYChange": false,
     "offsetYList": [],
     "speed_SN": 0,
@@ -284284,7 +284313,13 @@
         "offsetY": 0.0
       }
     ],
-    "soundList": [],
+    "soundList": [
+      {
+        "soundId": 30008444,
+        "triggerFrame": 1,
+        "triggerTime_SN": 0
+      }
+    ],
     "isYChange": false,
     "offsetYList": [],
     "speed_SN": 0,
@@ -284417,7 +284452,13 @@
         "offsetY": 0.0
       }
     ],
-    "soundList": [],
+    "soundList": [
+      {
+        "soundId": 30008452,
+        "triggerFrame": 1,
+        "triggerTime_SN": 0
+      }
+    ],
     "isYChange": false,
     "offsetYList": [],
     "speed_SN": 0,
@@ -284456,7 +284497,13 @@
         "offsetY": 0.0
       }
     ],
-    "soundList": [],
+    "soundList": [
+      {
+        "soundId": 30008445,
+        "triggerFrame": 20,
+        "triggerTime_SN": 3333
+      }
+    ],
     "isYChange": false,
     "offsetYList": [],
     "speed_SN": 0,
@@ -284507,7 +284554,13 @@
         "triggerTime_SN": 5000
       }
     ],
-    "soundList": [],
+    "soundList": [
+      {
+        "soundId": 30008446,
+        "triggerFrame": 25,
+        "triggerTime_SN": 4167
+      }
+    ],
     "isYChange": false,
     "offsetYList": [],
     "speed_SN": 0,
@@ -284560,7 +284613,13 @@
         "triggerTime_SN": 6667
       }
     ],
-    "soundList": [],
+    "soundList": [
+      {
+        "soundId": 30008447,
+        "triggerFrame": 30,
+        "triggerTime_SN": 5000
+      }
+    ],
     "isYChange": false,
     "offsetYList": [],
     "speed_SN": 0,
@@ -284591,7 +284650,13 @@
       }
     ],
     "effectList": [],
-    "soundList": [],
+    "soundList": [
+      {
+        "soundId": 30008450,
+        "triggerFrame": 10,
+        "triggerTime_SN": 1667
+      }
+    ],
     "isYChange": false,
     "offsetYList": [],
     "speed_SN": 0,
@@ -284637,7 +284702,13 @@
         "triggerTime_SN": 1667
       }
     ],
-    "soundList": [],
+    "soundList": [
+      {
+        "soundId": 30008451,
+        "triggerFrame": 10,
+        "triggerTime_SN": 1667
+      }
+    ],
     "isYChange": false,
     "offsetYList": [],
     "speed_SN": 0,
@@ -284688,7 +284759,13 @@
         "triggerTime_SN": 3333
       }
     ],
-    "soundList": [],
+    "soundList": [
+      {
+        "soundId": 30008455,
+        "triggerFrame": 20,
+        "triggerTime_SN": 3333
+      }
+    ],
     "isYChange": false,
     "offsetYList": [],
     "speed_SN": 0,
@@ -284698,16 +284775,16 @@
     "sortingOrder": 0
   },
   {
-    "id": 10206015,
-    "idCN": "敌方/23联动BS/地狱王子/技能1",
+    "id": 10206028,
+    "idCN": "敌方/23联动BS/地狱王子/card-07-飞刀投掷",
     "mod": "基础状态",
     "isInformalData": false,
     "actionLevel": "NormalSkill",
     "viewId": 11000870,
     "aniName": "skill_01",
     "isLoop": false,
-    "aniTime_SN": 11666,
-    "totalFrame": 70,
+    "aniTime_SN": 16666,
+    "totalFrame": 100,
     "customFrameTag": "",
     "frameChanged": false,
     "scaleRateSN": 10000,
@@ -284728,16 +284805,16 @@
     "sortingOrder": 0
   },
   {
-    "id": 10206022,
-    "idCN": "敌方/23联动BS/地狱王子/被动1-切削腿脚",
+    "id": 10206025,
+    "idCN": "敌方/23联动BS/地狱王子/card-04-泼洒硫酸",
     "mod": "基础状态",
     "isInformalData": false,
     "actionLevel": "NormalSkill",
     "viewId": 11000870,
     "aniName": "skill_01",
     "isLoop": false,
-    "aniTime_SN": 11666,
-    "totalFrame": 70,
+    "aniTime_SN": 16666,
+    "totalFrame": 100,
     "customFrameTag": "",
     "frameChanged": false,
     "scaleRateSN": 10000,
@@ -284758,23 +284835,23 @@
     "sortingOrder": 0
   },
   {
-    "id": 10206017,
-    "idCN": "敌方/23联动BS/地狱王子/技能3",
+    "id": 10206027,
+    "idCN": "敌方/23联动BS/地狱王子/card-06-恐怖的手术",
     "mod": "基础状态",
     "isInformalData": false,
-    "actionLevel": "SpecialSkill",
+    "actionLevel": "NormalSkill",
     "viewId": 11000870,
-    "aniName": "skill_03",
+    "aniName": "skill_01",
     "isLoop": false,
-    "aniTime_SN": 43666,
-    "totalFrame": 262,
+    "aniTime_SN": 16666,
+    "totalFrame": 100,
     "customFrameTag": "",
     "frameChanged": false,
     "scaleRateSN": 10000,
     "frameEventList": [],
     "effectList": [
       {
-        "effectId": 11104902,
+        "effectId": 11100002,
         "offsetY": 3.0
       }
     ],
@@ -284818,16 +284895,16 @@
     "sortingOrder": 0
   },
   {
-    "id": 10206023,
-    "idCN": "敌方/23联动BS/地狱王子/被动1-枪火击溃",
+    "id": 10206024,
+    "idCN": "敌方/23联动BS/地狱王子/card-03-地狱之炎",
     "mod": "基础状态",
     "isInformalData": false,
     "actionLevel": "NormalSkill",
     "viewId": 11000870,
     "aniName": "skill_01",
     "isLoop": false,
-    "aniTime_SN": 11666,
-    "totalFrame": 70,
+    "aniTime_SN": 16666,
+    "totalFrame": 100,
     "customFrameTag": "",
     "frameChanged": false,
     "scaleRateSN": 10000,
@@ -284973,16 +285050,16 @@
     "sortingOrder": 0
   },
   {
-    "id": 10206025,
-    "idCN": "敌方/23联动BS/地狱王子/被动1-泼洒硫酸",
+    "id": 10206022,
+    "idCN": "敌方/23联动BS/地狱王子/card-01-切削腿脚",
     "mod": "基础状态",
     "isInformalData": false,
     "actionLevel": "NormalSkill",
     "viewId": 11000870,
     "aniName": "skill_01",
     "isLoop": false,
-    "aniTime_SN": 11666,
-    "totalFrame": 70,
+    "aniTime_SN": 16666,
+    "totalFrame": 100,
     "customFrameTag": "",
     "frameChanged": false,
     "scaleRateSN": 10000,
@@ -285064,7 +285141,18 @@
         "offsetY": 0.0
       }
     ],
-    "soundList": [],
+    "soundList": [
+      {
+        "soundId": 30008231,
+        "triggerFrame": 21,
+        "triggerTime_SN": 3500
+      },
+      {
+        "soundId": 30008437,
+        "triggerFrame": 32,
+        "triggerTime_SN": 5333
+      }
+    ],
     "isYChange": false,
     "offsetYList": [],
     "speed_SN": 0,
@@ -285090,8 +285178,8 @@
     "frameEventList": [
       {
         "frameEventId": 10503912,
-        "triggerFrame": 20,
-        "triggerTime_SN": 3333
+        "triggerFrame": 30,
+        "triggerTime_SN": 5000
       }
     ],
     "effectList": [
@@ -285115,6 +285203,11 @@
         "soundId": 30008228,
         "triggerFrame": 1,
         "triggerTime_SN": 0
+      },
+      {
+        "soundId": 30008442,
+        "triggerFrame": 30,
+        "triggerTime_SN": 5000
       }
     ],
     "isYChange": false,
@@ -285141,8 +285234,8 @@
     "scaleRateSN": 10000,
     "frameEventList": [
       {
-        "triggerTime_SN": 0,
-        "triggerFrame": 1,
+        "triggerTime_SN": 3333,
+        "triggerFrame": 20,
         "frameEventId": 10502463,
         "x_SN": 0,
         "y_SN": 0,
@@ -285176,7 +285269,13 @@
         "offsetY": 0.0
       }
     ],
-    "soundList": [],
+    "soundList": [
+      {
+        "soundId": 30008439,
+        "triggerFrame": 20,
+        "triggerTime_SN": 3333
+      }
+    ],
     "isYChange": false,
     "offsetYList": [],
     "speed_SN": 0,
@@ -285201,8 +285300,8 @@
     "scaleRateSN": 10000,
     "frameEventList": [
       {
-        "triggerTime_SN": 0,
-        "triggerFrame": 1,
+        "triggerTime_SN": 3333,
+        "triggerFrame": 20,
         "frameEventId": 10502464,
         "x_SN": 0,
         "y_SN": 0,
@@ -285229,14 +285328,20 @@
         "offsetY": 0.0
       },
       {
-        "triggerTime_SN": 0,
-        "triggerFrame": 1,
+        "triggerTime_SN": 3333,
+        "triggerFrame": 20,
         "effectId": 11103918,
         "offsetX": 0.0,
         "offsetY": 0.0
       }
     ],
-    "soundList": [],
+    "soundList": [
+      {
+        "soundId": 30008440,
+        "triggerFrame": 20,
+        "triggerTime_SN": 3333
+      }
+    ],
     "isYChange": false,
     "offsetYList": [],
     "speed_SN": 0,
@@ -285246,21 +285351,26 @@
     "sortingOrder": 0
   },
   {
-    "id": 10206021,
-    "idCN": "敌方/23联动BS/地狱王子/站立",
+    "id": 10206026,
+    "idCN": "敌方/23联动BS/地狱王子/card-05-蛇腹剑",
     "mod": "基础状态",
     "isInformalData": false,
-    "actionLevel": "Stand",
+    "actionLevel": "NormalSkill",
     "viewId": 11000870,
-    "aniName": "stand",
+    "aniName": "skill_01",
     "isLoop": false,
-    "aniTime_SN": 13333,
-    "totalFrame": 80,
+    "aniTime_SN": 16666,
+    "totalFrame": 100,
     "customFrameTag": "",
     "frameChanged": false,
     "scaleRateSN": 10000,
     "frameEventList": [],
-    "effectList": [],
+    "effectList": [
+      {
+        "effectId": 11100002,
+        "offsetY": 3.0
+      }
+    ],
     "soundList": [],
     "isYChange": false,
     "offsetYList": [],
@@ -285369,8 +285479,8 @@
     "scaleRateSN": 10000,
     "frameEventList": [
       {
-        "triggerTime_SN": 0,
-        "triggerFrame": 1,
+        "triggerTime_SN": 3333,
+        "triggerFrame": 20,
         "frameEventId": 10502608,
         "x_SN": 0,
         "y_SN": 0,
@@ -285397,14 +285507,20 @@
         "offsetY": 0.0
       },
       {
-        "triggerTime_SN": 0,
-        "triggerFrame": 1,
+        "triggerTime_SN": 3333,
+        "triggerFrame": 20,
         "effectId": 11103919,
         "offsetX": 0.0,
         "offsetY": 0.0
       }
     ],
-    "soundList": [],
+    "soundList": [
+      {
+        "soundId": 30008441,
+        "triggerFrame": 20,
+        "triggerTime_SN": 3333
+      }
+    ],
     "isYChange": false,
     "offsetYList": [],
     "speed_SN": 0,
@@ -285550,7 +285666,13 @@
         "triggerTime_SN": 3333
       }
     ],
-    "soundList": [],
+    "soundList": [
+      {
+        "soundId": 30008454,
+        "triggerFrame": 1,
+        "triggerTime_SN": 0
+      }
+    ],
     "isYChange": false,
     "offsetYList": [],
     "speed_SN": 0,
@@ -285560,23 +285682,23 @@
     "sortingOrder": 0
   },
   {
-    "id": 10206027,
-    "idCN": "敌方/23联动BS/地狱王子/被动1-恐怖的手术",
+    "id": 10206017,
+    "idCN": "敌方/23联动BS/地狱王子/技能3",
     "mod": "基础状态",
     "isInformalData": false,
-    "actionLevel": "NormalSkill",
+    "actionLevel": "SpecialSkill",
     "viewId": 11000870,
-    "aniName": "skill_01",
+    "aniName": "skill_03",
     "isLoop": false,
-    "aniTime_SN": 11666,
-    "totalFrame": 70,
+    "aniTime_SN": 16666,
+    "totalFrame": 100,
     "customFrameTag": "",
     "frameChanged": false,
     "scaleRateSN": 10000,
     "frameEventList": [],
     "effectList": [
       {
-        "effectId": 11100002,
+        "effectId": 11104902,
         "offsetY": 3.0
       }
     ],
@@ -285590,16 +285712,16 @@
     "sortingOrder": 0
   },
   {
-    "id": 10206028,
-    "idCN": "敌方/23联动BS/地狱王子/被动1-飞刀投掷",
+    "id": 10206015,
+    "idCN": "敌方/23联动BS/地狱王子/技能1",
     "mod": "基础状态",
     "isInformalData": false,
     "actionLevel": "NormalSkill",
     "viewId": 11000870,
     "aniName": "skill_01",
     "isLoop": false,
-    "aniTime_SN": 11666,
-    "totalFrame": 70,
+    "aniTime_SN": 16666,
+    "totalFrame": 100,
     "customFrameTag": "",
     "frameChanged": false,
     "scaleRateSN": 10000,
@@ -285658,16 +285780,16 @@
     "sortingOrder": 0
   },
   {
-    "id": 10206024,
-    "idCN": "敌方/23联动BS/地狱王子/被动1-地狱之炎",
+    "id": 10206023,
+    "idCN": "敌方/23联动BS/地狱王子/card-02-枪火击溃",
     "mod": "基础状态",
     "isInformalData": false,
     "actionLevel": "NormalSkill",
     "viewId": 11000870,
     "aniName": "skill_01",
     "isLoop": false,
-    "aniTime_SN": 11666,
-    "totalFrame": 70,
+    "aniTime_SN": 16666,
+    "totalFrame": 100,
     "customFrameTag": "",
     "frameChanged": false,
     "scaleRateSN": 10000,
@@ -285688,26 +285810,21 @@
     "sortingOrder": 0
   },
   {
-    "id": 10206026,
-    "idCN": "敌方/23联动BS/地狱王子/被动1-蛇腹剑",
+    "id": 10206021,
+    "idCN": "敌方/23联动BS/地狱王子/站立",
     "mod": "基础状态",
     "isInformalData": false,
-    "actionLevel": "NormalSkill",
+    "actionLevel": "Stand",
     "viewId": 11000870,
-    "aniName": "skill_01",
+    "aniName": "stand",
     "isLoop": false,
-    "aniTime_SN": 11666,
-    "totalFrame": 70,
+    "aniTime_SN": 40000,
+    "totalFrame": 240,
     "customFrameTag": "",
     "frameChanged": false,
     "scaleRateSN": 10000,
     "frameEventList": [],
-    "effectList": [
-      {
-        "effectId": 11100002,
-        "offsetY": 3.0
-      }
-    ],
+    "effectList": [],
     "soundList": [],
     "isYChange": false,
     "offsetYList": [],
@@ -285758,7 +285875,7 @@
   },
   {
     "id": 10206031,
-    "idCN": "敌方/深渊/61期/莱格爆爆/倒计时红灯站立",
+    "idCN": "敌方/深渊/BS联动/2期/莱格爆爆/倒计时红灯站立",
     "mod": "基础状态",
     "isInformalData": false,
     "actionLevel": "Stand",
@@ -285793,6 +285910,31 @@
     "totalFrame": 140,
     "customFrameTag": "",
     "frameChanged": true,
+    "scaleRateSN": 10000,
+    "frameEventList": [],
+    "effectList": [],
+    "soundList": [],
+    "isYChange": false,
+    "offsetYList": [],
+    "speed_SN": 0,
+    "speedY_SN": 0,
+    "keyFrameList": [],
+    "isSetSortingOrder": false,
+    "sortingOrder": 0
+  },
+  {
+    "id": 10205995,
+    "idCN": "敌方/23联动BS/地狱王子/入场",
+    "mod": "基础状态",
+    "isInformalData": false,
+    "actionLevel": "NormalSkill",
+    "viewId": 11000870,
+    "aniName": "show",
+    "isLoop": false,
+    "aniTime_SN": 20000,
+    "totalFrame": 120,
+    "customFrameTag": "",
+    "frameChanged": false,
     "scaleRateSN": 10000,
     "frameEventList": [],
     "effectList": [],

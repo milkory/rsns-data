@@ -237974,7 +237974,7 @@
   },
   {
     "id": 10105509,
-    "idCN": "敌方/深渊/60期/上半/深眠者·沉溺/增援入场跑动",
+    "idCN": "敌方/深渊/BS联动/1期/上半/深眠者·沉溺/增援入场跑动",
     "mod": "基础动作",
     "actionLevel": "Move",
     "isUseTargetFilter": false,
@@ -238006,7 +238006,7 @@
   },
   {
     "id": 10105510,
-    "idCN": "敌方/深渊/60期/下半/祸链囚徒/原出场动作后召唤增援",
+    "idCN": "敌方/深渊/BS联动/1期/下半/祸链囚徒/原出场动作后召唤增援",
     "mod": "基础动作",
     "isInformalData": false,
     "isCharge": false,
@@ -239216,7 +239216,7 @@
   },
   {
     "id": 10105529,
-    "idCN": "敌方/23联动BS/地狱王子/被动1-七幕剧-飞刀投掷",
+    "idCN": "敌方/23联动BS/地狱王子/card-07-飞刀投掷",
     "mod": "基础动作",
     "isInformalData": false,
     "isCharge": false,
@@ -239958,7 +239958,7 @@
   },
   {
     "id": 10105528,
-    "idCN": "敌方/23联动BS/地狱王子/被动1-七幕剧-恐怖的手术",
+    "idCN": "敌方/23联动BS/地狱王子/card-06-恐怖的手术",
     "mod": "基础动作",
     "isInformalData": false,
     "isCharge": false,
@@ -240003,7 +240003,7 @@
   },
   {
     "id": 10105527,
-    "idCN": "敌方/23联动BS/地狱王子/被动1-七幕剧-蛇腹剑",
+    "idCN": "敌方/23联动BS/地狱王子/card-05-蛇腹剑",
     "mod": "基础动作",
     "isInformalData": false,
     "isCharge": false,
@@ -240048,7 +240048,7 @@
   },
   {
     "id": 10105526,
-    "idCN": "敌方/23联动BS/地狱王子/被动1-七幕剧-泼洒硫酸",
+    "idCN": "敌方/23联动BS/地狱王子/card-04-泼洒硫酸",
     "mod": "基础动作",
     "isInformalData": false,
     "isCharge": false,
@@ -240093,7 +240093,7 @@
   },
   {
     "id": 10105525,
-    "idCN": "敌方/23联动BS/地狱王子/被动1-七幕剧-地狱之炎",
+    "idCN": "敌方/23联动BS/地狱王子/card-03-地狱之炎",
     "mod": "基础动作",
     "isInformalData": false,
     "isCharge": false,
@@ -240138,7 +240138,7 @@
   },
   {
     "id": 10105524,
-    "idCN": "敌方/23联动BS/地狱王子/被动1-七幕剧-枪火击溃",
+    "idCN": "敌方/23联动BS/地狱王子/card-02-枪火击溃",
     "mod": "基础动作",
     "isInformalData": false,
     "isCharge": false,
@@ -240183,7 +240183,7 @@
   },
   {
     "id": 10105523,
-    "idCN": "敌方/23联动BS/地狱王子/被动1-七幕剧-切削腿脚",
+    "idCN": "敌方/23联动BS/地狱王子/card-01-切削腿脚",
     "mod": "基础动作",
     "isInformalData": false,
     "isCharge": false,
@@ -240801,7 +240801,7 @@
   },
   {
     "id": 10105532,
-    "idCN": "敌方/深渊/61期/莱格爆爆/倒计时红灯站立",
+    "idCN": "敌方/深渊/BS联动/2期/莱格爆爆/倒计时红灯站立",
     "mod": "基础动作",
     "isInformalData": false,
     "isCharge": false,
@@ -241157,5 +241157,50 @@
         "timesRate_SN": 10000
       }
     ]
+  },
+  {
+    "id": 10105543,
+    "idCN": "敌方/23联动BS/地狱王子/普攻",
+    "mod": "基础动作",
+    "isInformalData": false,
+    "isCharge": false,
+    "isSkill": false,
+    "actionLevel": "NormalAttack",
+    "isUseTargetFilter": false,
+    "isIgnoreInvisibleEnemy": true,
+    "targetType": "Enemy",
+    "targetTagList": [],
+    "tagType": "And",
+    "halfWidth_SN": 0,
+    "attributeType": "HpMax",
+    "condition": "All",
+    "numberType": "Number",
+    "number_SN": 0,
+    "buffTypeFO": -1,
+    "buffFO": -1,
+    "buffJudgeType": "Greater",
+    "buffLevel": 0,
+    "filterStance": "DeafaultStance",
+    "filterPosition": "DefaultPos",
+    "isAimSelf": false,
+    "targetCount": 0,
+    "distance_SN": 20000,
+    "radius_SN": 0,
+    "isCustomRadius": false,
+    "radiusTag": "",
+    "damageHitBuffList": [],
+    "healHitBuffList": [],
+    "cdFrame": 90,
+    "isUseBigNumber": false,
+    "stateIdList": [
+      {
+        "bPlayTimes": false,
+        "customDataTag": "",
+        "stateId": 10206036,
+        "timesRate_SN": 10000,
+        "timesSource": "FixedValue"
+      }
+    ],
+    "backShakeFrame": -1
   }
 ]
