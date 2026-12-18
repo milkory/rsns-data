@@ -630727,18 +630727,6 @@
         "targetType": "Target"
       },
       {
-        "buffId": 10421339,
-        "targetType": "Target"
-      },
-      {
-        "buffId": 10407769,
-        "targetType": "Target"
-      },
-      {
-        "buffId": 10421347,
-        "targetType": "Target"
-      },
-      {
         "buffId": 10421049,
         "targetType": "Owner"
       },
@@ -630754,29 +630742,6 @@
         "buffId": 10421055,
         "targetType": "Owner"
       },
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {
-        "buffId": 10421049,
-        "targetType": "Owner"
-      },
-      {
-        "buffId": 10421311,
-        "targetType": "Owner"
-      },
-      {
-        "buffId": 10418769,
-        "targetType": "Owner"
-      },
-      {
-        "buffId": 10421055,
-        "targetType": "Owner"
-      },
-      {},
       {},
       {},
       {},
@@ -631655,54 +631620,9 @@
         "targetType": "Target"
       },
       {
-        "buffId": 10421339,
-        "targetType": "Target"
-      },
-      {
-        "buffId": 10421345,
-        "targetType": "Target"
-      },
-      {
-        "buffId": 10421347,
-        "targetType": "Target"
-      },
-      {
-        "buffId": 10421355,
-        "targetType": "Target"
-      },
-      {
-        "buffId": 10421417,
-        "targetType": "Target"
-      },
-      {},
-      {
-        "buffId": 10421342,
-        "targetType": "Target"
-      },
-      {
         "buffId": 10418761,
         "targetType": "Target"
       },
-      {},
-      {},
-      {},
-      {
-        "buffId": 10421417,
-        "targetType": "Target"
-      },
-      {},
-      {},
-      {
-        "buffId": 10421417,
-        "targetType": "Target"
-      },
-      {},
-      {},
-      {
-        "buffId": 10418761,
-        "targetType": "Target"
-      },
-      {},
       {},
       {
         "buffId": 10421113,
@@ -640651,7 +640571,7 @@
     "durationFrame": 1,
     "sourceBase": "FixedValue",
     "customDataTagBase": "",
-    "buffTypeFO": -1,
+    "buffTypeFO": 13000028,
     "overlayType": "AddSource",
     "sourceList": [],
     "overlayTimeType": "NotChange",
@@ -1010379,5 +1010299,4514 @@
     "mod": "特效",
     "isInformalData": false,
     "effectPointType": "GetHit"
+  },
+  {
+    "id": 10415943,
+    "idCN": "BUFF/00我方/05五星/玛丽·安/普攻1受击特效",
+    "mod": "特效",
+    "isInformalData": false,
+    "battleTagIdList": [],
+    "typeTagList": [],
+    "baseEffect": "OtherEffect",
+    "isNotChangePos": false,
+    "effectPointType": "GetHit",
+    "effectId": 11100845,
+    "offsetX": 0.0,
+    "offsetY": 0.0,
+    "isUseSnapshotDirection": false,
+    "sound": -1
+  },
+  {
+    "id": 10415921,
+    "idCN": "BUFF/00我方/05五星/玛丽·安/普攻1伤害",
+    "mod": "伤害",
+    "isInformalData": false,
+    "battleTagIdList": [],
+    "typeTagList": [
+      {
+        "tagId": 12601827
+      },
+      {
+        "tagId": 12601833
+      }
+    ],
+    "baseEffect": "OtherEffect",
+    "isNotChangePos": false,
+    "type": "Physic",
+    "isNotShowDamage": false,
+    "isNotRecord": false,
+    "banCrit": false,
+    "isMustCrit": false,
+    "isNoAdditionalAttack": false,
+    "isNormalAttack": false,
+    "isSkillAttack": false,
+    "source": "Atk",
+    "customDataTag": "",
+    "skillSelect": "Default",
+    "skillRateFactorSN": 20000,
+    "skillRateTag": "",
+    "isStraightDamage": false,
+    "isIgnoreDefence": false,
+    "skillMultTag": false,
+    "isLeaderSource": false,
+    "shakeXPerFrame": 0.0,
+    "shakeDuration": 0,
+    "setCustomValue": "",
+    "isHitSpakle": false,
+    "sound": -1,
+    "isSkillLua": false
+  },
+  {
+    "id": 10415913,
+    "idCN": "快乐BUFF树/00我方/05五星/玛丽·安/普攻1",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "battleTagIdList": [],
+    "typeTagList": [],
+    "baseEffect": "OtherEffect",
+    "isNotChangePos": false,
+    "treeRoot": [
+      {
+        "buffId": 10415921,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10415943,
+        "targetType": "Target"
+      }
+    ],
+    "sound": -1
+  },
+  {
+    "id": 10415892,
+    "idCN": "BUFF/00我方/05五星/格林/普攻1受击特效",
+    "mod": "特效",
+    "isInformalData": false,
+    "battleTagIdList": [],
+    "typeTagList": [],
+    "baseEffect": "OtherEffect",
+    "isNotChangePos": false,
+    "effectPointType": "GetHit",
+    "effectId": 11100844,
+    "offsetX": 0.0,
+    "offsetY": 0.0,
+    "isUseSnapshotDirection": false,
+    "sound": -1
+  },
+  {
+    "id": 10415864,
+    "idCN": "BUFF/00我方/05五星/格林/普攻1伤害",
+    "mod": "伤害",
+    "isInformalData": false,
+    "battleTagIdList": [],
+    "typeTagList": [
+      {
+        "tagId": 12601827
+      },
+      {
+        "tagId": 12601831
+      }
+    ],
+    "baseEffect": "OtherEffect",
+    "isNotChangePos": false,
+    "type": "Thunder",
+    "isNotShowDamage": false,
+    "isNotRecord": false,
+    "banCrit": false,
+    "isMustCrit": false,
+    "isNoAdditionalAttack": false,
+    "isNormalAttack": true,
+    "isSkillAttack": false,
+    "source": "Atk",
+    "customDataTag": "",
+    "skillSelect": "Default",
+    "skillRateFactorSN": 20000,
+    "skillRateTag": "",
+    "isStraightDamage": false,
+    "isIgnoreDefence": false,
+    "skillMultTag": false,
+    "isLeaderSource": false,
+    "shakeXPerFrame": 0.0,
+    "shakeDuration": 0,
+    "setCustomValue": "",
+    "isHitSpakle": false,
+    "sound": -1,
+    "isSkillLua": false
+  },
+  {
+    "id": 10415726,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/普攻1",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "battleTagIdList": [],
+    "typeTagList": [],
+    "baseEffect": "OtherEffect",
+    "isNotChangePos": false,
+    "treeRoot": [
+      {
+        "buffId": 10415864,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10415892,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ],
+    "sound": -1
+  },
+  {
+    "id": 10433507,
+    "idCN": "BUFF/00我方/05五星/格林/通用/判断持有者",
+    "mod": "判断卡牌是自己的",
+    "isInformalData": false
+  },
+  {
+    "id": 10433508,
+    "idCN": "BUFF/00我方/05五星/格林/通用/格林技能牌",
+    "mod": "判断卡牌标签",
+    "isInformalData": false,
+    "judgeTagList": [
+      {
+        "tagId": 12602301
+      }
+    ],
+    "judgeType": "Or"
+  },
+  {
+    "id": 10433509,
+    "idCN": "BUFF/00我方/05五星/格林/通用/判断究极三段斩",
+    "mod": "判断卡牌标签",
+    "isInformalData": false,
+    "judgeTagList": [
+      {
+        "tagId": 12602302
+      }
+    ],
+    "judgeType": "Or"
+  },
+  {
+    "id": 10433510,
+    "idCN": "BUFF/00我方/05五星/格林/通用/判断船锚重击",
+    "mod": "判断卡牌标签",
+    "isInformalData": false,
+    "judgeTagList": [
+      {
+        "tagId": 12602303
+      }
+    ],
+    "judgeType": "Or"
+  },
+  {
+    "id": 10433511,
+    "idCN": "BUFF/00我方/05五星/格林/通用/魂噬",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "level": 1,
+    "levelMax": 30,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "attributeChangeList": [
+      {
+        "attributeType": "MakeDamageUpUmbra",
+        "numberType": "Percent",
+        "value_SN": 500,
+        "level": 1
+      },
+      {
+        "attributeType": "MakeDamageUpUmbra",
+        "numberType": "Percent",
+        "value_SN": 1000,
+        "level": 2
+      },
+      {
+        "attributeType": "MakeDamageUpUmbra",
+        "numberType": "Percent",
+        "value_SN": 1500,
+        "level": 3
+      },
+      {
+        "attributeType": "MakeDamageUpUmbra",
+        "numberType": "Percent",
+        "value_SN": 2000,
+        "level": 4
+      },
+      {
+        "attributeType": "MakeDamageUpUmbra",
+        "numberType": "Percent",
+        "value_SN": 2500,
+        "level": 5
+      },
+      {
+        "attributeType": "MakeDamageUpUmbra",
+        "numberType": "Percent",
+        "value_SN": 3000,
+        "level": 6
+      },
+      {
+        "attributeType": "MakeDamageUpUmbra",
+        "numberType": "Percent",
+        "value_SN": 3500,
+        "level": 7
+      },
+      {
+        "attributeType": "MakeDamageUpUmbra",
+        "numberType": "Percent",
+        "value_SN": 4000,
+        "level": 8
+      },
+      {
+        "attributeType": "MakeDamageUpUmbra",
+        "numberType": "Percent",
+        "value_SN": 4500,
+        "level": 9
+      },
+      {
+        "attributeType": "MakeDamageUpUmbra",
+        "numberType": "Percent",
+        "value_SN": 5000,
+        "level": 10
+      },
+      {
+        "attributeType": "MakeDamageUpUmbra",
+        "numberType": "Percent",
+        "value_SN": 5500,
+        "level": 11
+      },
+      {
+        "attributeType": "MakeDamageUpUmbra",
+        "numberType": "Percent",
+        "value_SN": 6000,
+        "level": 12
+      },
+      {
+        "attributeType": "MakeDamageUpUmbra",
+        "numberType": "Percent",
+        "value_SN": 6500,
+        "level": 13
+      },
+      {
+        "attributeType": "MakeDamageUpUmbra",
+        "numberType": "Percent",
+        "value_SN": 7000,
+        "level": 14
+      },
+      {
+        "attributeType": "MakeDamageUpUmbra",
+        "numberType": "Percent",
+        "value_SN": 7500,
+        "level": 15
+      },
+      {
+        "attributeType": "MakeDamageUpUmbra",
+        "numberType": "Percent",
+        "value_SN": 8000,
+        "level": 16
+      },
+      {
+        "attributeType": "MakeDamageUpUmbra",
+        "numberType": "Percent",
+        "value_SN": 8500,
+        "level": 17
+      },
+      {
+        "attributeType": "MakeDamageUpUmbra",
+        "numberType": "Percent",
+        "value_SN": 9000,
+        "level": 18
+      },
+      {
+        "attributeType": "MakeDamageUpUmbra",
+        "numberType": "Percent",
+        "value_SN": 9500,
+        "level": 19
+      },
+      {
+        "attributeType": "MakeDamageUpUmbra",
+        "numberType": "Percent",
+        "value_SN": 10000,
+        "level": 20
+      },
+      {
+        "attributeType": "MakeDamageUpUmbra",
+        "numberType": "Percent",
+        "value_SN": 10500,
+        "level": 21
+      },
+      {
+        "attributeType": "MakeDamageUpUmbra",
+        "numberType": "Percent",
+        "value_SN": 11000,
+        "level": 22
+      },
+      {
+        "attributeType": "MakeDamageUpUmbra",
+        "numberType": "Percent",
+        "value_SN": 11500,
+        "level": 23
+      },
+      {
+        "attributeType": "MakeDamageUpUmbra",
+        "numberType": "Percent",
+        "value_SN": 12000,
+        "level": 24
+      },
+      {
+        "attributeType": "MakeDamageUpUmbra",
+        "numberType": "Percent",
+        "value_SN": 12500,
+        "level": 25
+      },
+      {
+        "attributeType": "MakeDamageUpUmbra",
+        "numberType": "Percent",
+        "value_SN": 13000,
+        "level": 26
+      },
+      {
+        "attributeType": "MakeDamageUpUmbra",
+        "numberType": "Percent",
+        "value_SN": 13500,
+        "level": 27
+      },
+      {
+        "attributeType": "MakeDamageUpUmbra",
+        "numberType": "Percent",
+        "value_SN": 14000,
+        "level": 28
+      },
+      {
+        "attributeType": "MakeDamageUpUmbra",
+        "numberType": "Percent",
+        "value_SN": 14500,
+        "level": 29
+      },
+      {
+        "attributeType": "MakeDamageUpUmbra",
+        "numberType": "Percent",
+        "value_SN": 15000,
+        "level": 30
+      }
+    ],
+    "baseValue_SN": 10000,
+    "isSameAttribute": false
+  },
+  {
+    "id": 10433512,
+    "idCN": "BUFF/00我方/05五星/格林/A-0/下次使用第2式",
+    "mod": "替换动作",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "level": 1,
+    "levelMax": 1,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "changeActionList": [
+      {
+        "sourceActionID": 10105540,
+        "targetActionID": 10105556
+      }
+    ]
+  },
+  {
+    "id": 10433513,
+    "idCN": "BUFF/00我方/05五星/格林/A-0/下次使用第3式",
+    "mod": "替换动作",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "level": 1,
+    "levelMax": 1,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "changeActionList": [
+      {
+        "sourceActionID": 10105540,
+        "targetActionID": 10105557
+      }
+    ]
+  },
+  {
+    "id": 10433514,
+    "idCN": "BUFF/00我方/05五星/格林/A-0/取消第2式",
+    "mod": "驱散对应buff",
+    "isInformalData": false,
+    "targetBuffId": 10433512,
+    "dispelTime": 1,
+    "isTriggerDispelEffect": false
+  },
+  {
+    "id": 10433515,
+    "idCN": "BUFF/00我方/05五星/格林/A-0/取消第3式",
+    "mod": "驱散对应buff",
+    "isInformalData": false,
+    "targetBuffId": 10433513,
+    "dispelTime": 1,
+    "isTriggerDispelEffect": false
+  },
+  {
+    "id": 10433516,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/A-0/重置连段",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433514,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433515,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433517,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/A-0/第1式切换",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433512,
+        "targetType": "Target"
+      },
+      {}
+    ]
+  },
+  {
+    "id": 10433518,
+    "idCN": "BUFF/00我方/05五星/格林/A-0/第1式伤害",
+    "mod": "伤害",
+    "isInformalData": false,
+    "type": "Umbra",
+    "typeTagList": [
+      {
+        "tagId": 12601827
+      },
+      {
+        "tagId": 12602180
+      }
+    ],
+    "source": "Atk",
+    "skillSelect": "Skill1",
+    "skillRateFactorSN": 170000,
+    "isSkillAttack": true,
+    "isIgnoreDefence": false,
+    "skillMultTag": false,
+    "skillRateTag": "A"
+  },
+  {
+    "id": 10433519,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/A-0/第1式命中",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10415892,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433518,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433520,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/A-0/第1式魂噬",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433511,
+        "targetType": "Target"
+      },
+      {}
+    ]
+  },
+  {
+    "id": 10433521,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/A-0/第2式切换",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433514,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433513,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433522,
+    "idCN": "BUFF/00我方/05五星/格林/A-0/第2式伤害",
+    "mod": "伤害",
+    "isInformalData": false,
+    "type": "Umbra",
+    "typeTagList": [
+      {
+        "tagId": 12601827
+      },
+      {
+        "tagId": 12602180
+      }
+    ],
+    "source": "Atk",
+    "skillSelect": "Skill1",
+    "skillRateFactorSN": 530000,
+    "isSkillAttack": true,
+    "isIgnoreDefence": true,
+    "skillMultTag": false,
+    "skillRateTag": "B"
+  },
+  {
+    "id": 10433523,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/A-0/第2式命中",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10415892,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433522,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433524,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/A-0/第2式魂噬",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433511,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433511,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433525,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/A-0/第3式切换",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433515,
+        "targetType": "Target"
+      },
+      {}
+    ]
+  },
+  {
+    "id": 10433526,
+    "idCN": "BUFF/00我方/05五星/格林/A-0/第3式伤害",
+    "mod": "伤害",
+    "isInformalData": false,
+    "type": "Umbra",
+    "typeTagList": [
+      {
+        "tagId": 12601827
+      },
+      {
+        "tagId": 12602180
+      }
+    ],
+    "source": "Atk",
+    "skillSelect": "Skill1",
+    "skillRateFactorSN": 130000,
+    "isSkillAttack": true,
+    "isIgnoreDefence": false,
+    "skillMultTag": false,
+    "skillRateTag": "C"
+  },
+  {
+    "id": 10433527,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/A-0/第3式命中",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10415892,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433526,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433528,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/A-0/第3式魂噬",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433511,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433511,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433511,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433529,
+    "idCN": "BUFF/00我方/05五星/格林/通用/获得一点费用",
+    "mod": "战斗费用",
+    "isInformalData": false,
+    "costSource": "FixedValue",
+    "costRate_SN": 10000
+  },
+  {
+    "id": 10433530,
+    "idCN": "BUFF/00我方/05五星/格林/A-2/枪火击溃",
+    "mod": "伤害",
+    "isInformalData": false,
+    "type": "Umbra",
+    "typeTagList": [
+      {
+        "tagId": 12601827
+      },
+      {
+        "tagId": 12602180
+      }
+    ],
+    "source": "Atk",
+    "skillSelect": "Skill1",
+    "skillRateFactorSN": 130000,
+    "isSkillAttack": true,
+    "isIgnoreDefence": false,
+    "skillMultTag": false,
+    "skillRateTag": "E"
+  },
+  {
+    "id": 10433531,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/A-2/命中",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10415892,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433530,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433532,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/A-2/崩坏与破盾",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10404228,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10426843,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433533,
+    "idCN": "BUFF/00我方/05五星/格林/B-0/大工的船锚",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "level": 1,
+    "levelMax": 1,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange"
+  },
+  {
+    "id": 10433534,
+    "idCN": "BUFF/00我方/05五星/格林/B-0/已装备船锚",
+    "mod": "判断层级",
+    "isInformalData": false,
+    "judgeBuffId": 10433533,
+    "judgeType": "Greater",
+    "judgeLevel": 0
+  },
+  {
+    "id": 10433535,
+    "idCN": "BUFF/00我方/05五星/格林/B-0/卸下船锚",
+    "mod": "驱散对应buff",
+    "isInformalData": false,
+    "targetBuffId": 10433533,
+    "dispelTime": 1,
+    "isTriggerDispelEffect": false
+  },
+  {
+    "id": 10433536,
+    "idCN": "BUFF/00我方/05五星/格林/B-0/换回勇剑沃柏尔",
+    "mod": "替换卡牌",
+    "isInformalData": false,
+    "originalCardID": 12305347,
+    "destinationCardID": 12301825,
+    "bHand": true,
+    "bLibrary": true,
+    "bGraveyard": true,
+    "isChangeOrigin": true
+  },
+  {
+    "id": 10433537,
+    "idCN": "BUFF/00我方/05五星/格林/B-0/生成强化附加",
+    "mod": "印卡继承技能等级",
+    "isInformalData": false,
+    "drawCardId": 12305350,
+    "skillSelect": "Skill2",
+    "destination": "Hand",
+    "source": "FixedValue",
+    "rateFactorSN": 10000,
+    "isTarget": true,
+    "canOverHand": false
+  },
+  {
+    "id": 10433538,
+    "idCN": "BUFF/00我方/05五星/格林/B-0/换上大工的船锚",
+    "mod": "替换卡牌",
+    "isInformalData": false,
+    "originalCardID": 12301825,
+    "destinationCardID": 12305347,
+    "bHand": true,
+    "bLibrary": true,
+    "bGraveyard": true,
+    "isChangeOrigin": true
+  },
+  {
+    "id": 10433539,
+    "idCN": "BUFF/00我方/05五星/格林/B-0/生成激愤",
+    "mod": "印卡继承技能等级",
+    "isInformalData": false,
+    "drawCardId": 12305351,
+    "skillSelect": "Skill2",
+    "destination": "Hand",
+    "source": "FixedValue",
+    "rateFactorSN": 10000,
+    "isTarget": true,
+    "canOverHand": false
+  },
+  {
+    "id": 10433540,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/B-0/切换武器",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433516,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433534,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433535,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433536,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433537,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {
+        "buffId": 10433533,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433538,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433539,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433541,
+    "idCN": "BUFF/00我方/05五星/格林/B-1/追加火焰",
+    "mod": "伤害",
+    "isInformalData": false,
+    "type": "Fire",
+    "typeTagList": [
+      {
+        "tagId": 12601827
+      },
+      {
+        "tagId": 12601830
+      }
+    ],
+    "source": "CustomData",
+    "skillSelect": "Default",
+    "skillRateFactorSN": 1000,
+    "isSkillAttack": true,
+    "isIgnoreDefence": false,
+    "skillMultTag": false,
+    "customDataTag": "GrimmHitAmount",
+    "isStraightDamage": true,
+    "banCrit": true,
+    "isNoAdditionalAttack": true
+  },
+  {
+    "id": 10433542,
+    "idCN": "BUFF/00我方/05五星/格林/B-1/追加冰冻",
+    "mod": "伤害",
+    "isInformalData": false,
+    "type": "Frozen",
+    "typeTagList": [
+      {
+        "tagId": 12601827
+      },
+      {
+        "tagId": 12601829
+      }
+    ],
+    "source": "CustomData",
+    "skillSelect": "Default",
+    "skillRateFactorSN": 1000,
+    "isSkillAttack": true,
+    "isIgnoreDefence": false,
+    "skillMultTag": false,
+    "customDataTag": "GrimmHitAmount",
+    "isStraightDamage": true,
+    "banCrit": true,
+    "isNoAdditionalAttack": true
+  },
+  {
+    "id": 10433543,
+    "idCN": "BUFF/00我方/05五星/格林/B-1/追加电磁",
+    "mod": "伤害",
+    "isInformalData": false,
+    "type": "Thunder",
+    "typeTagList": [
+      {
+        "tagId": 12601827
+      },
+      {
+        "tagId": 12601831
+      }
+    ],
+    "source": "CustomData",
+    "skillSelect": "Default",
+    "skillRateFactorSN": 1000,
+    "isSkillAttack": true,
+    "isIgnoreDefence": false,
+    "skillMultTag": false,
+    "customDataTag": "GrimmHitAmount",
+    "isStraightDamage": true,
+    "banCrit": true,
+    "isNoAdditionalAttack": true
+  },
+  {
+    "id": 10433544,
+    "idCN": "BUFF/00我方/05五星/格林/B-1/追加晦暗",
+    "mod": "伤害",
+    "isInformalData": false,
+    "type": "Umbra",
+    "typeTagList": [
+      {
+        "tagId": 12601827
+      },
+      {
+        "tagId": 12602180
+      }
+    ],
+    "source": "CustomData",
+    "skillSelect": "Default",
+    "skillRateFactorSN": 1000,
+    "isSkillAttack": true,
+    "isIgnoreDefence": false,
+    "skillMultTag": false,
+    "customDataTag": "GrimmHitAmount",
+    "isStraightDamage": true,
+    "banCrit": true,
+    "isNoAdditionalAttack": true
+  },
+  {
+    "id": 10433545,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/B-1/独立结算追加火焰",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433541,
+        "targetType": "Target"
+      },
+      {}
+    ]
+  },
+  {
+    "id": 10433546,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/B-1/独立结算追加冰冻",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433542,
+        "targetType": "Target"
+      },
+      {}
+    ]
+  },
+  {
+    "id": 10433547,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/B-1/独立结算追加电磁",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433543,
+        "targetType": "Target"
+      },
+      {}
+    ]
+  },
+  {
+    "id": 10433548,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/B-1/独立结算追加晦暗",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433544,
+        "targetType": "Target"
+      },
+      {}
+    ]
+  },
+  {
+    "id": 10433549,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/B-1/四属性追加",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433545,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433546,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433547,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433548,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433550,
+    "idCN": "BUFF/00我方/05五星/格林/B-1/强化附加",
+    "mod": "额外附加buff-指定伤害buff",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": false,
+    "durationFrame": 720,
+    "level": 1,
+    "levelMax": 1,
+    "overlayType": "NotChange",
+    "overlayTimeType": "Reset",
+    "excuteBeforeDamage": 2,
+    "onlyFromSelf": true,
+    "snapshotSource": 1,
+    "isDamageTrigger": true,
+    "checkAdditionalAttack": true,
+    "tag": "GrimmHitAmount",
+    "buffId": 10433549,
+    "isRefreshSnapshot": true
+  },
+  {
+    "id": 10433551,
+    "idCN": "BUFF/00我方/05五星/格林/B-2/额外打出",
+    "mod": "复制卡牌立即使用",
+    "isInformalData": false
+  },
+  {
+    "id": 10433552,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/B-2/判断自身船锚重击",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433507,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433510,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433551,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433553,
+    "idCN": "BUFF/00我方/05五星/格林/B-2/激愤期间船锚重击",
+    "mod": "卡牌触发-使用卡牌",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": false,
+    "durationFrame": 720,
+    "level": 1,
+    "levelMax": 1,
+    "overlayType": "NotChange",
+    "overlayTimeType": "Reset",
+    "buffId": 10433552,
+    "isLeaderCard": false,
+    "isNotUseCardActionData": true,
+    "isRefreshSnapshot": true,
+    "cooldownFrame": 0
+  },
+  {
+    "id": 10433554,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/B-2/狂暴与躁动",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10400073,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10420567,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433555,
+    "idCN": "BUFF/00我方/05五星/格林/B-2/六秒后续接一次",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": false,
+    "durationFrame": 360,
+    "level": 1,
+    "levelMax": 1,
+    "overlayType": "NotChange",
+    "overlayTimeType": "Reset",
+    "timeUpEffectList": [
+      {
+        "buffId": 10433554,
+        "targetType": "Target"
+      }
+    ]
+  },
+  {
+    "id": 10433556,
+    "idCN": "BUFF/00我方/05五星/格林/B-2/激活自身队长技",
+    "mod": "指定队长技充能",
+    "isInformalData": false,
+    "leaderId": 10800141,
+    "progress": 30
+  },
+  {
+    "id": 10433557,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/B-2/激愤",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433553,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433556,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433554,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433555,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433558,
+    "idCN": "BUFF/00我方/05五星/格林/S/黑之斩击",
+    "mod": "伤害",
+    "isInformalData": false,
+    "type": "Umbra",
+    "typeTagList": [
+      {
+        "tagId": 12601827
+      },
+      {
+        "tagId": 12602180
+      }
+    ],
+    "source": "Atk",
+    "skillSelect": "Skill3",
+    "skillRateFactorSN": 710000,
+    "isSkillAttack": true,
+    "isIgnoreDefence": true,
+    "skillMultTag": false,
+    "skillRateTag": "A"
+  },
+  {
+    "id": 10433559,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/S/斩击命中",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10415892,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433558,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433560,
+    "idCN": "BUFF/00我方/05五星/格林/S/全体斩击",
+    "mod": "检索单位添加buff",
+    "isInformalData": false,
+    "buffId": 10433559,
+    "targetType": "Enemy",
+    "condition": "All",
+    "halfWidth_SN": 240000,
+    "radius_SN": 240000,
+    "targetCount": 99,
+    "isRandom": false
+  },
+  {
+    "id": 10433561,
+    "idCN": "BUFF/00我方/05五星/格林/A-1/粉碎水/判断技能",
+    "mod": "判断技能",
+    "isInformalData": false
+  },
+  {
+    "id": 10433562,
+    "idCN": "BUFF/00我方/05五星/格林/A-1/粉碎水/仅修正技能伤害",
+    "mod": "修正伤害属性-组合判断buff",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "level": 1,
+    "levelMax": 1,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "judgeBuff": 10433561,
+    "tTarget": "Target",
+    "isAimSelfMakeDammage": false,
+    "attributeList": [
+      {
+        "attributeType": "MakeDamageFinalUp",
+        "numberType": "Percent",
+        "value_SN": 5000
+      }
+    ]
+  },
+  {
+    "id": 10433563,
+    "idCN": "BUFF/00我方/05五星/格林/A-1/粉碎水/剩余卡牌",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "level": 1,
+    "levelMax": 3,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "levelTag": "GrimmDrench"
+  },
+  {
+    "id": 10433564,
+    "idCN": "BUFF/00我方/05五星/格林/A-1/粉碎水/用牌前检查",
+    "mod": "卡牌触发-使用卡牌之前",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "level": 1,
+    "levelMax": 1,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "buffId": 10433570,
+    "notUseCardActionData": true
+  },
+  {
+    "id": 10433565,
+    "idCN": "BUFF/00我方/05五星/格林/A-1/粉碎水/撤掉修正",
+    "mod": "驱散对应buff",
+    "isInformalData": false,
+    "targetBuffId": 10433562,
+    "dispelTime": 1,
+    "isTriggerDispelEffect": false
+  },
+  {
+    "id": 10433566,
+    "idCN": "BUFF/00我方/05五星/格林/A-1/粉碎水/关闭监听",
+    "mod": "驱散对应buff",
+    "isInformalData": false,
+    "targetBuffId": 10433564,
+    "dispelTime": 1,
+    "isTriggerDispelEffect": false
+  },
+  {
+    "id": 10433567,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/A-1/粉碎水/结束",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433565,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433566,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433568,
+    "idCN": "BUFF/00我方/05五星/格林/A-1/粉碎水/是否还有次数",
+    "mod": "判断层级",
+    "isInformalData": false,
+    "judgeBuffId": 10433563,
+    "judgeType": "Greater",
+    "judgeLevel": 0
+  },
+  {
+    "id": 10433569,
+    "idCN": "BUFF/00我方/05五星/格林/A-1/粉碎水/消耗一次",
+    "mod": "驱散对应buff",
+    "isInformalData": false,
+    "targetBuffId": 10433563,
+    "dispelTime": 1,
+    "isTriggerDispelEffect": false
+  },
+  {
+    "id": 10433570,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/A-1/粉碎水/按张消耗",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433568,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433562,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433569,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {
+        "buffId": 10433567,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433571,
+    "idCN": "BUFF/00我方/05五星/格林/A-1/粉碎水/补足次数",
+    "mod": "计算自定义数据",
+    "isInformalData": false,
+    "tag": "GrimmDrench",
+    "formulaStr": "3",
+    "targetPrefix": "tar"
+  },
+  {
+    "id": 10433572,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/A-1/粉碎水/刷新三张",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433567,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433571,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433563,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433564,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433573,
+    "idCN": "BUFF/00我方/05五星/格林/A-1/船锚重击",
+    "mod": "伤害",
+    "isInformalData": false,
+    "type": "Umbra",
+    "typeTagList": [
+      {
+        "tagId": 12601827
+      },
+      {
+        "tagId": 12602180
+      }
+    ],
+    "source": "Atk",
+    "skillSelect": "Skill1",
+    "skillRateFactorSN": 590000,
+    "isSkillAttack": true,
+    "isIgnoreDefence": false,
+    "skillMultTag": false,
+    "skillRateTag": "D"
+  },
+  {
+    "id": 10433574,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/A-1/命中",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10415892,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433573,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10400457,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10404403,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433572,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433575,
+    "idCN": "BUFF/00我方/05五星/格林/共振1/SEN",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "level": 1,
+    "levelMax": 100,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "levelTag": "GrimmSenAdd"
+  },
+  {
+    "id": 10433576,
+    "idCN": "BUFF/00我方/05五星/格林/觉醒1/黑之魂",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "level": 1,
+    "levelMax": 1,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange"
+  },
+  {
+    "id": 10433577,
+    "idCN": "BUFF/00我方/05五星/格林/觉醒1/自身攻击力",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "level": 1,
+    "levelMax": 99,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "attributeChangeList": [
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 100,
+        "level": 1
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 200,
+        "level": 2
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 300,
+        "level": 3
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 400,
+        "level": 4
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 500,
+        "level": 5
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 600,
+        "level": 6
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 700,
+        "level": 7
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 800,
+        "level": 8
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 900,
+        "level": 9
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 1000,
+        "level": 10
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 1100,
+        "level": 11
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 1200,
+        "level": 12
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 1300,
+        "level": 13
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 1400,
+        "level": 14
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 1500,
+        "level": 15
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 1600,
+        "level": 16
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 1700,
+        "level": 17
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 1800,
+        "level": 18
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 1900,
+        "level": 19
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 2000,
+        "level": 20
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 2100,
+        "level": 21
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 2200,
+        "level": 22
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 2300,
+        "level": 23
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 2400,
+        "level": 24
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 2500,
+        "level": 25
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 2600,
+        "level": 26
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 2700,
+        "level": 27
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 2800,
+        "level": 28
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 2900,
+        "level": 29
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 3000,
+        "level": 30
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 3100,
+        "level": 31
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 3200,
+        "level": 32
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 3300,
+        "level": 33
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 3400,
+        "level": 34
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 3500,
+        "level": 35
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 3600,
+        "level": 36
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 3700,
+        "level": 37
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 3800,
+        "level": 38
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 3900,
+        "level": 39
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 4000,
+        "level": 40
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 4100,
+        "level": 41
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 4200,
+        "level": 42
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 4300,
+        "level": 43
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 4400,
+        "level": 44
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 4500,
+        "level": 45
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 4600,
+        "level": 46
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 4700,
+        "level": 47
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 4800,
+        "level": 48
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 4900,
+        "level": 49
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 5000,
+        "level": 50
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 5100,
+        "level": 51
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 5200,
+        "level": 52
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 5300,
+        "level": 53
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 5400,
+        "level": 54
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 5500,
+        "level": 55
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 5600,
+        "level": 56
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 5700,
+        "level": 57
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 5800,
+        "level": 58
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 5900,
+        "level": 59
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 6000,
+        "level": 60
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 6100,
+        "level": 61
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 6200,
+        "level": 62
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 6300,
+        "level": 63
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 6400,
+        "level": 64
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 6500,
+        "level": 65
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 6600,
+        "level": 66
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 6700,
+        "level": 67
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 6800,
+        "level": 68
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 6900,
+        "level": 69
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 7000,
+        "level": 70
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 7100,
+        "level": 71
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 7200,
+        "level": 72
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 7300,
+        "level": 73
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 7400,
+        "level": 74
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 7500,
+        "level": 75
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 7600,
+        "level": 76
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 7700,
+        "level": 77
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 7800,
+        "level": 78
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 7900,
+        "level": 79
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 8000,
+        "level": 80
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 8100,
+        "level": 81
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 8200,
+        "level": 82
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 8300,
+        "level": 83
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 8400,
+        "level": 84
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 8500,
+        "level": 85
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 8600,
+        "level": 86
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 8700,
+        "level": 87
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 8800,
+        "level": 88
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 8900,
+        "level": 89
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 9000,
+        "level": 90
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 9100,
+        "level": 91
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 9200,
+        "level": 92
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 9300,
+        "level": 93
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 9400,
+        "level": 94
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 9500,
+        "level": 95
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 9600,
+        "level": 96
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 9700,
+        "level": 97
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 9800,
+        "level": 98
+      },
+      {
+        "attributeType": "Atk",
+        "numberType": "Percent",
+        "value_SN": 9900,
+        "level": 99
+      }
+    ],
+    "levelTag": "GrimmAtkAdd",
+    "baseValue_SN": 10000,
+    "isSameAttribute": false
+  },
+  {
+    "id": 10433578,
+    "idCN": "BUFF/00我方/05五星/格林/觉醒1/本次增加2",
+    "mod": "计算自定义数据",
+    "isInformalData": false,
+    "tag": "GrimmAtkAdd",
+    "formulaStr": "2",
+    "targetPrefix": "tar"
+  },
+  {
+    "id": 10433579,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/觉醒1/增加2点",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433578,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433577,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433580,
+    "idCN": "BUFF/00我方/05五星/格林/觉醒1/本次增加3",
+    "mod": "计算自定义数据",
+    "isInformalData": false,
+    "tag": "GrimmAtkAdd",
+    "formulaStr": "3",
+    "targetPrefix": "tar"
+  },
+  {
+    "id": 10433581,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/觉醒1/增加3点",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433580,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433577,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433582,
+    "idCN": "BUFF/00我方/05五星/格林/觉醒1/本次增加4",
+    "mod": "计算自定义数据",
+    "isInformalData": false,
+    "tag": "GrimmAtkAdd",
+    "formulaStr": "4",
+    "targetPrefix": "tar"
+  },
+  {
+    "id": 10433583,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/觉醒1/增加4点",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433582,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433577,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433584,
+    "idCN": "BUFF/00我方/05五星/格林/觉醒1/本次增加5",
+    "mod": "计算自定义数据",
+    "isInformalData": false,
+    "tag": "GrimmAtkAdd",
+    "formulaStr": "5",
+    "targetPrefix": "tar"
+  },
+  {
+    "id": 10433585,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/觉醒1/增加5点",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433584,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433577,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433586,
+    "idCN": "BUFF/00我方/05五星/格林/觉醒1/随机成长",
+    "mod": "随机执行buff",
+    "isInformalData": false,
+    "buffList": [
+      {
+        "buffId": 10433579
+      },
+      {
+        "buffId": 10433581
+      },
+      {
+        "buffId": 10433583
+      },
+      {
+        "buffId": 10433585
+      }
+    ]
+  },
+  {
+    "id": 10433587,
+    "idCN": "BUFF/00我方/05五星/格林/觉醒1/判断黑之魂",
+    "mod": "判断层级",
+    "isInformalData": false,
+    "judgeBuffId": 10433576,
+    "judgeType": "Greater",
+    "judgeLevel": 0
+  },
+  {
+    "id": 10433588,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/觉醒1/变动时成长",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433587,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433586,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433589,
+    "idCN": "BUFF/00我方/05五星/格林/共振1/清醒",
+    "mod": "调整小队属性",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "level": 1,
+    "levelMax": 1,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "adjustTeamAttribute": [
+      {
+        "attributeType": "CostRestore",
+        "numberType": "Number",
+        "value_SN": 28,
+        "isAddAttribute": true
+      }
+    ],
+    "attributeChangeList": [
+      {
+        "attributeType": "GetDamageFinalDown",
+        "numberType": "Percent",
+        "value_SN": 2500,
+        "level": 1
+      }
+    ],
+    "baseValue_SN": 10000,
+    "isSameAttribute": false
+  },
+  {
+    "id": 10433590,
+    "idCN": "BUFF/00我方/05五星/格林/共振1/狂气",
+    "mod": "调整小队属性",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "level": 1,
+    "levelMax": 1,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "adjustTeamAttribute": [
+      {
+        "attributeType": "AutoDrawInterval",
+        "numberType": "Number",
+        "value_SN": 300000,
+        "isAddAttribute": false
+      }
+    ],
+    "attributeChangeList": [
+      {
+        "attributeType": "MakeDamageFinalUp",
+        "numberType": "Percent",
+        "value_SN": 2500,
+        "level": 1
+      }
+    ],
+    "baseValue_SN": 10000,
+    "isSameAttribute": false
+  },
+  {
+    "id": 10433591,
+    "idCN": "BUFF/00我方/05五星/格林/共振1/疯狂",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "level": 1,
+    "levelMax": 1,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "attributeChangeList": [
+      {
+        "attributeType": "MakeDamageFinalUp",
+        "numberType": "Percent",
+        "value_SN": 5000,
+        "level": 1
+      },
+      {
+        "attributeType": "GetDamageFinalUp",
+        "numberType": "Percent",
+        "value_SN": 2500,
+        "level": 1
+      }
+    ],
+    "baseValue_SN": 10000,
+    "isSameAttribute": false
+  },
+  {
+    "id": 10433592,
+    "idCN": "BUFF/00我方/05五星/格林/共振1/退出清醒",
+    "mod": "驱散对应buff",
+    "isInformalData": false,
+    "targetBuffId": 10433589,
+    "dispelTime": 1,
+    "isTriggerDispelEffect": false
+  },
+  {
+    "id": 10433593,
+    "idCN": "BUFF/00我方/05五星/格林/共振1/退出狂气",
+    "mod": "驱散对应buff",
+    "isInformalData": false,
+    "targetBuffId": 10433590,
+    "dispelTime": 1,
+    "isTriggerDispelEffect": false
+  },
+  {
+    "id": 10433594,
+    "idCN": "BUFF/00我方/05五星/格林/共振1/退出疯狂",
+    "mod": "驱散对应buff",
+    "isInformalData": false,
+    "targetBuffId": 10433591,
+    "dispelTime": 1,
+    "isTriggerDispelEffect": false
+  },
+  {
+    "id": 10433595,
+    "idCN": "BUFF/00我方/05五星/格林/共振1/判断清醒",
+    "mod": "判断层级",
+    "isInformalData": false,
+    "judgeBuffId": 10433589,
+    "judgeType": "Greater",
+    "judgeLevel": 0
+  },
+  {
+    "id": 10433596,
+    "idCN": "BUFF/00我方/05五星/格林/共振1/判断疯狂",
+    "mod": "判断层级",
+    "isInformalData": false,
+    "judgeBuffId": 10433591,
+    "judgeType": "Greater",
+    "judgeLevel": 0
+  },
+  {
+    "id": 10433597,
+    "idCN": "BUFF/00我方/05五星/格林/共振1/SEN大于五十",
+    "mod": "判断层级",
+    "isInformalData": false,
+    "judgeBuffId": 10433575,
+    "judgeType": "Greater",
+    "judgeLevel": 50
+  },
+  {
+    "id": 10433598,
+    "idCN": "BUFF/00我方/05五星/格林/共振1/SEN大于二十",
+    "mod": "判断层级",
+    "isInformalData": false,
+    "judgeBuffId": 10433575,
+    "judgeType": "Greater",
+    "judgeLevel": 20
+  },
+  {
+    "id": 10433599,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/共振1/更新理智状态",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433597,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433593,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433594,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433589,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {
+        "buffId": 10433598,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433592,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433594,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433590,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {
+        "buffId": 10433592,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433593,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433591,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433600,
+    "idCN": "BUFF/00我方/05五星/格林/共振1/理智不满",
+    "mod": "判断层级",
+    "isInformalData": false,
+    "judgeBuffId": 10433575,
+    "judgeType": "Less",
+    "judgeLevel": 100
+  },
+  {
+    "id": 10433601,
+    "idCN": "BUFF/00我方/05五星/格林/共振1/理智非零",
+    "mod": "判断层级",
+    "isInformalData": false,
+    "judgeBuffId": 10433575,
+    "judgeType": "Greater",
+    "judgeLevel": 0
+  },
+  {
+    "id": 10433602,
+    "idCN": "BUFF/00我方/05五星/格林/共振1/橙卡/判定",
+    "mod": "判断卡牌标签",
+    "isInformalData": false,
+    "judgeTagList": [
+      {
+        "tagId": 12600111
+      }
+    ],
+    "judgeType": "Or"
+  },
+  {
+    "id": 10433603,
+    "idCN": "BUFF/00我方/05五星/格林/共振1/橙卡/扣除",
+    "mod": "驱散对应buff",
+    "isInformalData": false,
+    "targetBuffId": 10433575,
+    "dispelTime": 10,
+    "isTriggerDispelEffect": false
+  },
+  {
+    "id": 10433604,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/共振1/橙卡/改变理智",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433601,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433603,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433599,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433588,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433605,
+    "idCN": "BUFF/00我方/05五星/格林/共振1/红卡/判定",
+    "mod": "判断卡牌标签",
+    "isInformalData": false,
+    "judgeTagList": [
+      {
+        "tagId": 12600145
+      }
+    ],
+    "judgeType": "Or"
+  },
+  {
+    "id": 10433606,
+    "idCN": "BUFF/00我方/05五星/格林/共振1/红卡/扣除",
+    "mod": "驱散对应buff",
+    "isInformalData": false,
+    "targetBuffId": 10433575,
+    "dispelTime": 5,
+    "isTriggerDispelEffect": false
+  },
+  {
+    "id": 10433607,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/共振1/红卡/改变理智",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433601,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433606,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433599,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433588,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433608,
+    "idCN": "BUFF/00我方/05五星/格林/共振1/紫卡/判定",
+    "mod": "判断卡牌标签",
+    "isInformalData": false,
+    "judgeTagList": [
+      {
+        "tagId": 12600073
+      }
+    ],
+    "judgeType": "Or"
+  },
+  {
+    "id": 10433609,
+    "idCN": "BUFF/00我方/05五星/格林/共振1/紫卡/扣除",
+    "mod": "驱散对应buff",
+    "isInformalData": false,
+    "targetBuffId": 10433575,
+    "dispelTime": 3,
+    "isTriggerDispelEffect": false
+  },
+  {
+    "id": 10433610,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/共振1/紫卡/改变理智",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433601,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433609,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433599,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433588,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433611,
+    "idCN": "BUFF/00我方/05五星/格林/共振1/黄卡/判定",
+    "mod": "判断卡牌标签",
+    "isInformalData": false,
+    "judgeTagList": [
+      {
+        "tagId": 12600146
+      }
+    ],
+    "judgeType": "Or"
+  },
+  {
+    "id": 10433612,
+    "idCN": "BUFF/00我方/05五星/格林/共振1/黄卡/增加量",
+    "mod": "计算自定义数据",
+    "isInformalData": false,
+    "tag": "GrimmSenAdd",
+    "formulaStr": "5",
+    "targetPrefix": "tar"
+  },
+  {
+    "id": 10433613,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/共振1/黄卡/改变理智",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433600,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433612,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433575,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433599,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433588,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433614,
+    "idCN": "BUFF/00我方/05五星/格林/共振1/蓝卡/判定",
+    "mod": "判断卡牌标签",
+    "isInformalData": false,
+    "judgeTagList": [
+      {
+        "tagId": 12600009
+      }
+    ],
+    "judgeType": "Or"
+  },
+  {
+    "id": 10433615,
+    "idCN": "BUFF/00我方/05五星/格林/共振1/蓝卡/增加量",
+    "mod": "计算自定义数据",
+    "isInformalData": false,
+    "tag": "GrimmSenAdd",
+    "formulaStr": "10",
+    "targetPrefix": "tar"
+  },
+  {
+    "id": 10433616,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/共振1/蓝卡/改变理智",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433600,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433615,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433575,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433599,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433588,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433617,
+    "idCN": "BUFF/00我方/05五星/格林/共振1/绿卡/判定",
+    "mod": "判断卡牌标签",
+    "isInformalData": false,
+    "judgeTagList": [
+      {
+        "tagId": 12600028
+      }
+    ],
+    "judgeType": "Or"
+  },
+  {
+    "id": 10433618,
+    "idCN": "BUFF/00我方/05五星/格林/共振1/绿卡/增加量",
+    "mod": "计算自定义数据",
+    "isInformalData": false,
+    "tag": "GrimmSenAdd",
+    "formulaStr": "15",
+    "targetPrefix": "tar"
+  },
+  {
+    "id": 10433619,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/共振1/绿卡/改变理智",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433600,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433618,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433575,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433599,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433588,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433620,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/共振1/各色用牌",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433602,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433604,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10433605,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433607,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10433608,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433610,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10433611,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433613,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10433614,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433616,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10433617,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433619,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433621,
+    "idCN": "BUFF/00我方/05五星/格林/共振1/用牌",
+    "mod": "卡牌触发-使用卡牌",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "level": 1,
+    "levelMax": 1,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "buffId": 10433620,
+    "isLeaderCard": false,
+    "isNotUseCardActionData": true,
+    "isRefreshSnapshot": true,
+    "cooldownFrame": 0
+  },
+  {
+    "id": 10433622,
+    "idCN": "BUFF/00我方/05五星/格林/共振1/轮换/增加量",
+    "mod": "计算自定义数据",
+    "isInformalData": false,
+    "tag": "GrimmSenAdd",
+    "formulaStr": "35",
+    "targetPrefix": "tar"
+  },
+  {
+    "id": 10433623,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/共振1/轮换/改变理智",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433600,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433622,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433575,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433599,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433588,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433624,
+    "idCN": "BUFF/00我方/05五星/格林/共振1/轮换牌库",
+    "mod": "触发-洗牌",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "level": 1,
+    "levelMax": 1,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "buffId": 10433623
+  },
+  {
+    "id": 10433625,
+    "idCN": "BUFF/00我方/05五星/格林/共振1/初始理智",
+    "mod": "计算自定义数据",
+    "isInformalData": false,
+    "tag": "GrimmSenAdd",
+    "formulaStr": "100",
+    "targetPrefix": "tar"
+  },
+  {
+    "id": 10433626,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/共振1/理智齿轮",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433625,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433575,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433589,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433621,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433624,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433627,
+    "idCN": "BUFF/00我方/05五星/格林/共振2/回复全部生命",
+    "mod": "伤害",
+    "isInformalData": false,
+    "source": "TargetHpMax",
+    "type": "Recover",
+    "skillRateFactorSN": 10000,
+    "banCrit": true,
+    "isNoAdditionalAttack": true
+  },
+  {
+    "id": 10433628,
+    "idCN": "BUFF/00我方/05五星/格林/共振2/补满/增加量",
+    "mod": "计算自定义数据",
+    "isInformalData": false,
+    "tag": "GrimmSenAdd",
+    "formulaStr": "100",
+    "targetPrefix": "tar"
+  },
+  {
+    "id": 10433629,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/共振2/补满/改变理智",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433600,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433628,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433575,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433599,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433588,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433630,
+    "idCN": "BUFF/00我方/05五星/格林/共振2/抽三张",
+    "mod": "抽卡",
+    "isInformalData": false,
+    "source": "FixedValue",
+    "cardNum_SN": 30000,
+    "cardSource": "StandardDraw",
+    "isReturnInHand": true
+  },
+  {
+    "id": 10433631,
+    "idCN": "BUFF/00我方/05五星/格林/共振2/镇魂歌/一次濒死保护",
+    "mod": "免疫致命伤害",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "level": 1,
+    "levelMax": 1,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "isShowImmuneDamage": true,
+    "buff": 10433634
+  },
+  {
+    "id": 10433632,
+    "idCN": "BUFF/00我方/05五星/格林/共振2/镇魂歌/五秒无敌",
+    "mod": "免疫伤害",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": false,
+    "durationFrame": 300,
+    "level": 1,
+    "levelMax": 1,
+    "overlayType": "NotChange",
+    "overlayTimeType": "Reset",
+    "isShowImmune": true,
+    "timeUpEffectList": [
+      {
+        "buffId": 10433627,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433629,
+        "targetType": "Target"
+      }
+    ]
+  },
+  {
+    "id": 10433633,
+    "idCN": "BUFF/00我方/05五星/格林/共振2/镇魂歌/消耗保护",
+    "mod": "驱散对应buff",
+    "isInformalData": false,
+    "targetBuffId": 10433631,
+    "dispelTime": 1,
+    "isTriggerDispelEffect": false
+  },
+  {
+    "id": 10433634,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/共振2/镇魂歌/触发",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433633,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433632,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433630,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433635,
+    "idCN": "BUFF/00我方/05五星/格林/共振2/还魂契约/一次濒死保护",
+    "mod": "免疫致命伤害",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "level": 1,
+    "levelMax": 1,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "isShowImmuneDamage": true,
+    "buff": 10433638
+  },
+  {
+    "id": 10433636,
+    "idCN": "BUFF/00我方/05五星/格林/共振2/还魂契约/五秒无敌",
+    "mod": "免疫伤害",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": false,
+    "durationFrame": 300,
+    "level": 1,
+    "levelMax": 1,
+    "overlayType": "NotChange",
+    "overlayTimeType": "Reset",
+    "isShowImmune": true,
+    "timeUpEffectList": [
+      {
+        "buffId": 10433627,
+        "targetType": "Target"
+      }
+    ]
+  },
+  {
+    "id": 10433637,
+    "idCN": "BUFF/00我方/05五星/格林/共振2/还魂契约/消耗保护",
+    "mod": "驱散对应buff",
+    "isInformalData": false,
+    "targetBuffId": 10433635,
+    "dispelTime": 1,
+    "isTriggerDispelEffect": false
+  },
+  {
+    "id": 10433638,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/共振2/还魂契约/触发",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433637,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433636,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433630,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433639,
+    "idCN": "BUFF/00我方/05五星/格林/共振2/判断小红帽在场",
+    "mod": "判断单位数量",
+    "isInformalData": false,
+    "targetType": "Ally",
+    "targetTagList": [
+      {
+        "tagId": 12602241
+      }
+    ],
+    "condition": "All",
+    "radius_SN": 240000,
+    "halfWidth_SN": 240000,
+    "count": 0,
+    "judgeCondition": "Greater"
+  },
+  {
+    "id": 10433640,
+    "idCN": "BUFF/00我方/05五星/格林/共振2/契约给小红帽",
+    "mod": "检索单位添加buff",
+    "isInformalData": false,
+    "buffId": 10433635,
+    "targetType": "Ally",
+    "condition": "All",
+    "halfWidth_SN": 240000,
+    "radius_SN": 240000,
+    "targetCount": 1,
+    "isRandom": true,
+    "targetTagList": [
+      {
+        "tagId": 12602241
+      }
+    ]
+  },
+  {
+    "id": 10433641,
+    "idCN": "BUFF/00我方/05五星/格林/共振2/契约给前排队友",
+    "mod": "检索单位添加buff",
+    "isInformalData": false,
+    "buffId": 10433635,
+    "targetType": "AllyExceptSelf",
+    "condition": "All",
+    "halfWidth_SN": 240000,
+    "radius_SN": 240000,
+    "targetCount": 1,
+    "isRandom": true,
+    "targetTagList": [
+      {
+        "tagId": 12601488
+      }
+    ],
+    "filterStance": "FrontRow"
+  },
+  {
+    "id": 10433642,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/共振2/优先小红帽",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433639,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433640,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10433641,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433643,
+    "idCN": "BUFF/00我方/05五星/格林/共振2/队长技次数",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "level": 1,
+    "levelMax": 4,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange"
+  },
+  {
+    "id": 10433644,
+    "idCN": "BUFF/00我方/05五星/格林/共振2/第三次",
+    "mod": "判断层级",
+    "isInformalData": false,
+    "judgeBuffId": 10433643,
+    "judgeType": "Equal",
+    "judgeLevel": 3
+  },
+  {
+    "id": 10433645,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/共振2/仅第三次触发",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433643,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433644,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433642,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433646,
+    "idCN": "BUFF/00我方/05五星/格林/共振2/队长技监听",
+    "mod": "卡牌触发-使用卡牌",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "level": 1,
+    "levelMax": 1,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "buffId": 10433645,
+    "isLeaderCard": true,
+    "isNotUseCardActionData": true,
+    "isRefreshSnapshot": true,
+    "cooldownFrame": 0
+  },
+  {
+    "id": 10433647,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/共振2/镇魂歌与还魂契约",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433631,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433646,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433648,
+    "idCN": "BUFF/00我方/05五星/格林/共振4/枪火选敌",
+    "mod": "替换目标列表",
+    "isInformalData": false,
+    "targetType": "Enemy",
+    "condition": "All",
+    "halfWidth_SN": 240000,
+    "targetCount": 1,
+    "isRandom": true
+  },
+  {
+    "id": 10433649,
+    "idCN": "BUFF/00我方/05五星/格林/共振4/立即打出本张枪火",
+    "mod": "自动使用卡牌",
+    "isInformalData": false,
+    "isContainHand": true,
+    "isContainDeck": false,
+    "useTimes": 1,
+    "autoUseCardMatchMode": "ExactInstance",
+    "autoUseCardTargetMode": "Snapshot"
+  },
+  {
+    "id": 10433650,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/共振4/锁定敌人并出牌",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433648,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433649,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433651,
+    "idCN": "BUFF/00我方/05五星/格林/共振4/由持牌者打出",
+    "mod": "卡牌拥有者添加buff",
+    "isInformalData": false,
+    "buffId": 10433650
+  },
+  {
+    "id": 10433652,
+    "idCN": "BUFF/00我方/05五星/格林/共振4/选取枪火击溃",
+    "mod": "指定Tag卡牌添加buff",
+    "isInformalData": false,
+    "from": "Hand",
+    "tagList": [
+      {
+        "tagId": 12602304
+      }
+    ],
+    "tagType": "And",
+    "cardNum": 1,
+    "isRepeatable": false,
+    "targetType": "Self",
+    "buffId": 10433651
+  },
+  {
+    "id": 10433653,
+    "idCN": "BUFF/00我方/05五星/格林/共振4/生成枪火击溃",
+    "mod": "印卡继承技能等级",
+    "isInformalData": false,
+    "drawCardId": 12305348,
+    "skillSelect": "Skill1",
+    "destination": "Hand",
+    "source": "FixedValue",
+    "rateFactorSN": 10000,
+    "isTarget": true,
+    "canOverHand": true
+  },
+  {
+    "id": 10433654,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/共振4/获得枪火并打出",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433653,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433652,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433655,
+    "idCN": "BUFF/00我方/05五星/格林/共振4/本次免疫",
+    "mod": "免疫伤害",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": false,
+    "durationFrame": 1,
+    "level": 1,
+    "levelMax": 1,
+    "overlayType": "NotChange",
+    "overlayTimeType": "Reset",
+    "isImmuneOnlyOne": true,
+    "buff": 10433654,
+    "isShowImmune": true,
+    "isFromSelf": false
+  },
+  {
+    "id": 10433656,
+    "idCN": "BUFF/00我方/05五星/格林/共振4/免疫概率25",
+    "mod": "判断概率",
+    "isInformalData": false,
+    "judgeRate_SN": 2500,
+    "luckType": "AddLuck"
+  },
+  {
+    "id": 10433657,
+    "idCN": "BUFF/00我方/05五星/格林/共振4/免疫概率20",
+    "mod": "判断概率",
+    "isInformalData": false,
+    "judgeRate_SN": 2000,
+    "luckType": "AddLuck"
+  },
+  {
+    "id": 10433658,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/共振4/清醒提高免疫概率",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433595,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433656,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433655,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {
+        "buffId": 10433657,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433655,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433659,
+    "idCN": "BUFF/00我方/05五星/格林/共振4/受击前判定",
+    "mod": "额外附加buff-指定伤害buff",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "level": 1,
+    "levelMax": 1,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "excuteBeforeDamage": 1,
+    "buffId": 10433658,
+    "onlyToSelf": true,
+    "isDamageTrigger": true,
+    "isRefreshSnapshot": true,
+    "snapshotSource": 1
+  },
+  {
+    "id": 10433660,
+    "idCN": "BUFF/00我方/05五星/格林/共振4/监听夹击战法",
+    "mod": "自身触发-指定buff",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "level": 1,
+    "levelMax": 1,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "buff": 10432291,
+    "isSelf": false,
+    "isTarget": false,
+    "buffId": 10433654
+  },
+  {
+    "id": 10433661,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/共振4/枪火击溃",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433659,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433660,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433662,
+    "idCN": "BUFF/00我方/05五星/格林/觉醒4/全面诅咒",
+    "mod": "持续效果",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": false,
+    "durationFrame": 90,
+    "level": 1,
+    "levelMax": 1,
+    "overlayType": "NotChange",
+    "overlayTimeType": "Reset",
+    "baseEffect": "NegativeEffect",
+    "attributeChangeList": [
+      {
+        "attributeType": "MakeDamageFinalDown",
+        "numberType": "Percent",
+        "value_SN": 2500,
+        "level": 1
+      },
+      {
+        "attributeType": "GetDamageFinalUp",
+        "numberType": "Percent",
+        "value_SN": 2500,
+        "level": 1
+      }
+    ],
+    "baseValue_SN": 10000,
+    "isSameAttribute": false
+  },
+  {
+    "id": 10433663,
+    "idCN": "BUFF/00我方/05五星/格林/觉醒4/全体敌人",
+    "mod": "光环",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "level": 1,
+    "levelMax": 1,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "firstFrame": 1,
+    "intervalFrame": 60,
+    "targetType": "Enemy",
+    "targetCount": 99,
+    "condition": "All",
+    "radius_SN": 240000,
+    "halfWidth_SN": 240000,
+    "buffId": 10433662
+  },
+  {
+    "id": 10433664,
+    "idCN": "BUFF/00我方/05五星/格林/觉醒4/判断连射",
+    "mod": "判断层级",
+    "isInformalData": false,
+    "judgeBuffId": 10433663,
+    "judgeType": "Greater",
+    "judgeLevel": 0
+  },
+  {
+    "id": 10433665,
+    "idCN": "BUFF/00我方/05五星/格林/共振5/魂之矢/单发伤害",
+    "mod": "伤害",
+    "isInformalData": false,
+    "type": "MirageLight",
+    "typeTagList": [
+      {
+        "tagId": 12601827
+      },
+      {
+        "tagId": 12602005
+      }
+    ],
+    "source": "Atk",
+    "skillSelect": "Skill2",
+    "skillRateFactorSN": 530000,
+    "isSkillAttack": true,
+    "isIgnoreDefence": false,
+    "skillMultTag": false,
+    "skillRateTag": "A"
+  },
+  {
+    "id": 10433666,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/共振5/魂之矢/单发命中",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10414542,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433665,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433667,
+    "idCN": "BUFF/00我方/05五星/格林/共振5/魂之矢/单发选敌",
+    "mod": "检索单位添加buff",
+    "isInformalData": false,
+    "buffId": 10433666,
+    "targetType": "Enemy",
+    "condition": "All",
+    "halfWidth_SN": 240000,
+    "radius_SN": 240000,
+    "targetCount": 1,
+    "isRandom": true
+  },
+  {
+    "id": 10433668,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/共振5/魂之矢/发射",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433664,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433667,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433667,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433667,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433667,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {},
+      {
+        "buffId": 10433667,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433669,
+    "idCN": "BUFF/00我方/05五星/格林/觉醒2/魂之巨矢/单发伤害",
+    "mod": "伤害",
+    "isInformalData": false,
+    "type": "MirageLight",
+    "typeTagList": [
+      {
+        "tagId": 12601827
+      },
+      {
+        "tagId": 12602005
+      }
+    ],
+    "source": "Atk",
+    "skillSelect": "Default",
+    "skillRateFactorSN": 800000,
+    "isSkillAttack": true,
+    "isIgnoreDefence": false,
+    "skillMultTag": false
+  },
+  {
+    "id": 10433670,
+    "idCN": "BUFF/00我方/05五星/格林/觉醒2/魂之巨矢/连射伤害",
+    "mod": "伤害",
+    "isInformalData": false,
+    "type": "MirageLight",
+    "typeTagList": [
+      {
+        "tagId": 12601827
+      },
+      {
+        "tagId": 12602005
+      }
+    ],
+    "source": "Atk",
+    "skillSelect": "Skill2",
+    "skillRateFactorSN": 800000,
+    "isSkillAttack": true,
+    "isIgnoreDefence": false,
+    "skillMultTag": false,
+    "skillRateTag": "B"
+  },
+  {
+    "id": 10433671,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/觉醒2/魂之巨矢/单发命中",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10414542,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433669,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433672,
+    "idCN": "BUFF/00我方/05五星/格林/觉醒2/魂之巨矢/单发选敌",
+    "mod": "检索单位添加buff",
+    "isInformalData": false,
+    "buffId": 10433671,
+    "targetType": "Enemy",
+    "condition": "All",
+    "halfWidth_SN": 240000,
+    "radius_SN": 240000,
+    "targetCount": 1,
+    "isRandom": true
+  },
+  {
+    "id": 10433673,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/觉醒2/魂之巨矢/连射命中",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10414542,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433670,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433674,
+    "idCN": "BUFF/00我方/05五星/格林/觉醒2/魂之巨矢/连射选敌",
+    "mod": "检索单位添加buff",
+    "isInformalData": false,
+    "buffId": 10433673,
+    "targetType": "Enemy",
+    "condition": "All",
+    "halfWidth_SN": 240000,
+    "radius_SN": 240000,
+    "targetCount": 1,
+    "isRandom": true
+  },
+  {
+    "id": 10433675,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/觉醒2/魂之巨矢/发射",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433664,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433674,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433674,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433674,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433674,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {},
+      {
+        "buffId": 10433672,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433676,
+    "idCN": "BUFF/00我方/05五星/格林/共振5/判断狂气",
+    "mod": "判断层级",
+    "isInformalData": false,
+    "judgeBuffId": 10433590,
+    "judgeType": "Greater",
+    "judgeLevel": 0
+  },
+  {
+    "id": 10433677,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/共振5/低理智施法",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433676,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433668,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10433596,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433668,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433678,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/共振5/判断自身技能牌",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433507,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433508,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433677,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433679,
+    "idCN": "BUFF/00我方/05五星/格林/共振5/绝望之魂",
+    "mod": "卡牌触发-使用卡牌",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "level": 1,
+    "levelMax": 1,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "buffId": 10433678,
+    "isLeaderCard": false,
+    "isNotUseCardActionData": true,
+    "isRefreshSnapshot": true,
+    "cooldownFrame": 0
+  },
+  {
+    "id": 10433680,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/觉醒2/回费并发射",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433529,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433675,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433681,
+    "idCN": "BUFF/00我方/05五星/格林/觉醒2/每消耗十点费用",
+    "mod": "累计费用触发",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "level": 1,
+    "levelMax": 1,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "targetSN": 100000,
+    "isAdd": false,
+    "onlySkillC": false,
+    "isRefreshSnapshot": true,
+    "buffId": 10433680
+  },
+  {
+    "id": 10433682,
+    "idCN": "BUFF/00我方/05五星/格林/觉醒2/检索究极三段斩",
+    "mod": "抽指定卡",
+    "isInformalData": false,
+    "skillId": 12301825,
+    "cardSource": "OnlyDeck",
+    "source": "FixedValue",
+    "cardNum_SN": 10000,
+    "isReturnInHand": true
+  },
+  {
+    "id": 10433683,
+    "idCN": "BUFF/00我方/05五星/格林/觉醒2/检索船锚重击",
+    "mod": "抽指定卡",
+    "isInformalData": false,
+    "skillId": 12305347,
+    "cardSource": "OnlyDeck",
+    "source": "FixedValue",
+    "cardNum_SN": 10000,
+    "isReturnInHand": true
+  },
+  {
+    "id": 10433684,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/觉醒2/判断剑锚",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433507,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433509,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433682,
+        "targetType": "Target"
+      },
+      {},
+      {
+        "buffId": 10433510,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433683,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433685,
+    "idCN": "BUFF/00我方/05五星/格林/觉醒2/用牌取回",
+    "mod": "卡牌触发-使用卡牌",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "level": 1,
+    "levelMax": 1,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "buffId": 10433684,
+    "isLeaderCard": false,
+    "isNotUseCardActionData": true,
+    "isRefreshSnapshot": true,
+    "cooldownFrame": 0
+  },
+  {
+    "id": 10433686,
+    "idCN": "BUFF/00我方/05五星/格林/觉醒2/记录原生命",
+    "mod": "记录数据-数据源",
+    "isInformalData": false,
+    "source": "TargetCurrentHp",
+    "tag": "GrimmHpBefore"
+  },
+  {
+    "id": 10433687,
+    "idCN": "BUFF/00我方/05五星/格林/觉醒2/伤害前",
+    "mod": "额外附加buff-指定伤害buff",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "level": 1,
+    "levelMax": 1,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "excuteBeforeDamage": 1,
+    "buffId": 10433686,
+    "onlyToSelf": true,
+    "isDamageTrigger": true,
+    "isRefreshSnapshot": true,
+    "snapshotSource": 1
+  },
+  {
+    "id": 10433688,
+    "idCN": "BUFF/00我方/05五星/格林/觉醒2/确实损失生命",
+    "mod": "判断伤害",
+    "isInformalData": false,
+    "damageSource": "CustomData",
+    "customDataTag": "GrimmHpBefore",
+    "judgeType": "Greater",
+    "skillRateTag": "GrimmHpAfter",
+    "compareValue_SN": 0
+  },
+  {
+    "id": 10433689,
+    "idCN": "BUFF/00我方/05五星/格林/觉醒2/按损失比例累计",
+    "mod": "计算自定义数据",
+    "isInformalData": false,
+    "tag": "GrimmHpCharge",
+    "formulaStr": "GrimmHpCharge+(GrimmHpBefore-GrimmHpAfter)*10/tarHpMax",
+    "targetPrefix": "tar",
+    "customDataList": [
+      {
+        "customTag": "GrimmHpCharge"
+      },
+      {
+        "customTag": "GrimmHpBefore"
+      },
+      {
+        "customTag": "GrimmHpAfter"
+      }
+    ]
+  },
+  {
+    "id": 10433690,
+    "idCN": "BUFF/00我方/05五星/格林/觉醒2/扣除一份进度",
+    "mod": "计算自定义数据",
+    "isInformalData": false,
+    "tag": "GrimmHpCharge",
+    "formulaStr": "GrimmHpCharge-1",
+    "targetPrefix": "tar",
+    "customDataList": [
+      {
+        "customTag": "GrimmHpCharge"
+      }
+    ]
+  },
+  {
+    "id": 10433691,
+    "idCN": "BUFF/00我方/05五星/格林/觉醒2/满一份进度",
+    "mod": "判断伤害",
+    "isInformalData": false,
+    "damageSource": "CustomData",
+    "customDataTag": "GrimmHpCharge",
+    "judgeType": "Greater",
+    "compareValue_SN": 9999
+  },
+  {
+    "id": 10433692,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/觉醒2/本次最多结算十份",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433691,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433690,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433680,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433691,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433690,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433680,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433691,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433690,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433680,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433691,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433690,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433680,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433691,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433690,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433680,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433691,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433690,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433680,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433691,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433690,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433680,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433691,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433690,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433680,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433691,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433690,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433680,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433691,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433690,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433680,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433693,
+    "idCN": "BUFF/00我方/05五星/格林/觉醒2/记录现生命",
+    "mod": "记录数据-数据源",
+    "isInformalData": false,
+    "source": "TargetCurrentHp",
+    "tag": "GrimmHpAfter"
+  },
+  {
+    "id": 10433694,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/觉醒2/按实际失血结算",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433693,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433688,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433689,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433692,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433695,
+    "idCN": "BUFF/00我方/05五星/格林/觉醒2/伤害后",
+    "mod": "额外附加buff-指定伤害buff",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "level": 1,
+    "levelMax": 1,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "excuteBeforeDamage": 2,
+    "buffId": 10433694,
+    "onlyToSelf": true,
+    "isDamageTrigger": true,
+    "isRefreshSnapshot": true,
+    "snapshotSource": 1
+  },
+  {
+    "id": 10433696,
+    "idCN": "BUFF/00我方/05五星/格林/觉醒2/重置失血进度",
+    "mod": "计算自定义数据",
+    "isInformalData": false,
+    "tag": "GrimmHpCharge",
+    "formulaStr": "0",
+    "targetPrefix": "tar"
+  },
+  {
+    "id": 10433697,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/觉醒2/魂之行者",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433696,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433687,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433695,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433681,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433685,
+        "targetType": "Target"
+      },
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433698,
+    "idCN": "BUFF/00我方/05五星/格林/觉醒5/流星雨",
+    "mod": "伤害",
+    "isInformalData": false,
+    "type": "Umbra",
+    "typeTagList": [
+      {
+        "tagId": 12601827
+      },
+      {
+        "tagId": 12602180
+      }
+    ],
+    "source": "Atk",
+    "skillSelect": "Skill2",
+    "skillRateFactorSN": 230000,
+    "isSkillAttack": true,
+    "isIgnoreDefence": true,
+    "skillMultTag": false,
+    "skillRateTag": "C"
+  },
+  {
+    "id": 10433699,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/觉醒5/流星命中",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10414713,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433698,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433700,
+    "idCN": "BUFF/00我方/05五星/格林/觉醒5/单轮全体",
+    "mod": "检索单位添加buff",
+    "isInformalData": false,
+    "buffId": 10433699,
+    "targetType": "Enemy",
+    "condition": "All",
+    "halfWidth_SN": 240000,
+    "radius_SN": 240000,
+    "targetCount": 99,
+    "isRandom": false
+  },
+  {
+    "id": 10433701,
+    "idCN": "BUFF/00我方/05五星/格林/觉醒5/九段流星雨",
+    "mod": "循环",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": false,
+    "durationFrame": 27,
+    "level": 1,
+    "levelMax": 1,
+    "overlayType": "NotChange",
+    "overlayTimeType": "Reset",
+    "buffTypeFO": 13000028,
+    "skillParamSN": 90000,
+    "loopFrame": 3,
+    "isFirst": false,
+    "buffId": 10433700
+  },
+  {
+    "id": 10433702,
+    "idCN": "快乐BUFF树/00我方/05五星/格林/觉醒5/疯狂时释放",
+    "mod": "BUFF树",
+    "isInformalData": false,
+    "treeRoot": [
+      {
+        "buffId": 10433596,
+        "targetType": "Target"
+      },
+      {
+        "buffId": 10433701,
+        "targetType": "Target"
+      },
+      {},
+      {}
+    ]
+  },
+  {
+    "id": 10433703,
+    "idCN": "BUFF/00我方/05五星/格林/觉醒5/使用队长技",
+    "mod": "卡牌触发-使用卡牌",
+    "isInformalData": false,
+    "cantBeDispelled": true,
+    "bForever": true,
+    "durationFrame": 1,
+    "level": 1,
+    "levelMax": 1,
+    "overlayType": "NotChange",
+    "overlayTimeType": "NotChange",
+    "buffId": 10433702,
+    "isLeaderCard": true,
+    "isNotUseCardActionData": true,
+    "isRefreshSnapshot": true,
+    "cooldownFrame": 0
   }
 ]
